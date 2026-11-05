@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "season": "2026",
+  "generated_at": "2026-11-05T12:32:49.968991+00:00",
+  "team_count": 281,
+  "division_counts": {
+    "D1": 82,
+    "D2": 34,
+    "D3": 165
+  },
+  "resolved_team_count": 249,
+  "unresolved_team_count": 32,
+  "resolution_counts": {
+    "resolved": 249,
+    "unresolved": 32
+  },
+  "platform_counts": {
+    "prestosports": 15,
+    "sidearm": 229,
+    "table": 2,
+    "unknown": 35
+  },
+  "unresolved": [
+    {
+      "school": "Colgate University",
+      "org_id": 153,
+      "division": "D1",
+      "url": "https://gocolgateraiders.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Bentley University",
+      "org_id": 56,
+      "division": "D2",
+      "url": "https://www.bentley.edu/sports/field-hockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.bentley.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Mercy University",
+      "org_id": 407,
+      "division": "D2",
+      "url": "https://www.mercyathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Saint Michael's College",
+      "org_id": 613,
+      "division": "D2",
+      "url": "https://www.smcathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Wingate University",
+      "org_id": 1462,
+      "division": "D2",
+      "url": "https://wingatebulldogs.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Bowdoin College",
+      "org_id": 69,
+      "division": "D3",
+      "url": "https://www.bowdoin.edu/sports/fhockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.bowdoin.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Bryn Mawr College",
+      "org_id": 82,
+      "division": "D3",
+      "url": "https://www.brynmawr.edu/athletics",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Colby College",
+      "org_id": 151,
+      "division": "D3",
+      "url": "https://www.colby.edu/sports/fhockey",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Delaware Valley University",
+      "org_id": 179,
+      "division": "D3",
+      "url": "https://www.delval.edu/athletics",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Elizabethtown College",
+      "org_id": 211,
+      "division": "D3",
+      "url": "https://www.etownbluejays.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Hamilton College",
+      "org_id": 267,
+      "division": "D3",
+      "url": "https://www.hamilton.edu/sports/fhockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.hamilton.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Keuka College",
+      "org_id": 1159,
+      "division": "D3",
+      "url": "https://www.keukaathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "King's College (Pennsylvania)",
+      "org_id": 336,
+      "division": "D3",
+      "url": "https://www.kings.edu/sports/field-hockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.kings.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Middlebury College",
+      "org_id": 420,
+      "division": "D3",
+      "url": "https://www.middlebury.edu/sports/fhockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.middlebury.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Misericordia University",
+      "org_id": 16142,
+      "division": "D3",
+      "url": "https://www.misericordia.edu/athletics",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Mount Holyoke College",
+      "org_id": 449,
+      "division": "D3",
+      "url": "https://www.mtholyoke.edu/athletics",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Neumann University",
+      "org_id": 1254,
+      "division": "D3",
+      "url": "https://www.neumannathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "New England College",
+      "org_id": 467,
+      "division": "D3",
+      "url": "https://athletics.nec.edu",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Penn State Harrisburg",
+      "org_id": 30081,
+      "division": "D3",
+      "url": "https://athletics.hbg.psu.edu/landing/index",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Plymouth State University",
+      "org_id": 548,
+      "division": "D3",
+      "url": "https://athletics.plymouth.edu",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Rensselaer Polytechnic Institute",
+      "org_id": 570,
+      "division": "D3",
+      "url": "https://www.rpiathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Skidmore College",
+      "org_id": 642,
+      "division": "D3",
+      "url": "https://skidmoreathletics.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Springfield College",
+      "org_id": 673,
+      "division": "D3",
+      "url": "https://springfield.edu/directory/athletics",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "State University of New York at Cortland",
+      "org_id": 168,
+      "division": "D3",
+      "url": "https://www.cortland.edu/sports/field-hockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.cortland.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Susquehanna University",
+      "org_id": 685,
+      "division": "D3",
+      "url": "https://www.gosusqu.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "University of Rochester",
+      "org_id": 581,
+      "division": "D3",
+      "url": "https://www.rochester.edu/athletics/camps-clinics/fieldhockey.html",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "University of Saint Joseph (Connecticut)",
+      "org_id": 8687,
+      "division": "D3",
+      "url": "https://www.usjbluejays.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "University of Southern Maine",
+      "org_id": 662,
+      "division": "D3",
+      "url": "https://www.southernmainehuskies.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Wesleyan University (Connecticut)",
+      "org_id": 764,
+      "division": "D3",
+      "url": "https://www.wesleyan.edu/sports/field-hockey",
+      "status": "unresolved",
+      "detail": "roster page returned HTTP 404",
+      "candidate_roster_url": "https://www.wesleyan.edu/sports/field-hockey/roster"
+    },
+    {
+      "school": "Westfield State University",
+      "org_id": 777,
+      "division": "D3",
+      "url": "https://www.WestfieldStateOwls.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Wittenberg University",
+      "org_id": 806,
+      "division": "D3",
+      "url": "https://www.wittenbergtigers.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    },
+    {
+      "school": "Worcester State University",
+      "org_id": 809,
+      "division": "D3",
+      "url": "https://www.wsulancers.com",
+      "status": "unresolved",
+      "detail": "no official field-hockey roster link discovered",
+      "candidate_roster_url": ""
+    }
+  ]
+}

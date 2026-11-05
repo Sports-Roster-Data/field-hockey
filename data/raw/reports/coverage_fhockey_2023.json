@@ -1,0 +1,28 @@
+{
+  "season": "2023",
+  "generated_at": "2026-11-05T12:05:42.783524+00:00",
+  "publication_status": "incomplete",
+  "expected_teams": 82,
+  "successful_teams": 81,
+  "player_count": 1938,
+  "divisions": {
+    "unassigned": {
+      "expected": 82,
+      "successful": 81,
+      "empty": 1,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 1938
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Old Dominion",
+      "ncaa_id": 523,
+      "division": "",
+      "url": "https://odusports.com/sports/field-hockey"
+    }
+  ],
+  "coverage_exceptions": []
+}

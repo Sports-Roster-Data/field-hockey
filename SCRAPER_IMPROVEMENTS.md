@@ -4,7 +4,7 @@
 > adding a Playwright-based browser fetch layer (`BrowserFetcher`), now the
 > default fetch strategy. Roster pages are rendered in headless Chromium instead
 > of fetched with plain HTTP, which gets past the Sidearm 403s and JavaScript
-> rendering. See `README_SCRAPER.md` for usage. The historical analysis below is
+> rendering. See `README.md` for current usage. The historical analysis below is
 > retained for context.
 
 ## Summary

@@ -5,7 +5,9 @@ of ``/roster/<year>``. When the classic URL 404s, the scraper must retry the
 ``/roster/season/<year>`` form before falling back to the bare ``/roster``.
 """
 
-from fhockey_roster_scraper import StandardScraper
+from bs4 import BeautifulSoup
+
+from fhockey_roster_scraper import SeasonVerifier, StandardScraper
 
 
 CARD_HTML = """
@@ -58,3 +60,103 @@ def test_season_url_fallback_recovers_players():
     # The classic URL was tried first, then the season-specific URL.
     assert "https://nusports.com/sports/field-hockey/roster/2026" in fetcher.requested
     assert "https://nusports.com/sports/field-hockey/roster/season/2026" in fetcher.requested
+
+
+def verify(title):
+    return SeasonVerifier.classify(BeautifulSoup(f"<html><title>{title}</title></html>", "html.parser"), "2026")
+
+
+def test_season_classifier_distinguishes_current_prior_and_unknown():
+    assert verify("2026 Field Hockey Roster") == "matched"
+    assert verify("2026-27 Field Hockey Roster") == "matched"
+    assert verify("2026-2027 Field Hockey Roster") == "matched"
+    assert verify("2025-26 Field Hockey Roster") == "mismatch"
+    assert verify("2025 Field Hockey Roster") == "mismatch"
+    assert verify("Field Hockey Roster") == "unknown"
+
+
+def test_footer_year_does_not_establish_season():
+    soup = BeautifulSoup(
+        "<html><head></head><body><footer>Copyright 2026</footer></body></html>", "html.parser"
+    )
+    assert SeasonVerifier.classify(soup, "2026") == "unknown"
+
+
+def test_bare_roster_requires_positive_page_match():
+    scraper = StandardScraper(fetcher=SeasonUrlFetcher(), scrape_profiles=False)
+    team = {"ncaa_id": 509, "team": "Northwestern", "url": "https://nusports.com/sports/field-hockey", "division": "D1"}
+    result = scraper._parse_roster_result(
+        team, "2026", "D1", 200, CARD_HTML.replace("Field Hockey 2026", "Field Hockey 2025"),
+        "https://nusports.com/sports/field-hockey/roster/2026",
+        "https://nusports.com/sports/field-hockey/roster",
+    )
+    assert result.status == "season_mismatch"
+
+
+def test_season_qualified_url_can_be_accepted_with_url_only_evidence():
+    scraper = StandardScraper(fetcher=SeasonUrlFetcher(), scrape_profiles=False)
+    team = {"ncaa_id": 509, "team": "Northwestern", "url": "https://nusports.com/sports/field-hockey", "division": "D1"}
+    result = scraper._parse_roster_result(
+        team, "2026", "D1", 200, CARD_HTML.replace("Field Hockey 2026", "Field Hockey Roster"),
+        "https://nusports.com/sports/field-hockey/roster/2026",
+        "https://nusports.com/sports/field-hockey/roster/2026",
+    )
+    assert result.status == "ok"
+    assert result.season_verification == "url_only"
+
+
+def test_wrong_season_200_response_triggers_season_url_fallback():
+    class WrongSeasonFetcher(SeasonUrlFetcher):
+        def fetch_many(self, items, wait_selector=None, wait_ms=None, concurrency=None):
+            norm = [(i if isinstance(i, tuple) else (i, None)) for i in items]
+            output = []
+            for url, _referer in norm:
+                self.requested.append(url)
+                if url.endswith("/roster/2026"):
+                    output.append((200, CARD_HTML.replace("Field Hockey 2026", "Field Hockey 2025")))
+                elif url.endswith("/roster/season/2026"):
+                    output.append((200, CARD_HTML))
+                else:
+                    output.append((404, None))
+            return output
+
+    fetcher = WrongSeasonFetcher()
+    scraper = StandardScraper(fetcher=fetcher, scrape_profiles=False)
+    teams = [{"ncaa_id": 509, "team": "Northwestern", "division": "D1",
+              "url": "https://nusports.com/sports/field-hockey"}]
+    result = scraper.scrape_rosters(teams, "2026")[0]
+    assert result.status == "ok"
+    assert result.source_url.endswith("/roster/season/2026")
+    assert [p.name for p in result.players] == ["Jane Doe"]
+
+
+def test_verified_sidearm_roster_url_is_tried_before_synthetic_fallbacks():
+    class ResolvedFetcher(SeasonUrlFetcher):
+        def fetch_many(self, items, wait_selector=None, wait_ms=None, concurrency=None):
+            for item in items:
+                url = item if isinstance(item, str) else item[0]
+                self.requested.append(url)
+            return [(200, CARD_HTML) for _ in items]
+
+    fetcher = ResolvedFetcher()
+    scraper = StandardScraper(fetcher=fetcher, scrape_profiles=False)
+    team = {
+        "ncaa_id": 509, "team": "Northwestern", "division": "D1",
+        "url": "https://nusports.com/sports/field-hockey",
+        "roster_url": "https://nusports.com/sports/field-hockey/roster",
+        "platform": "sidearm",
+    }
+    result = scraper.scrape_rosters([team], "2026")[0]
+    assert result.status == "ok"
+    assert fetcher.requested == [team["roster_url"]]
+
+
+def test_mixed_division_batch_preserves_each_team_division():
+    fetcher = SeasonUrlFetcher()
+    scraper = StandardScraper(fetcher=fetcher, scrape_profiles=False)
+    teams = [
+        {"ncaa_id": 1, "team": "One", "division": "D1", "url": "https://one.test/sports/field-hockey"},
+        {"ncaa_id": 2, "team": "Two", "division": "D3", "url": "https://two.test/sports/field-hockey"},
+    ]
+    results = scraper.scrape_rosters(teams, "2026")
+    assert [result.players[0].division for result in results] == ["D1", "D3"]

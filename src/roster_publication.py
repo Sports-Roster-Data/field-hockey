@@ -1,0 +1,604 @@
+#!/usr/bin/env python3
+"""Validate per-team roster caches and publish derived season artifacts.
+
+Per-team caches are the canonical dataset. Aggregate JSON/CSV and reports are
+always derived from a complete expected-team manifest, never from a subset of
+teams selected for a particular scrape.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import os
+import tempfile
+from collections import Counter
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Iterable, Sequence
+from urllib.parse import urlsplit, urlunsplit
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+VALID_DIVISIONS = {"D1", "D2", "D3"}
+PLAYER_FIELDS = [
+    "team", "season", "division", "name", "jersey", "position", "height",
+    "major", "hometown", "high_school", "previous_school", "url", "class",
+    "ncaa_id",
+]
+PROVENANCE_FIELDS = (
+    "schema_version", "season", "division", "fetched_at", "requested_url",
+    "source_url", "fetcher", "season_verification",
+)
+
+
+class PublicationError(RuntimeError):
+    """Raised when caches cannot safely produce a season publication."""
+
+    def __init__(self, problems: Iterable[str]):
+        self.problems = list(problems)
+        super().__init__("\n".join(self.problems))
+
+
+@dataclass
+class Snapshot:
+    season: str
+    teams: list[dict[str, Any]]
+    caches: list[dict[str, Any]]
+    players: list[dict[str, Any]]
+    zero_teams: list[dict[str, Any]]
+    failed_teams: list[dict[str, Any]]
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def normalize_season(value: str | int) -> str:
+    season = str(value)
+    if len(season) != 4 or not season.isdigit():
+        raise PublicationError([f"season must be a four-digit year, got {value!r}"])
+    return season
+
+
+def normalize_profile_url(url: str) -> str:
+    value = (url or "").strip()
+    if not value:
+        return ""
+    parts = urlsplit(value)
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), parts.query, ""))
+
+
+def player_report_key(ncaa_id: int, player: dict[str, Any]) -> str:
+    """Return the stable profile-backfill identity shared by writer/validator."""
+    profile_url = normalize_profile_url(player.get("url", ""))
+    if profile_url:
+        return f"{ncaa_id}:url:{profile_url}"
+    identity = {
+        field: (player.get(field) or "").strip().casefold()
+        for field in ("name", "jersey", "position", "class")
+    }
+    serialized = json.dumps(
+        identity, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    ).encode("utf-8")
+    digest = hashlib.sha256(serialized).hexdigest()
+    return f"{ncaa_id}:digest:{digest}"
+
+
+def atomic_text_dump(path: Path, value: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
+            handle.write(value)
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+
+
+def atomic_json_dump(path: Path, value: Any) -> None:
+    atomic_text_dump(path, json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+
+
+def atomic_csv_dump(path: Path, players: Sequence[dict[str, Any]]) -> None:
+    fieldnames = list(PLAYER_FIELDS)
+    for player in players:
+        for field in player:
+            if field not in fieldnames:
+                fieldnames.append(field)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(
+                handle, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n"
+            )
+            writer.writeheader()
+            writer.writerows(players)
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+
+
+def load_team_manifest(csv_path: str | Path, require_division: bool = False) -> list[dict[str, Any]]:
+    path = Path(csv_path)
+    teams: list[dict[str, Any]] = []
+    problems: list[str] = []
+    seen_ids: set[int] = set()
+    with open(path, newline="", encoding="utf-8-sig") as handle:
+        for line, row in enumerate(csv.DictReader(handle), start=2):
+            school = (row.get("school") or "").strip()
+            url = (row.get("url") or "").strip().rstrip("/")
+            division = (row.get("division") or "").strip().upper()
+            roster_url = (row.get("roster_url") or "").strip()
+            platform = (row.get("platform") or "").strip().lower()
+            try:
+                ncaa_id = int(row.get("org_id") or "")
+                if ncaa_id <= 0:
+                    raise ValueError
+            except ValueError:
+                problems.append(f"{path}:{line}: invalid org_id")
+                continue
+            if not school or not url.startswith(("https://", "http://")):
+                problems.append(f"{path}:{line}: school and official http(s) URL are required")
+            if roster_url and not roster_url.startswith(("https://", "http://")):
+                problems.append(f"{path}:{line}: roster_url must be an http(s) URL")
+            if require_division and division not in VALID_DIVISIONS:
+                problems.append(f"{path}:{line}: division must be D1, D2, or D3")
+            if division and division not in VALID_DIVISIONS:
+                problems.append(f"{path}:{line}: unknown division {division}")
+            if ncaa_id in seen_ids:
+                problems.append(f"{path}:{line}: duplicate org_id {ncaa_id}")
+            seen_ids.add(ncaa_id)
+            teams.append({
+                "team": school,
+                "ncaa_id": ncaa_id,
+                "url": url,
+                "division": division,
+                "roster_url": roster_url,
+                "platform": platform,
+            })
+    if not teams:
+        problems.append(f"{path}: no teams found")
+    if problems:
+        raise PublicationError(problems)
+    return teams
+
+
+def cache_path(raw_dir: str | Path, team: dict[str, Any], season: str) -> Path:
+    return Path(raw_dir) / "teams" / f"{team['ncaa_id']}_{season}.json"
+
+
+def _valid_timestamp(value: Any) -> bool:
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return parsed.tzinfo is not None
+
+
+def load_snapshot(
+    raw_dir: str | Path,
+    season: str | int,
+    teams: Sequence[dict[str, Any]],
+    historical: bool = False,
+) -> Snapshot:
+    season = normalize_season(season)
+    problems: list[str] = []
+    caches: list[dict[str, Any]] = []
+    players: list[dict[str, Any]] = []
+    zero_teams: list[dict[str, Any]] = []
+    failed_teams: list[dict[str, Any]] = []
+
+    for team in teams:
+        path = cache_path(raw_dir, team, season)
+        if not path.exists():
+            problems.append(f"missing cache: {path}")
+            continue
+        try:
+            with open(path, encoding="utf-8") as handle:
+                cache = json.load(handle)
+        except (OSError, json.JSONDecodeError) as error:
+            problems.append(f"unreadable cache {path}: {error}")
+            continue
+
+        cache_players = cache.get("players")
+        if not isinstance(cache_players, list):
+            problems.append(f"{path}: players must be a list")
+            continue
+        if cache.get("ncaa_id") != team["ncaa_id"]:
+            problems.append(f"{path}: NCAA ID does not match manifest")
+        if cache.get("team") != team["team"]:
+            problems.append(f"{path}: team name does not match manifest")
+        if (cache.get("url") or "").rstrip("/") != team["url"].rstrip("/"):
+            problems.append(f"{path}: base URL does not match manifest")
+        if not historical and (cache.get("roster_url") or "") != team.get("roster_url", ""):
+            problems.append(f"{path}: resolved roster URL does not match manifest")
+        if cache.get("player_count") != len(cache_players):
+            problems.append(f"{path}: player_count does not match players")
+        if not historical:
+            if cache.get("schema_version") != 2:
+                problems.append(f"{path}: unsupported or missing cache schema_version")
+            if str(cache.get("season")) != season:
+                problems.append(f"{path}: cache season is missing or incorrect")
+            if cache.get("division") != team.get("division", ""):
+                problems.append(f"{path}: division does not match manifest")
+
+        for index, player in enumerate(cache_players):
+            if player.get("ncaa_id") != team["ncaa_id"]:
+                problems.append(f"{path}: player {index} has wrong NCAA ID")
+            if str(player.get("season")) != season:
+                problems.append(f"{path}: player {index} has wrong season")
+            if not historical and player.get("division") != team.get("division", ""):
+                problems.append(f"{path}: player {index} has wrong division")
+
+        caches.append(cache)
+        base_report = {
+            "team": team["team"],
+            "ncaa_id": team["ncaa_id"],
+            "division": team.get("division", ""),
+            "url": team["url"],
+        }
+        status = cache.get("status", "")
+        if status == "ok" and cache_players:
+            players.extend(cache_players)
+        elif status == "empty" or (status == "ok" and not cache_players):
+            zero_teams.append(base_report)
+        else:
+            failed_teams.append({
+                **base_report,
+                "status": status or "unknown",
+                "error": cache.get("detail", ""),
+                "source_url": cache.get("source_url", ""),
+                "platform": cache.get("platform", ""),
+            })
+
+    if problems:
+        raise PublicationError(problems)
+    return Snapshot(season, list(teams), caches, players, zero_teams, failed_teams)
+
+
+def load_exceptions(path: str | Path | None) -> dict[int, dict[str, str]]:
+    if not path:
+        return {}
+    exceptions: dict[int, dict[str, str]] = {}
+    with open(path, newline="", encoding="utf-8-sig") as handle:
+        for line, row in enumerate(csv.DictReader(handle), start=2):
+            try:
+                ncaa_id = int(row.get("org_id") or "")
+            except ValueError as error:
+                raise PublicationError([f"{path}:{line}: invalid org_id"]) from error
+            if ncaa_id in exceptions:
+                raise PublicationError([f"{path}:{line}: duplicate exception for {ncaa_id}"])
+            if not (row.get("reason") or "").strip() or not (row.get("review_date") or "").strip():
+                raise PublicationError([f"{path}:{line}: reason and review_date are required"])
+            exceptions[ncaa_id] = dict(row)
+    return exceptions
+
+
+def assess_snapshot(
+    snapshot: Snapshot,
+    exceptions: dict[int, dict[str, str]] | None = None,
+    allow_partial: bool = False,
+    strict: bool = True,
+) -> tuple[dict[str, Any], list[str]]:
+    exceptions = exceptions or {}
+    problems: list[str] = []
+    expected_ids = {team["ncaa_id"] for team in snapshot.teams}
+    for ncaa_id in exceptions:
+        if ncaa_id not in expected_ids:
+            problems.append(f"coverage exception references unknown team {ncaa_id}")
+
+    uncovered = snapshot.zero_teams + snapshot.failed_teams
+    uncovered_ids = {team["ncaa_id"] for team in uncovered}
+    for team in uncovered:
+        ncaa_id = team["ncaa_id"]
+        if ncaa_id not in exceptions:
+            problems.append(f"unwaived {team.get('status', 'empty')} result: {team['team']} ({ncaa_id})")
+    for ncaa_id in exceptions.keys() - uncovered_ids:
+        problems.append(f"stale coverage exception for successful team {ncaa_id}")
+    if uncovered and exceptions and not allow_partial:
+        problems.append("coverage exceptions require explicit --allow-partial")
+
+    if strict:
+        for cache in snapshot.caches:
+            for field in PROVENANCE_FIELDS:
+                if not cache.get(field):
+                    problems.append(
+                        f"{cache.get('team', cache.get('ncaa_id'))}: missing provenance field {field}"
+                    )
+            if cache.get("fetched_at") and not _valid_timestamp(cache["fetched_at"]):
+                problems.append(f"{cache.get('team')}: fetched_at must be timezone-aware ISO-8601")
+            if cache.get("status") == "ok" and cache.get("season_verification") not in {
+                "matched", "url_only"
+            }:
+                problems.append(f"{cache.get('team')}: successful cache lacks accepted season verification")
+
+        blank_names = [p for p in snapshot.players if not (p.get("name") or "").strip()]
+        if blank_names:
+            problems.append(f"{len(blank_names)} player(s) have blank names")
+        profile_urls = [
+            (p.get("url") or "").strip() for p in snapshot.players if (p.get("url") or "").strip()
+        ]
+        duplicate_urls = sorted(url for url, count in Counter(profile_urls).items() if count > 1)
+        if duplicate_urls:
+            problems.append(f"{len(duplicate_urls)} duplicate profile URL(s) require review")
+        identities = [
+            (p.get("ncaa_id"), (p.get("name") or "").strip().casefold(), (p.get("jersey") or "").strip())
+            for p in snapshot.players
+        ]
+        duplicate_identities = sum(count - 1 for count in Counter(identities).values() if count > 1)
+        if duplicate_identities:
+            problems.append(f"{duplicate_identities} duplicate team/name/jersey row(s) require review")
+
+    divisions: dict[str, dict[str, int]] = {}
+    for team in snapshot.teams:
+        division = team.get("division") or "unassigned"
+        row = divisions.setdefault(division, {
+            "expected": 0, "successful": 0, "empty": 0, "failed": 0,
+            "unsupported": 0, "waived": 0, "players": 0,
+        })
+        row["expected"] += 1
+    successful_ids = {
+        cache.get("ncaa_id") for cache in snapshot.caches
+        if cache.get("status") == "ok" and cache.get("players")
+    }
+    players_by_team = Counter(p.get("ncaa_id") for p in snapshot.players)
+    for team in snapshot.teams:
+        division = team.get("division") or "unassigned"
+        ncaa_id = team["ncaa_id"]
+        if ncaa_id in successful_ids:
+            divisions[division]["successful"] += 1
+            divisions[division]["players"] += players_by_team[ncaa_id]
+        elif ncaa_id in {t["ncaa_id"] for t in snapshot.zero_teams}:
+            divisions[division]["empty"] += 1
+        else:
+            divisions[division]["failed"] += 1
+            failed = next((t for t in snapshot.failed_teams if t["ncaa_id"] == ncaa_id), {})
+            if failed.get("status") == "unsupported":
+                divisions[division]["unsupported"] += 1
+        if ncaa_id in exceptions:
+            divisions[division]["waived"] += 1
+
+    if problems and not uncovered:
+        publication_status = "invalid"
+    elif not uncovered:
+        publication_status = "complete"
+    elif allow_partial and len(exceptions) == len(uncovered):
+        publication_status = "partial"
+    else:
+        publication_status = "incomplete"
+    coverage = {
+        "season": snapshot.season,
+        "generated_at": utc_now(),
+        "publication_status": publication_status,
+        "expected_teams": len(snapshot.teams),
+        "successful_teams": len(successful_ids),
+        "player_count": len(snapshot.players),
+        "divisions": divisions,
+        "uncovered_teams": uncovered,
+        "coverage_exceptions": [exceptions[ncaa_id] for ncaa_id in sorted(exceptions)],
+        "validation_problems": problems,
+    }
+    return coverage, problems
+
+
+def publish_snapshot(
+    raw_dir: str | Path,
+    snapshot: Snapshot,
+    exceptions: dict[int, dict[str, str]] | None = None,
+    allow_partial: bool = False,
+    historical: bool = False,
+) -> dict[str, Any]:
+    raw_dir = Path(raw_dir)
+    coverage, problems = assess_snapshot(
+        snapshot, exceptions=exceptions, allow_partial=allow_partial, strict=not historical
+    )
+    # Rebuilds may expose incomplete data, but never conceal it. Promotion uses
+    # assess_snapshot separately and rejects any problems before writing.
+    coverage["validation_problems"] = problems
+    atomic_json_dump(raw_dir / "json" / f"rosters_fhockey_{snapshot.season}.json", snapshot.players)
+    atomic_csv_dump(raw_dir / "csv" / f"rosters_fhockey_{snapshot.season}.csv", snapshot.players)
+    atomic_json_dump(
+        raw_dir / "reports" / f"zero_players_fhockey_{snapshot.season}.json", snapshot.zero_teams
+    )
+    atomic_json_dump(
+        raw_dir / "reports" / f"failed_teams_fhockey_{snapshot.season}.json", snapshot.failed_teams
+    )
+    atomic_json_dump(
+        raw_dir / "reports" / f"coverage_fhockey_{snapshot.season}.json", coverage
+    )
+    return coverage
+
+
+def _validate_csv(raw_dir: Path, snapshot: Snapshot) -> list[str]:
+    path = raw_dir / "csv" / f"rosters_fhockey_{snapshot.season}.csv"
+    if not path.exists():
+        return [f"missing aggregate CSV: {path}"]
+    with open(path, newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    if len(rows) != len(snapshot.players):
+        return [f"CSV has {len(rows)} players; caches have {len(snapshot.players)}"]
+    problems = []
+    for index, (row, player) in enumerate(zip(rows, snapshot.players)):
+        for field in PLAYER_FIELDS:
+            expected = "" if player.get(field) is None else str(player.get(field, ""))
+            if row.get(field, "") != expected:
+                problems.append(f"CSV row {index + 2} differs in {field}")
+                break
+    return problems
+
+
+def validate_publication(raw_dir: str | Path, snapshot: Snapshot) -> list[str]:
+    raw_dir = Path(raw_dir)
+    problems = _validate_csv(raw_dir, snapshot)
+    json_path = raw_dir / "json" / f"rosters_fhockey_{snapshot.season}.json"
+    try:
+        with open(json_path, encoding="utf-8") as handle:
+            aggregate = json.load(handle)
+        if aggregate != snapshot.players:
+            problems.append("aggregate JSON does not equal manifest-ordered cache players")
+    except (OSError, json.JSONDecodeError) as error:
+        problems.append(f"unreadable aggregate JSON: {error}")
+
+    expected_reports = {
+        f"zero_players_fhockey_{snapshot.season}.json": snapshot.zero_teams,
+        f"failed_teams_fhockey_{snapshot.season}.json": snapshot.failed_teams,
+    }
+    for filename, expected in expected_reports.items():
+        path = raw_dir / "reports" / filename
+        try:
+            with open(path, encoding="utf-8") as handle:
+                actual = json.load(handle)
+            if actual != expected:
+                problems.append(f"report does not match caches: {filename}")
+        except (OSError, json.JSONDecodeError) as error:
+            problems.append(f"unreadable report {filename}: {error}")
+    return problems
+
+
+def validate_profile_report(
+    raw_dir: str | Path,
+    snapshot: Snapshot,
+    required: bool = False,
+) -> list[str]:
+    path = Path(raw_dir) / "reports" / f"profile_enrichment_fhockey_{snapshot.season}.json"
+    if not path.exists():
+        return [f"missing profile enrichment report: {path}"] if required else []
+    problems: list[str] = []
+    try:
+        with open(path, encoding="utf-8") as handle:
+            report = json.load(handle)
+    except (OSError, json.JSONDecodeError) as error:
+        return [f"unreadable profile enrichment report: {error}"]
+    if str(report.get("season")) != snapshot.season:
+        problems.append("profile report season does not match")
+    if report.get("player_count") != len(snapshot.players):
+        problems.append("profile report player_count does not match caches")
+    if not report.get("generated_at"):
+        problems.append("profile report lacks generated_at")
+    results = report.get("player_results")
+    if not isinstance(results, dict) or len(results) != len(snapshot.players):
+        problems.append("profile report player_results do not cover every player")
+        results = results if isinstance(results, dict) else {}
+    unstable = [key for key in results if ":url:" not in key and ":digest:" not in key]
+    if unstable:
+        problems.append(f"profile report has {len(unstable)} legacy/unstable identity key(s)")
+    expected_keys = {player_report_key(player["ncaa_id"], player) for player in snapshot.players}
+    if set(results) != expected_keys:
+        problems.append("profile report player identities do not match current caches")
+    summary = report.get("summary") or {}
+    for state in ("pending", "failed"):
+        if summary.get(state, 0):
+            problems.append(f"profile report has {summary[state]} {state} profile(s)")
+    expected_missing = {
+        field: sum(not (player.get(field) or "").strip() for player in snapshot.players)
+        for field in ("hometown", "high_school", "previous_school")
+    }
+    if report.get("after_missing") != expected_missing:
+        problems.append("profile report after_missing does not match caches")
+    return problems
+
+
+def promote_snapshot(
+    source: str | Path,
+    destination: str | Path,
+    snapshot: Snapshot,
+) -> None:
+    source, destination = Path(source), Path(destination)
+    for team in snapshot.teams:
+        path = cache_path(source, team, snapshot.season)
+        with open(path, encoding="utf-8") as handle:
+            value = json.load(handle)
+        atomic_json_dump(cache_path(destination, team, snapshot.season), value)
+
+    relative_paths = [
+        Path("json") / f"rosters_fhockey_{snapshot.season}.json",
+        Path("csv") / f"rosters_fhockey_{snapshot.season}.csv",
+        Path("reports") / f"zero_players_fhockey_{snapshot.season}.json",
+        Path("reports") / f"failed_teams_fhockey_{snapshot.season}.json",
+        Path("reports") / f"profile_enrichment_fhockey_{snapshot.season}.json",
+        Path("reports") / f"coverage_fhockey_{snapshot.season}.json",
+    ]
+    for relative in relative_paths:
+        source_path = source / relative
+        if source_path.exists():
+            atomic_text_dump(destination / relative, source_path.read_text(encoding="utf-8"))
+
+
+def _add_common(parser: argparse.ArgumentParser, raw_default: bool = True) -> None:
+    parser.add_argument("--season", required=True)
+    parser.add_argument("--teams-csv", default=str(REPO_ROOT / "teams.csv"))
+    if raw_default:
+        parser.add_argument("--raw-dir", default=str(REPO_ROOT / "data" / "raw"))
+    parser.add_argument("--coverage-exceptions")
+    parser.add_argument("--allow-partial", action="store_true")
+
+
+def _load(args: argparse.Namespace, historical: bool = False) -> Snapshot:
+    teams = load_team_manifest(args.teams_csv, require_division=not historical)
+    raw_dir = args.raw_dir if hasattr(args, "raw_dir") else args.source
+    return load_snapshot(raw_dir, args.season, teams, historical=historical)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    subparsers = parser.add_subparsers(dest="command", required=True)
+    for command in ("rebuild", "rebuild-historical", "validate"):
+        subparser = subparsers.add_parser(command)
+        _add_common(subparser)
+        if command == "validate":
+            subparser.add_argument("--strict", action="store_true")
+    promote = subparsers.add_parser("promote")
+    _add_common(promote, raw_default=False)
+    promote.add_argument("--source", required=True)
+    promote.add_argument("--dest", required=True)
+    promote.add_argument("--strict", action="store_true")
+
+    args = parser.parse_args()
+    historical = args.command == "rebuild-historical"
+    snapshot = _load(args, historical=historical)
+    exceptions = load_exceptions(args.coverage_exceptions)
+    raw_dir = Path(args.raw_dir if hasattr(args, "raw_dir") else args.source)
+
+    if args.command in {"rebuild", "rebuild-historical"}:
+        coverage = publish_snapshot(
+            raw_dir, snapshot, exceptions=exceptions,
+            allow_partial=args.allow_partial, historical=historical,
+        )
+        print(json.dumps(coverage, indent=2))
+        return
+
+    coverage, problems = assess_snapshot(
+        snapshot, exceptions=exceptions, allow_partial=args.allow_partial,
+        strict=(args.strict or args.command == "promote") and not historical,
+    )
+    if args.command == "validate":
+        problems.extend(validate_publication(raw_dir, snapshot))
+        problems.extend(validate_profile_report(raw_dir, snapshot, required=False))
+        if problems:
+            raise PublicationError(problems)
+        print(json.dumps(coverage, indent=2))
+        return
+
+    problems.extend(validate_profile_report(raw_dir, snapshot, required=True))
+    if problems:
+        raise PublicationError(problems)
+    coverage = publish_snapshot(
+        raw_dir, snapshot, exceptions=exceptions, allow_partial=args.allow_partial
+    )
+    problems.extend(validate_publication(raw_dir, snapshot))
+    if problems:
+        raise PublicationError(problems)
+    promote_snapshot(raw_dir, args.dest, snapshot)
+    print(json.dumps(coverage, indent=2))
+
+
+if __name__ == "__main__":
+    main()

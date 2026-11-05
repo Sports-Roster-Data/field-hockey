@@ -4,7 +4,7 @@ Enhance an existing roster CSV by scraping individual player profile pages
 for missing details.
 
 Usage:
-    uv run src/enhance_roster_data.py --input rosters_fhockey_2025.csv --output rosters_enhanced.csv
+    uv run src/enhance_roster_data.py --input rosters_fhockey_2026.csv --output rosters_enhanced.csv
 """
 
 import csv

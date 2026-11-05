@@ -1,0 +1,40 @@
+{
+  "season": "2021",
+  "generated_at": "2026-11-05T12:05:42.583515+00:00",
+  "publication_status": "incomplete",
+  "expected_teams": 82,
+  "successful_teams": 79,
+  "player_count": 1872,
+  "divisions": {
+    "unassigned": {
+      "expected": 82,
+      "successful": 79,
+      "empty": 3,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 1872
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "California",
+      "ncaa_id": 107,
+      "division": "",
+      "url": "https://calbears.com/sports/field-hockey"
+    },
+    {
+      "team": "Maine",
+      "ncaa_id": 380,
+      "division": "",
+      "url": "https://goblackbears.com/sports/field-hockey"
+    },
+    {
+      "team": "UConn",
+      "ncaa_id": 164,
+      "division": "",
+      "url": "https://uconnhuskies.com/sports/field-hockey"
+    }
+  ],
+  "coverage_exceptions": []
+}

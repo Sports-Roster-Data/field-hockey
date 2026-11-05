@@ -10,7 +10,7 @@ NCAA Field Hockey roster scraper based on the women's soccer scraper architectur
   - Modern Sidearm layouts: list (`roster-list-item`), card
     (`roster-card-item`, several field-markup variants), and the `s-person-card`
     design system
-  - Table-based rosters
+  - Table-based rosters, including PrestoSports semantic `data-field` rows
 - Filters out coaches and support staff (who share the same markup as players on
   modern layouts) by requiring a jersey number
 - Extracts player data:
@@ -35,6 +35,41 @@ uv run playwright install chromium   # one-time: download the browser used for f
 
 `uv run` executes commands inside the managed environment, so no manual
 activation is needed.
+
+## Team directory and divisions
+
+`teams.csv` is the expected-team manifest for the 2026 season. It contains every
+reconciled NCAA field-hockey program with `school`, `org_id`, `url`, `division`
+(`D1`, `D2`, or `D3`), `roster_url`, and `platform`. The optional resolved
+`roster_url` records the official 2026 roster page; `url` remains the sport or
+athletics base used for provenance and Sidearm fallbacks. Division values flow
+through each per-team cache into the player JSON and CSV.
+
+The manifest is reproducible offline from hash-checked source snapshots in
+`data/sources/2026/` and reviewed mappings in
+`data/manifests/team_overrides_2026.csv`:
+
+```bash
+# Rebuild offline from committed snapshots and overrides
+uv run src/discover_teams.py build --output teams.csv
+
+# Refresh the source population and resolve official roster links when needed
+uv run src/discover_teams.py import
+uv run src/discover_teams.py resolve --workers 6
+```
+
+The source population is the NCAA Membership Directory's `WFH` listing for
+academic year 2027 (fall 2026), not the older 82-row CSV. The imported snapshot
+contains 281 active sponsors: 82 in D1, 34 in D2, and 165 in D3. These counts
+are source metadata, not hardcoded validity rules. The importer preserves the
+raw response and its hash because the endpoint exposes the current academic
+year.
+
+The build writes `teams.csv` and `data/manifests/team_directory_2026.json` with
+source provenance and per-division counts. Conflicting school names/URLs,
+unresolved NCAA IDs, and unofficial roster URLs stop the build rather than
+being silently guessed. The original 82-team Division I input is preserved as
+`data/manifests/teams_2021_2025.csv` for historical aggregate rebuilds.
 
 ## Fetching strategy
 
@@ -62,6 +97,11 @@ that 404s, retries in waves against the URL forms modern Sidearm sites use:
 1. `{base}/roster/season/{season}` — the current Sidearm season-specific form
 2. `{base}/roster` — the bare (current-season) roster
 3. `{base}/roster.aspx` — legacy
+
+When the manifest supplies a non-Sidearm `roster_url` (for example,
+`/sports/fh/2026-27/roster` on PrestoSports), the scraper uses that verified
+URL directly instead of forcing a Sidearm path. Academic-year paths such as
+`2026-27` count as season-qualified URLs.
 
 This is why a team whose classic `/roster/{season}` URL 404s (e.g. Northwestern)
 is still scraped correctly. Sites that label seasons by academic year (e.g.
@@ -97,25 +137,25 @@ Paths default to the repository root, so these work from any directory.
 ### Scrape all teams
 
 ```bash
-uv run src/fhockey_roster_scraper.py --season 2025
+uv run src/fhockey_roster_scraper.py --season 2026
 ```
 
 ### Scrape first 10 teams (testing)
 
 ```bash
-uv run src/fhockey_roster_scraper.py --limit 10 --season 2025
+uv run src/fhockey_roster_scraper.py --limit 10 --season 2026
 ```
 
 ### Scrape specific team
 
 ```bash
-uv run src/fhockey_roster_scraper.py --team 457 --season 2025
+uv run src/fhockey_roster_scraper.py --team 457 --season 2026
 ```
 
 ### Fastest run (skip profile pages)
 
 ```bash
-uv run src/fhockey_roster_scraper.py --profiles never --season 2025
+uv run src/fhockey_roster_scraper.py --profiles never --season 2026
 ```
 
 ### Backfill stored profile URLs without re-scraping rosters
@@ -131,7 +171,12 @@ uv run src/backfill_profile_details.py --season 2026 --fetch browser \
 ```
 
 Failed profile pages are retried on the next run; pass `--retry-all` to revisit
-pages already recorded as successfully checked.
+pages already recorded as successfully checked. Resume identities use the NCAA
+team ID plus normalized profile URL, with a deterministic digest for URL-less
+players. Roster reordering therefore does not transfer one player's status to
+another. Legacy roster-index statuses are not reused, and reports prune players
+who no longer appear in the expected caches. Profile updates preserve the
+original roster-fetch provenance.
 
 To revisit only players still missing a particular detail after parser changes:
 
@@ -146,19 +191,19 @@ Biography-derived high-school values are stored with their evidence under
 ### Tune concurrency
 
 ```bash
-uv run src/fhockey_roster_scraper.py --concurrency 10 --per-host 3 --season 2025
+uv run src/fhockey_roster_scraper.py --concurrency 10 --per-host 3 --season 2026
 ```
 
 ### Plain HTTP instead of a browser
 
 ```bash
-uv run src/fhockey_roster_scraper.py --fetch requests --season 2025
+uv run src/fhockey_roster_scraper.py --fetch requests --season 2026
 ```
 
 ### Custom teams CSV / output directory
 
 ```bash
-uv run src/fhockey_roster_scraper.py --teams-csv path/to/teams.csv --output-dir data/output --season 2025
+uv run src/fhockey_roster_scraper.py --teams-csv path/to/teams.csv --output-dir data/output --season 2026
 ```
 
 ## Caching and resume
@@ -169,6 +214,77 @@ returned an empty roster, and automatically **retries** teams that previously
 failed — so an interrupted run resumes without re-scraping everything. Use
 `--refresh` to ignore the cache and re-scrape all teams.
 
+Caches also record a schema version, season, division, UTC fetch timestamp,
+requested and selected roster URLs, fetcher, platform, and season-verification
+outcome. Cache reuse validates team identity, base URL, season, division, and
+schema. New caches use schema version 2; older caches are re-scraped rather than
+silently trusted as current data.
+
+A season is identified as fall 2026 / academic `2026-27`. Explicit wrong-season
+pages trigger the remaining fallbacks and are never published as 2026. Bare
+`/roster` and `/roster.aspx` fallbacks require positive page-season evidence;
+an explicitly season-qualified URL with no page label is recorded as
+`url_only`.
+
+## Publication, validation, and staging
+
+Per-team caches are canonical. Aggregate JSON/CSV and reports are derived from
+**every team in the manifest**, in manifest order. A `--team` or `--limit` run
+updates only the selected caches and then rebuilds from the complete cache set;
+it no longer replaces a full-season aggregate with a one-team subset. Missing
+or invalid caches prevent replacement of an existing aggregate. Zero/failed
+reports are always written, including `[]` when no problems remain.
+
+Use a clean staging directory for a full refresh:
+
+```bash
+STAGE=data/staging/2026-all-divisions
+uv run src/fhockey_roster_scraper.py --season 2026 --teams-csv teams.csv \
+  --output-dir "$STAGE" --fetch browser --profiles never --refresh
+uv run src/roster_publication.py validate --season 2026 --teams-csv teams.csv \
+  --raw-dir "$STAGE" --strict
+uv run src/backfill_profile_details.py --season 2026 --teams-csv teams.csv \
+  --output-dir "$STAGE" --fetch browser
+uv run src/roster_publication.py validate --season 2026 --teams-csv teams.csv \
+  --raw-dir "$STAGE" --strict
+uv run src/roster_publication.py promote --season 2026 --teams-csv teams.csv \
+  --source "$STAGE" --dest data/raw --strict
+```
+
+Promotion validates the complete candidate before its first destination write,
+then atomically replaces only expected target-season files. Aggregates and
+coverage are written last. Staging data is ignored by Git.
+
+By default, every discovered program must have a successful, nonempty roster.
+If an official site remains unavailable, document the team in
+`data/manifests/coverage_exceptions_2026.csv` with its NCAA ID, reason, attempted
+URL, review date, and latest error. Then add `--allow-partial
+--coverage-exceptions data/manifests/coverage_exceptions_2026.csv` to validation
+and promotion. This produces `publication_status: "partial"` and lists every
+uncovered team in `data/raw/reports/coverage_fhockey_2026.json`; exceptions are
+never silent.
+
+Rebuild derived outputs without fetching:
+
+```bash
+uv run src/roster_publication.py rebuild --season 2026 --teams-csv teams.csv \
+  --raw-dir data/raw
+```
+
+Rebuild the historical Division I aggregates from their existing caches without
+rewriting any historical roster cache:
+
+```bash
+for YEAR in 2021 2022 2023 2024 2025; do
+  uv run src/roster_publication.py rebuild-historical --season "$YEAR" \
+    --teams-csv data/manifests/teams_2021_2025.csv --raw-dir data/raw
+done
+```
+
+Historical caches are not normalized or re-scraped by this command. Their known
+blank names and duplicate rows remain as legacy data-quality warnings; the
+rebuild restores complete aggregates without silently changing those rosters.
+
 ## Testing
 
 ```bash
@@ -178,18 +294,24 @@ uv run pytest
 Unit tests cover the field extractors and label matching; parser tests cover the
 classic card-list and table roster formats against fixture HTML; `test_new_layouts.py`
 covers each modern layout (list, card variants, `s-person-card`) and staff
-filtering; `test_season_url.py` covers the `/roster/season/{season}` URL
-fallback; and a browser test renders a local fixture page through Playwright
-(skipped automatically if Chromium is unavailable).
+filtering; `test_prestosports.py` covers semantic PrestoSports rows;
+`test_season_url.py` covers direct URLs, academic-year labels, wrong-season
+fallbacks, and mixed divisions; `test_publication.py` covers cache/aggregate
+parity, promotion safety, and coverage exceptions; and `test_discover_teams.py`
+covers offline source snapshots and roster-link resolution. A browser test
+renders a local fixture page through Playwright (skipped automatically if
+Chromium is unavailable).
 
 ## Output
 
 The scraper generates the following output files:
 
-- `data/raw/json/rosters_fhockey_2025.json` - All player data in JSON format
-- `data/raw/csv/rosters_fhockey_2025.csv` - All player data in CSV format
-- `data/raw/reports/zero_players_fhockey_2025.json` - Teams with zero players found
-- `data/raw/reports/failed_teams_fhockey_2025.json` - Teams that failed to scrape
+- `data/raw/json/rosters_fhockey_2026.json` - All player data in JSON format
+- `data/raw/csv/rosters_fhockey_2026.csv` - All player data in CSV format
+- `data/raw/reports/zero_players_fhockey_2026.json` - Teams with zero players found
+- `data/raw/reports/failed_teams_fhockey_2026.json` - Failed, unsupported, or wrong-season teams
+- `data/raw/reports/profile_enrichment_fhockey_2026.json` - Resumable profile results and missing-field counts
+- `data/raw/reports/coverage_fhockey_2026.json` - Per-division coverage, validation problems, and reviewed exceptions
 
 ## Known Limitations
 

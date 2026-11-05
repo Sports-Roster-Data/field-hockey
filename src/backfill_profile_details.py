@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Backfill roster detail fields from the profile URLs already in team caches.
 
-This intentionally does not re-fetch roster pages.  It updates the existing
-per-team cache files in small, resumable batches, then rebuilds the aggregate
-JSON and CSV from those cache files.
+This intentionally does not re-fetch roster pages. It updates the existing
+per-team cache files in small, resumable batches, then publishes the aggregate
+artifacts from the complete expected-team snapshot.
 """
 
 import argparse
-import csv
 import json
 import logging
 from collections import Counter
@@ -23,19 +22,21 @@ from fhockey_roster_scraper import (
     build_fetcher,
     parse_player_profile,
 )
+from roster_publication import (
+    atomic_json_dump,
+    load_snapshot,
+    load_team_manifest,
+    normalize_profile_url,
+    normalize_season,
+    player_report_key,
+    publish_snapshot,
+    utc_now,
+)
 
 
 logger = logging.getLogger(__name__)
 TARGET_FIELDS = ("hometown", "high_school", "previous_school")
 FINAL_STATES = {"updated", "no_values", "not_needed"}
-
-
-def atomic_json_dump(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temp_path = path.with_suffix(path.suffix + ".tmp")
-    with open(temp_path, "w", encoding="utf-8") as handle:
-        json.dump(value, handle, indent=2)
-    temp_path.replace(path)
 
 
 def field_counts(players: Iterable[Dict[str, Any]]) -> Dict[str, int]:
@@ -55,35 +56,38 @@ def needs_backfill(player: Dict[str, Any]) -> bool:
 class ProfileBackfiller:
     def __init__(self, raw_dir: Path, season: str, fetch_mode: str = "auto",
                  concurrency: int = 6, per_host: int = 3,
-                 delay_min: float = 0.3, delay_max: float = 0.8):
-        self.raw_dir = raw_dir
-        self.season = str(season)
+                 delay_min: float = 0.3, delay_max: float = 0.8,
+                 teams_csv: Path = None, historical: bool = None):
+        self.raw_dir = Path(raw_dir)
+        self.season = normalize_season(season)
+        self.teams_csv = Path(teams_csv) if teams_csv is not None else REPO_ROOT / "teams.csv"
+        self.historical = self.season < "2026" if historical is None else historical
         self.fetcher = build_fetcher(
             fetch_mode, max_concurrency=concurrency, max_per_host=per_host,
             min_delay=delay_min, max_delay=delay_max,
         )
-        self.report_path = raw_dir / "reports" / f"profile_enrichment_fhockey_{season}.json"
+        self.report_path = self.raw_dir / "reports" / f"profile_enrichment_fhockey_{season}.json"
         self.deduplicated_school_fields = 0
         self.reclassified_high_schools = 0
+        self.snapshot = None
 
     def close(self) -> None:
         self.fetcher.close()
 
-    def _cache_paths(self) -> List[Path]:
-        return sorted((self.raw_dir / "teams").glob(f"*_{self.season}.json"))
-
     def _load_caches(self) -> List[Tuple[Path, Dict[str, Any]]]:
-        caches = []
-        for path in self._cache_paths():
-            with open(path, encoding="utf-8") as handle:
-                cache = json.load(handle)
-            if cache.get("status") == "ok":
-                caches.append((path, cache))
-        return caches
+        teams = load_team_manifest(self.teams_csv, require_division=not self.historical)
+        self.snapshot = load_snapshot(
+            self.raw_dir, self.season, teams, historical=self.historical
+        )
+        return [
+            (self.raw_dir / "teams" / f"{cache['ncaa_id']}_{self.season}.json", cache)
+            for cache in self.snapshot.caches
+            if cache.get("status") == "ok"
+        ]
 
     @staticmethod
-    def _player_key(cache: Dict[str, Any], index: int) -> str:
-        return f"{cache.get('ncaa_id')}:{index}"
+    def _player_key(cache: Dict[str, Any], player: Dict[str, Any]) -> str:
+        return player_report_key(cache["ncaa_id"], player)
 
     def _load_previous_report(self) -> Dict[str, Any]:
         if not self.report_path.exists():
@@ -103,6 +107,7 @@ class ProfileBackfiller:
         statuses = Counter(result["status"] for result in results.values())
         report = {
             "season": self.season,
+            "generated_at": utc_now(),
             "target_fields": list(TARGET_FIELDS),
             "player_count": len(players),
             "before_missing": baseline,
@@ -121,37 +126,36 @@ class ProfileBackfiller:
         }
         atomic_json_dump(self.report_path, report)
 
-    def _rebuild_aggregates(self, caches: List[Tuple[Path, Dict[str, Any]]]) -> None:
-        players = [player for _, cache in caches for player in cache.get("players", [])]
-        atomic_json_dump(self.raw_dir / "json" / f"rosters_fhockey_{self.season}.json", players)
-
-        csv_path = self.raw_dir / "csv" / f"rosters_fhockey_{self.season}.csv"
-        csv_path.parent.mkdir(parents=True, exist_ok=True)
-        temp_path = csv_path.with_suffix(csv_path.suffix + ".tmp")
-        fieldnames: List[str] = []
-        for player in players:
-            for field in player:
-                if field not in fieldnames:
-                    fieldnames.append(field)
-        with open(temp_path, "w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(
-                handle, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n"
-            )
-            writer.writeheader()
-            writer.writerows(players)
-        temp_path.replace(csv_path)
-
     def run(self, batch_size: int = 50, retry_all: bool = False,
             max_profiles: int = None, retry_no_values: bool = False,
             retry_field: str = None, normalize_only: bool = False) -> Dict[str, Any]:
         caches = self._load_caches()
-        if not caches:
-            raise RuntimeError(f"No successful {self.season} team caches found in {self.raw_dir / 'teams'}")
-
         players = [player for _, cache in caches for player in cache.get("players", [])]
         prior_report = self._load_previous_report()
         prior_results = prior_report.get("player_results", {})
-        baseline = prior_report.get("before_missing") or field_counts(players)
+        if not isinstance(prior_results, dict):
+            prior_results = {}
+
+        entries = []
+        current_keys = set()
+        for cache_index, (_, cache) in enumerate(caches):
+            for player_index, player in enumerate(cache.get("players", [])):
+                key = self._player_key(cache, player)
+                if key in current_keys:
+                    raise ValueError(
+                        f"Player identity collision for {key}; "
+                        "URL-less rows must differ in name, jersey, position, or class"
+                    )
+                current_keys.add(key)
+                entries.append((cache_index, player_index, key))
+
+        # A report from a different roster cannot provide a meaningful baseline.
+        # In particular, legacy ncaa_id:index keys are never matched to a reordered roster.
+        if prior_report and set(prior_results) == current_keys and prior_report.get("before_missing"):
+            baseline = prior_report["before_missing"]
+        else:
+            baseline = field_counts(players)
+
         deduplicated_now = 0
         reclassified_now = 0
         for path, cache in caches:
@@ -164,6 +168,8 @@ class ProfileBackfiller:
                     reclassified_now += 1
                     cache_changed = True
             if cache_changed:
+                # Rewrite the complete cache object so roster timestamps and all
+                # scraper provenance fields remain intact.
                 atomic_json_dump(path, cache)
         self.deduplicated_school_fields = (
             prior_report.get("deduplicated_school_fields", 0) + deduplicated_now
@@ -174,37 +180,39 @@ class ProfileBackfiller:
         results: Dict[str, Dict[str, Any]] = {}
         targets = []
 
-        for cache_index, (_, cache) in enumerate(caches):
-            for player_index, player in enumerate(cache.get("players", [])):
-                key = self._player_key(cache, player_index)
-                prior = prior_results.get(key, {})
-                record = dict(prior)
-                record.update({
-                    "team": cache.get("team", ""),
-                    "ncaa_id": cache.get("ncaa_id"),
-                    "name": player.get("name", ""),
-                    "url": player.get("url", ""),
-                    "status": prior.get("status", "pending"),
-                })
-                results[key] = record
-                if normalize_only:
-                    continue
-                if not needs_backfill(player):
-                    record["status"] = "not_needed"
-                elif prior.get("status") == "not_needed":
-                    # Reports written by an interrupted older run used
-                    # "not_needed" as a placeholder for unvisited players.
-                    # A still-incomplete row is therefore pending, not final.
-                    record["status"] = "pending"
+        for cache_index, player_index, key in entries:
+            cache = caches[cache_index][1]
+            player = cache["players"][player_index]
+            prior = prior_results.get(key, {})
+            if not isinstance(prior, dict):
+                prior = {}
+            record = dict(prior)
+            record.update({
+                "team": cache.get("team", ""),
+                "ncaa_id": cache.get("ncaa_id"),
+                "name": player.get("name", ""),
+                "url": player.get("url", ""),
+                "status": prior.get("status", "pending"),
+            })
+            results[key] = record
+            if normalize_only:
+                continue
+            if not needs_backfill(player):
+                record["status"] = "not_needed"
+            elif prior.get("status") == "not_needed":
+                # Reports written by an interrupted older run used
+                # "not_needed" as a placeholder for unvisited players.
+                # A still-incomplete row is therefore pending, not final.
+                record["status"] = "pending"
+                targets.append((cache_index, player_index, key))
+            elif retry_field:
+                if not (player.get(retry_field) or "").strip():
                     targets.append((cache_index, player_index, key))
-                elif retry_field:
-                    if not (player.get(retry_field) or '').strip():
-                        targets.append((cache_index, player_index, key))
-                elif retry_no_values:
-                    if prior.get("status") == "no_values":
-                        targets.append((cache_index, player_index, key))
-                elif retry_all or prior.get("status") not in FINAL_STATES:
+            elif retry_no_values:
+                if prior.get("status") == "no_values":
                     targets.append((cache_index, player_index, key))
+            elif retry_all or prior.get("status") not in FINAL_STATES:
+                targets.append((cache_index, player_index, key))
 
         if max_profiles is not None:
             targets = targets[:max(0, max_profiles)]
@@ -254,7 +262,7 @@ class ProfileBackfiller:
                 atomic_json_dump(path, cache)
             self._write_report(baseline, caches, results)
 
-        self._rebuild_aggregates(caches)
+        publish_snapshot(self.raw_dir, self.snapshot, historical=self.historical)
         self._write_report(baseline, caches, results)
         with open(self.report_path, encoding="utf-8") as handle:
             return json.load(handle)
@@ -263,6 +271,8 @@ class ProfileBackfiller:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Backfill cached roster profiles without re-scraping rosters")
     parser.add_argument("--season", required=True, help="Roster season to backfill")
+    parser.add_argument("--teams-csv", default=str(REPO_ROOT / "teams.csv"),
+                        help="Expected-team manifest (default: repository teams.csv)")
     parser.add_argument("--output-dir", default=str(REPO_ROOT / "data" / "raw"),
                         help="Raw data directory containing teams/, json/, csv/, and reports/")
     parser.add_argument("--fetch", choices=("auto", "browser", "requests"), default="auto")
@@ -286,7 +296,7 @@ def main() -> None:
 
     backfiller = ProfileBackfiller(
         Path(args.output_dir), args.season, args.fetch, args.concurrency, args.per_host,
-        args.delay_min, args.delay_max,
+        args.delay_min, args.delay_max, teams_csv=Path(args.teams_csv),
     )
     try:
         report = backfiller.run(

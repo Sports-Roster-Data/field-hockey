@@ -4,8 +4,8 @@ NCAA Field Hockey Roster Scraper
 Adapted from women's soccer scraper for field hockey
 
 Usage:
-    uv run src/fhockey_roster_scraper.py --season 2025
-    uv run src/fhockey_roster_scraper.py --team 457 --season 2025
+    uv run src/fhockey_roster_scraper.py --season 2026
+    uv run src/fhockey_roster_scraper.py --team 457 --season 2026
 
 Fetching:
     By default the scraper renders team roster pages in a real headless
@@ -33,6 +33,16 @@ import requests
 from bs4 import BeautifulSoup
 import tldextract
 
+from roster_publication import (
+    PublicationError,
+    atomic_json_dump,
+    load_snapshot,
+    load_team_manifest,
+    normalize_season,
+    publish_snapshot,
+    utc_now,
+)
+
 try:
     import cloudscraper
     CLOUDSCRAPER_AVAILABLE = True
@@ -45,6 +55,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
+
+DEFAULT_SEASON = "2026"
+CACHE_SCHEMA_VERSION = 2
 
 DEFAULT_USER_AGENT = (
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -97,8 +110,13 @@ class Player:
 class TeamResult:
     """Outcome of scraping a single team's roster."""
     players: List[Player] = field(default_factory=list)
-    status: str = "empty"   # ok | empty | http_error | error
+    status: str = "empty"   # ok | empty | unsupported | http_error | season_* | error
     detail: str = ""
+    fetched_at: str = ""
+    requested_url: str = ""
+    source_url: str = ""
+    season_verification: str = "unknown"
+    platform: str = ""
 
 
 # ============================================================================
@@ -595,44 +613,43 @@ def parse_player_profile(html, store, audit: Optional[Dict[str, Any]] = None) ->
 # ============================================================================
 
 class SeasonVerifier:
-    """Verify season on roster pages"""
+    """Classify the season identified by roster-relevant page headings."""
 
     @staticmethod
-    def verify_season_on_page(html, season: str) -> bool:
-        """
-        Check if the expected season appears on the page.
-
-        Looks at the page title and headings rather than the whole page text,
-        because copyright footers (e.g. "(c) 2025") contain the year on almost
-        every page and would make this check meaningless.
-        """
+    def classify(html, season: str) -> str:
         candidates = []
         if html.title and html.title.get_text():
             candidates.append(html.title.get_text())
         for tag in html.find_all(['h1', 'h2', 'h3']):
             candidates.append(tag.get_text())
         text = ' '.join(candidates)
-
-        # Fall back to full page text only if we found no title/headings
         if not text.strip():
-            text = html.get_text()
+            return 'unknown'
 
-        # Check for season year (e.g., '2025')
-        if season in text:
-            return True
-
-        # Check for season range (e.g., '2024-25' or '2024-2025' when season is '2025')
+        text = re.sub(r'[–—]', '-', text)
         try:
-            year = int(season)
-            prev_year = str(year - 1)
-            if f"{prev_year}-{str(year)[-2:]}" in text:
-                return True
-            if f"{prev_year}-{year}" in text:
-                return True
+            expected = int(season)
         except ValueError:
-            pass
+            return 'unknown'
 
-        return False
+        ranges = list(re.finditer(r'\b(20\d{2})\s*-\s*(20\d{2}|\d{2})\b', text))
+        for match in ranges:
+            if int(match.group(1)) == expected:
+                return 'matched'
+
+        # Remove academic-year ranges before looking for a standalone year, so
+        # the ending year in 2025-26 cannot satisfy a fall-2026 request.
+        without_ranges = re.sub(r'\b20\d{2}\s*-\s*(?:20\d{2}|\d{2})\b', ' ', text)
+        if re.search(rf'(?<!\d){expected}(?!\d)', without_ranges):
+            return 'matched'
+        if ranges or re.search(r'\b20\d{2}\b', without_ranges):
+            return 'mismatch'
+        return 'unknown'
+
+    @staticmethod
+    def verify_season_on_page(html, season: str) -> bool:
+        """Backward-compatible boolean wrapper around three-way verification."""
+        return SeasonVerifier.classify(html, season) == 'matched'
 
 
 # ============================================================================
@@ -1094,78 +1111,146 @@ class StandardScraper:
         return result
 
     def scrape_rosters(self, teams: List[Dict], season: str, division: str = "") -> List[TeamResult]:
-        """
-        Fetch and parse roster pages for several teams concurrently (no profile
-        enrichment). Returns a TeamResult per team, aligned to `teams` order.
+        """Fetch roster candidates concurrently and return one result per team.
 
-        404s on the season-specific URL are retried in waves (/roster, then
-        /roster.aspx) so the fallback logic still applies under concurrency.
+        A 404, empty/unsupported page, or wrong-season page advances to the next
+        known URL form. Bare current-roster URLs are accepted only with positive
+        page-season evidence.
         """
-        # entries: [team, current_url, referer]
         entries = []
-        for t in teams:
-            fmt = TeamConfig.get_url_format(t['ncaa_id'], t['url'])
-            url = URLBuilder.build_roster_url(t['url'], season, fmt)
-            entries.append([t, url, self._referer_for(t['url']) or t['url']])
+        for team in teams:
+            fmt = TeamConfig.get_url_format(team['ncaa_id'], team['url'])
+            season_url = URLBuilder.build_roster_url(team['url'], season, fmt)
+            base = team['url'].rstrip('/')
+            resolved_url = team.get('roster_url', '')
+            sidearm = (
+                team.get('platform') in ('', 'sidearm')
+                or '/sports/field-hockey' in base
+                or '/sports/fhockey' in base
+            )
+            if resolved_url and not sidearm:
+                candidates = [resolved_url]
+            else:
+                candidates = [
+                    resolved_url,
+                    season_url,
+                    base + f'/roster/season/{season}',
+                    base + '/roster',
+                    base + '/roster.aspx',
+                ]
+            # Preserve order while avoiding duplicate URLs from custom inputs.
+            candidates = list(dict.fromkeys(url for url in candidates if url))
+            requested_url = candidates[0]
+            entries.append({
+                'team': team,
+                'requested_url': requested_url,
+                'candidates': candidates,
+                'candidate_index': 0,
+                'result': None,
+            })
 
-        logger.info(f"Fetching {len(entries)} roster page(s)")
-        results = list(self.fetcher.fetch_many(
-            [(e[1], e[2]) for e in entries], wait_selector=ROSTER_WAIT_SELECTOR))
+        pending = list(range(len(entries)))
+        while pending:
+            items = []
+            for index in pending:
+                entry = entries[index]
+                source_url = entry['candidates'][entry['candidate_index']]
+                team = entry['team']
+                items.append((source_url, self._referer_for(team['url']) or team['url']))
+            logger.info(f"Fetching {len(items)} roster page(s)")
+            fetched = self.fetcher.fetch_many(items, wait_selector=ROSTER_WAIT_SELECTOR)
+            next_pending = []
+            for index, (status, html) in zip(pending, fetched):
+                entry = entries[index]
+                team = entry['team']
+                source_url = entry['candidates'][entry['candidate_index']]
+                result = self._parse_roster_result(
+                    team, season, team.get('division', division), status, html,
+                    entry['requested_url'], source_url,
+                )
+                entry['result'] = result
+                retryable = result.status in {
+                    'empty', 'unsupported', 'season_mismatch', 'season_unverified'
+                } or (result.status == 'http_error' and result.detail == 'HTTP 404')
+                if retryable and entry['candidate_index'] + 1 < len(entry['candidates']):
+                    entry['candidate_index'] += 1
+                    next_pending.append(index)
+            pending = next_pending
 
-        def retry_wave(indices, suffix):
-            items = [(entries[i][0]['url'].rstrip('/') + suffix, entries[i][2]) for i in indices]
-            waved = self.fetcher.fetch_many(items, wait_selector=ROSTER_WAIT_SELECTOR)
-            for j, i in enumerate(indices):
-                results[i] = waved[j]
-                entries[i][1] = items[j][0]
+        return [entry['result'] for entry in entries]
 
-        # Modern Sidearm sites serve season rosters at /roster/season/<year>;
-        # try that before the bare /roster (current season) and legacy .aspx.
-        season_suffix = f'/roster/season/{season}'
-        for suffix in (season_suffix, '/roster', '/roster.aspx'):
-            todo = [i for i, (s, _h) in enumerate(results) if s == 404]
-            if not todo:
-                break
-            logger.info(f"Retrying {len(todo)} team(s) with {suffix}")
-            retry_wave(todo, suffix)
-
-        # Some sites answer /roster/<year> with 200 but serve current-season or
-        # even wrong-sport content (e.g. Penn State's /roster/2021 returns the
-        # football roster). Those parse to zero players, so for any 200 page that
-        # yielded no players and wasn't already fetched via the season-specific
-        # form, retry with /roster/season/<year> and re-parse.
-        results_parsed = [self._parse_roster_result(entries[i][0], season, division, s, h)
-                          for i, (s, h) in enumerate(results)]
-        todo = [i for i, r in enumerate(results_parsed)
-                if not r.players and results[i][0] == 200
-                and not entries[i][1].rstrip('/').endswith(season_suffix)]
-        if todo:
-            logger.info(f"Retrying {len(todo)} empty team(s) with {season_suffix}")
-            retry_wave(todo, season_suffix)
-            for i in todo:
-                s, h = results[i]
-                results_parsed[i] = self._parse_roster_result(entries[i][0], season, division, s, h)
-
-        return results_parsed
+    @staticmethod
+    def _detect_platform(html) -> str:
+        if html.select_one('td[data-field="number"], th[data-field="first_name: :last_name"]'):
+            return 'prestosports'
+        if html.select_one(
+            'li.sidearm-roster-player, [class*="sidearm-roster"], '
+            '[class*="roster-list"], [class*="roster-card"], .s-person-card'
+        ):
+            return 'sidearm'
+        if html.find('table'):
+            return 'table'
+        return 'unknown'
 
     def _parse_roster_result(self, team: Dict, season: str, division: str,
-                             status: int, html: Optional[str]) -> TeamResult:
+                             status: int, html: Optional[str], requested_url: str = '',
+                             source_url: str = '') -> TeamResult:
         team_name = team['team']
+        provenance = {
+            'fetched_at': utc_now(),
+            'requested_url': requested_url,
+            'source_url': source_url,
+        }
         if status != 200 or not html:
             logger.warning(f"Failed to retrieve {team_name} - Status: {status}")
-            return TeamResult(players=[], status='http_error', detail=f"HTTP {status}")
+            return TeamResult(
+                players=[], status='http_error', detail=f"HTTP {status}", **provenance
+            )
 
         soup = BeautifulSoup(html, 'html.parser')
-        if not SeasonVerifier.verify_season_on_page(soup, season):
-            logger.warning(f"Season mismatch for {team_name} (continuing anyway)")
+        verification = SeasonVerifier.classify(soup, season)
+        path = urlparse(source_url).path.rstrip('/')
+        next_year = str(int(season) + 1)
+        season_qualified = (
+            path.endswith(f'/roster/{season}')
+            or path.endswith(f'/roster/season/{season}')
+            or f'/{season}-{next_year}/' in path
+            or f'/{season}-{next_year[-2:]}/' in path
+            or bool(re.search(rf'[?&](?:season|year)={season}(?:&|$)', source_url))
+        )
+        provenance['season_verification'] = verification
+        if verification == 'mismatch':
+            logger.warning(f"Season mismatch for {team_name}: {source_url}")
+            return TeamResult(
+                players=[], status='season_mismatch',
+                detail=f'page does not identify the {season} season', **provenance
+            )
+        if verification == 'unknown' and not season_qualified:
+            logger.warning(f"Season unverified for {team_name}: {source_url}")
+            return TeamResult(
+                players=[], status='season_unverified',
+                detail=f'current-roster URL has no positive {season} season evidence',
+                **provenance,
+            )
+        if verification == 'unknown':
+            provenance['season_verification'] = 'url_only'
 
-        players = self._extract_players(soup, team['ncaa_id'], team_name, season, division, team['url'])
+        players = self._extract_players(
+            soup, team['ncaa_id'], team_name, season, division, team['url']
+        )
+        platform = self._detect_platform(soup)
+        if platform == 'unknown':
+            platform = team.get('platform') or 'unknown'
+        provenance['platform'] = platform
         if not players:
-            logger.warning(f"{team_name}: page fetched but no players parsed")
-            return TeamResult(players=[], status='empty', detail='no players parsed')
+            supported_empty = platform in {'sidearm', 'table'}
+            result_status = 'empty' if supported_empty else 'unsupported'
+            detail = 'no players parsed' if supported_empty else f'no supported roster markup found for {platform}'
+            logger.warning(f"{team_name}: {detail}")
+            return TeamResult(players=[], status=result_status, detail=detail, **provenance)
 
         logger.info(f"OK {team_name}: Found {len(players)} players")
-        return TeamResult(players=players, status='ok')
+        return TeamResult(players=players, status='ok', **provenance)
 
     def enrich_profiles(self, players: List[Player]) -> None:
         """
@@ -1194,6 +1279,57 @@ class StandardScraper:
             else:
                 logger.warning(f"Failed to fetch profile for {player.name}: {status}")
 
+    def _extract_prestosports(self, html, team_id: int, team_name: str, season: str,
+                              division: str, base_url: str) -> List[Player]:
+        """Extract PrestoSports roster rows using their semantic data fields."""
+        players = []
+
+        def cell_text(cell) -> str:
+            if cell is None:
+                return ''
+            fragment = BeautifulSoup(str(cell), 'html.parser')
+            for label in fragment.select('.label'):
+                label.decompose()
+            return FieldExtractors.clean_text(fragment.get_text(' ', strip=True))
+
+        for row in html.find_all('tr'):
+            number_cell = row.find('td', attrs={'data-field': 'number'})
+            name_cell = row.find('th', attrs={'data-field': 'first_name: :last_name'})
+            if not number_cell or not name_cell:
+                continue
+            jersey = FieldExtractors.extract_jersey_number(cell_text(number_cell))
+            profile = name_cell.find('a', href=re.compile(r'/bios/'))
+            if not jersey or not profile:
+                continue
+            name = FieldExtractors.clean_text(profile.get_text(' ', strip=True))
+            if not name:
+                continue
+            hometown_text = cell_text(row.find(attrs={'data-field': 'hometown:/:highschool'}))
+            hometown, high_school = FieldExtractors.extract_hometown_parts(hometown_text)
+            players.append(Player(
+                team_id=team_id,
+                team=team_name,
+                season=season,
+                division=division,
+                jersey=jersey,
+                name=name,
+                position=FieldExtractors.extract_position(
+                    cell_text(row.find(attrs={'data-field': 'position'}))
+                ),
+                height=FieldExtractors.extract_height(
+                    cell_text(row.find(attrs={'data-field': 'height'}))
+                ),
+                year=FieldExtractors.normalize_academic_year(
+                    cell_text(row.find(attrs={'data-field': 'year'}))
+                ),
+                major=cell_text(row.find(attrs={'data-field': 'major'})),
+                hometown=hometown,
+                high_school=high_school,
+                previous_school=cell_text(row.find(attrs={'data-field': 'college'})),
+                url=urljoin(base_url.rstrip('/') + '/', profile.get('href', '')),
+            ))
+        return players
+
     def _extract_players(self, html, team_id: int, team_name: str, season: str,
                          division: str, base_url: str) -> List[Player]:
         """Extract players from HTML"""
@@ -1205,8 +1341,9 @@ class StandardScraper:
         if not roster_items:
             # Modern Sidearm layouts replaced the classic markup on many sites.
             # Try each newer layout, then fall back to a generic table.
-            for extractor in (self._extract_list_items, self._extract_player_list_items,
-                              self._extract_card_items, self._extract_person_cards):
+            for extractor in (self._extract_prestosports, self._extract_list_items,
+                              self._extract_player_list_items, self._extract_card_items,
+                              self._extract_person_cards):
                 players = extractor(html, team_id, team_name, season, division, base_url)
                 if players:
                     return players
@@ -1698,11 +1835,11 @@ class StandardScraper:
 class RosterManager:
     """Manages batch scraping of rosters with error tracking and caching."""
 
-    def __init__(self, season: str = '2025', output_dir: str = None,
+    def __init__(self, season: str = DEFAULT_SEASON, output_dir: str = None,
                  profiles_mode: str = 'missing', fetch_mode: str = 'auto',
                  concurrency: int = 6, per_host: int = 3,
                  delay_min: float = 0.3, delay_max: float = 0.8):
-        self.season = season
+        self.season = normalize_season(season)
         self.output_dir = Path(output_dir) if output_dir else (REPO_ROOT / 'data' / 'raw')
         self.concurrency = max(1, concurrency)
         self.scraper = StandardScraper(
@@ -1717,20 +1854,8 @@ class RosterManager:
         self.successful_teams = []
 
     def load_teams(self, csv_path: str) -> List[Dict]:
-        """Load teams from CSV"""
-        teams = []
-        with open(csv_path, 'r') as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                if not (row.get('school') and row.get('url')):
-                    continue
-                try:
-                    ncaa_id = int(row['org_id'])
-                except (ValueError, KeyError):
-                    logger.warning(f"Skipping row with invalid org_id: {row.get('school')}")
-                    continue
-                teams.append({'team': row['school'], 'ncaa_id': ncaa_id, 'url': row['url']})
-
+        """Load and validate teams, including their per-row division."""
+        teams = load_team_manifest(csv_path, require_division=self.season >= '2026')
         logger.info(f"Loaded {len(teams)} teams")
         return teams
 
@@ -1738,34 +1863,56 @@ class RosterManager:
         return self.output_dir / 'teams' / f'{team_id}_{self.season}.json'
 
     def _load_cache(self, team: Dict) -> Optional[Dict]:
-        """Return cached data for a team if it is a settled (ok/empty) result.
-
-        Prior failures return None so they are retried automatically.
-        """
+        """Return only a settled cache whose identity and schema still match."""
         cache_file = self._cache_file(team['ncaa_id'])
         if not cache_file.exists():
             return None
         try:
-            with open(cache_file) as f:
-                cached = json.load(f)
-        except Exception as e:
-            logger.warning(f"  Cache read failed for {team['team']}, re-scraping: {e}")
+            with open(cache_file, encoding='utf-8') as handle:
+                cached = json.load(handle)
+        except Exception as error:
+            logger.warning(f"  Cache read failed for {team['team']}, re-scraping: {error}")
             return None
-        if cached.get('status') in ('ok', 'empty'):
+        players = cached.get('players')
+        identity_matches = (
+            cached.get('ncaa_id') == team['ncaa_id']
+            and cached.get('team') == team['team']
+            and (cached.get('url') or '').rstrip('/') == team['url'].rstrip('/')
+            and (cached.get('roster_url') or '') == team.get('roster_url', '')
+            and str(cached.get('season')) == self.season
+            and cached.get('division', '') == team.get('division', '')
+            and cached.get('schema_version') == CACHE_SCHEMA_VERSION
+            and isinstance(players, list)
+            and cached.get('player_count') == len(players)
+        )
+        if identity_matches and cached.get('status') in ('ok', 'empty'):
             return cached
-        logger.info(f"  Retrying previously failed team (cached status={cached.get('status')})")
+        logger.info(f"  Retrying stale, invalid, or failed cache for {team['team']}")
         return None
 
     def _write_cache(self, team: Dict, result: "TeamResult", player_dicts: List[Dict]) -> None:
         try:
-            with open(self._cache_file(team['ncaa_id']), 'w') as f:
-                json.dump({
-                    'team': team['team'], 'ncaa_id': team['ncaa_id'], 'url': team['url'],
-                    'status': result.status, 'detail': result.detail,
-                    'player_count': len(player_dicts), 'players': player_dicts,
-                }, f, indent=2)
-        except Exception as e:
-            logger.warning(f"  Failed to write cache for {team['team']}: {e}")
+            atomic_json_dump(self._cache_file(team['ncaa_id']), {
+                'schema_version': CACHE_SCHEMA_VERSION,
+                'season': self.season,
+                'division': team.get('division', ''),
+                'fetched_at': result.fetched_at or utc_now(),
+                'requested_url': result.requested_url,
+                'source_url': result.source_url,
+                'roster_url': team.get('roster_url', ''),
+                'fetcher': self.scraper.fetcher.__class__.__name__,
+                'season_verification': result.season_verification,
+                'platform': result.platform,
+                'team': team['team'],
+                'ncaa_id': team['ncaa_id'],
+                'url': team['url'],
+                'status': result.status,
+                'detail': result.detail,
+                'player_count': len(player_dicts),
+                'players': player_dicts,
+            })
+        except Exception as error:
+            logger.warning(f"  Failed to write cache for {team['team']}: {error}")
 
     def scrape_teams(self, teams: List[Dict], max_teams: Optional[int] = None,
                      refresh: bool = False) -> List[Dict]:
@@ -1835,60 +1982,28 @@ class RosterManager:
             self.successful_teams.append({
                 'team': team_name, 'ncaa_id': team_id, 'player_count': len(player_dicts),
             })
-        elif status in ('http_error', 'error'):
+        elif status != 'empty':
             logger.warning(f"  FAILED: {detail}")
             self.failed_teams.append({
-                'team': team_name, 'ncaa_id': team_id, 'url': team_url, 'error': detail,
+                'team': team_name, 'ncaa_id': team_id, 'url': team_url,
+                'status': status, 'error': detail,
             })
-        else:  # 'empty' or ok-with-zero
+        else:
             logger.warning("  Zero players found")
             self.zero_player_teams.append({
                 'team': team_name, 'ncaa_id': team_id, 'url': team_url,
             })
 
-    def save_results(self, player_dicts: List[Dict]):
-        """Save results to JSON and CSV"""
-        json_file = self.output_dir / 'json' / f'rosters_fhockey_{self.season}.json'
-        csv_file = self.output_dir / 'csv' / f'rosters_fhockey_{self.season}.csv'
-
-        json_file.parent.mkdir(parents=True, exist_ok=True)
-        csv_file.parent.mkdir(parents=True, exist_ok=True)
-
-        with open(json_file, 'w') as f:
-            json.dump(player_dicts, f, indent=2)
-        logger.info(f"OK Saved JSON: {json_file} ({len(player_dicts)} players)")
-
-        if player_dicts:
-            # Use the union of keys so no field is silently dropped
-            fieldnames = list(player_dicts[0].keys())
-            for d in player_dicts:
-                for k in d:
-                    if k not in fieldnames:
-                        fieldnames.append(k)
-            with open(csv_file, 'w', newline='') as f:
-                writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction='ignore')
-                writer.writeheader()
-                writer.writerows(player_dicts)
-            logger.info(f"OK Saved CSV: {csv_file}")
-
-        self._save_error_reports()
-
-    def _save_error_reports(self):
-        """Save error reports for teams with issues"""
-        reports_dir = self.output_dir / 'reports'
-        reports_dir.mkdir(parents=True, exist_ok=True)
-
-        if self.zero_player_teams:
-            zero_file = reports_dir / f'zero_players_fhockey_{self.season}.json'
-            with open(zero_file, 'w') as f:
-                json.dump(self.zero_player_teams, f, indent=2)
-            logger.info(f"OK Saved zero players report: {zero_file}")
-
-        if self.failed_teams:
-            failed_file = reports_dir / f'failed_teams_fhockey_{self.season}.json'
-            with open(failed_file, 'w') as f:
-                json.dump(self.failed_teams, f, indent=2)
-            logger.info(f"OK Saved failed teams report: {failed_file}")
+    def publish_season(self, teams: List[Dict]):
+        """Publish derived outputs from the complete manifest's caches."""
+        snapshot = load_snapshot(self.output_dir, self.season, teams)
+        coverage = publish_snapshot(self.output_dir, snapshot)
+        logger.info(
+            "Published %s players from %s/%s teams (%s)",
+            len(snapshot.players), coverage['successful_teams'],
+            len(teams), coverage['publication_status'],
+        )
+        return coverage
 
     def close(self):
         self.scraper.close()
@@ -1906,23 +2021,24 @@ def main():
         epilog="""
 Examples:
   # Scrape all teams (browser rendering by default)
-  uv run src/fhockey_roster_scraper.py --season 2025
+  uv run src/fhockey_roster_scraper.py --season 2026
 
   # Scrape first 10 teams (testing)
-  uv run src/fhockey_roster_scraper.py --limit 10 --season 2025
+  uv run src/fhockey_roster_scraper.py --limit 10 --season 2026
 
   # Scrape specific team
-  uv run src/fhockey_roster_scraper.py --team 457 --season 2025
+  uv run src/fhockey_roster_scraper.py --team 457 --season 2026
 
   # Faster: skip profile pages entirely (roster list only)
-  uv run src/fhockey_roster_scraper.py --profiles never --season 2025
+  uv run src/fhockey_roster_scraper.py --profiles never --season 2026
 
   # Force plain HTTP instead of a browser
-  uv run src/fhockey_roster_scraper.py --fetch requests --season 2025
+  uv run src/fhockey_roster_scraper.py --fetch requests --season 2026
         """
     )
 
-    parser.add_argument('--season', default='2025', help='Season year (default: 2025)')
+    parser.add_argument('--season', default=DEFAULT_SEASON,
+                        help=f'Season year (default: {DEFAULT_SEASON})')
     parser.add_argument('--team', type=int, help='Scrape specific team by NCAA ID')
     parser.add_argument('--limit', type=int, help='Limit number of teams to scrape (for testing)')
     parser.add_argument('--teams-csv', default=str(REPO_ROOT / 'teams.csv'),
@@ -1957,7 +2073,8 @@ Examples:
                             delay_min=args.delay_min, delay_max=args.delay_max)
 
     try:
-        teams = manager.load_teams(args.teams_csv)
+        all_teams = manager.load_teams(args.teams_csv)
+        teams = all_teams
 
         if args.team:
             teams = [t for t in teams if t['ncaa_id'] == args.team]
@@ -1972,11 +2089,10 @@ Examples:
 
         player_dicts = manager.scrape_teams(teams, max_teams=args.limit, refresh=args.refresh)
 
-        if player_dicts:
-            manager.save_results(player_dicts)
-        else:
-            logger.warning("No players scraped - no output files generated")
-            manager._save_error_reports()
+        try:
+            manager.publish_season(all_teams)
+        except PublicationError as error:
+            logger.warning("Season outputs not published: %s", error)
     finally:
         manager.close()
 

@@ -1,5 +1,10 @@
 # Scraper Code Evaluation
 
+> **Historical document:** This review predates the Playwright fetcher, expanded
+> parser layouts, test suite, profile backfiller, and manifest-driven publication
+> workflow. Its fixed bugs and source-access assumptions should not be used as
+> current implementation guidance. See `README.md` for the 2026 architecture.
+
 Evaluation of `src/fhockey_roster_scraper.py` and `src/enhance_roster_data.py`, with prioritized recommendations.
 
 ## Summary
