@@ -25,6 +25,7 @@ from fhockey_roster_scraper import (
 from roster_publication import (
     atomic_json_dump,
     load_snapshot,
+    load_exceptions,
     load_team_manifest,
     normalize_profile_url,
     normalize_season,
@@ -128,7 +129,9 @@ class ProfileBackfiller:
 
     def run(self, batch_size: int = 50, retry_all: bool = False,
             max_profiles: int = None, retry_no_values: bool = False,
-            retry_field: str = None, normalize_only: bool = False) -> Dict[str, Any]:
+            retry_field: str = None, normalize_only: bool = False,
+            coverage_exceptions: Dict[int, Dict[str, str]] = None,
+            allow_partial: bool = False) -> Dict[str, Any]:
         caches = self._load_caches()
         players = [player for _, cache in caches for player in cache.get("players", [])]
         prior_report = self._load_previous_report()
@@ -199,6 +202,11 @@ class ProfileBackfiller:
                 continue
             if not needs_backfill(player):
                 record["status"] = "not_needed"
+            elif prior.get("status") in {"updated", "no_values"}:
+                # A refreshed sparse roster can retain the same stable key while
+                # losing values the previous profile fetch had filled.
+                record["status"] = "pending"
+                targets.append((cache_index, player_index, key))
             elif prior.get("status") == "not_needed":
                 # Reports written by an interrupted older run used
                 # "not_needed" as a placeholder for unvisited players.
@@ -232,9 +240,10 @@ class ProfileBackfiller:
                 items, wait_selector=PROFILE_WAIT_SELECTOR, wait_ms=500
             )
             changed_caches = set()
-            for (cache_index, player_index, key), (status, html) in zip(batch, fetched):
+            for (cache_index, player_index, key), fetched in zip(batch, fetched):
                 player = caches[cache_index][1]["players"][player_index]
                 record = results[key]
+                status, html = fetched[0], fetched[1]
                 before = {field: player.get(field, "") for field in TARGET_FIELDS}
                 if status == 200 and html:
                     try:
@@ -262,7 +271,10 @@ class ProfileBackfiller:
                 atomic_json_dump(path, cache)
             self._write_report(baseline, caches, results)
 
-        publish_snapshot(self.raw_dir, self.snapshot, historical=self.historical)
+        publish_snapshot(
+            self.raw_dir, self.snapshot, historical=self.historical,
+            exceptions=coverage_exceptions, allow_partial=allow_partial,
+        )
         self._write_report(baseline, caches, results)
         with open(self.report_path, encoding="utf-8") as handle:
             return json.load(handle)
@@ -290,6 +302,10 @@ def main() -> None:
                         help="Revisit every profile still missing this specific target field")
     parser.add_argument("--normalize-only", action="store_true",
                         help="Normalize cached fields and rebuild aggregates without fetching profiles")
+    parser.add_argument("--coverage-exceptions",
+                        help="Committed CSV of reviewed coverage exceptions for partial publication")
+    parser.add_argument("--allow-partial", action="store_true",
+                        help="Republish a reviewed partial season instead of refusing incomplete coverage")
     parser.add_argument("--max-profiles", type=int,
                         help="Process at most this many profiles, then checkpoint and exit")
     args = parser.parse_args()
@@ -302,6 +318,8 @@ def main() -> None:
         report = backfiller.run(
             args.batch_size, args.retry_all, args.max_profiles, args.retry_no_values,
             args.retry_field, args.normalize_only,
+            coverage_exceptions=load_exceptions(args.coverage_exceptions),
+            allow_partial=args.allow_partial,
         )
     finally:
         backfiller.close()

@@ -1,19 +1,29 @@
 {
-  "team": "Michigan",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:05.528707+00:00",
+  "requested_url": "https://mgoblue.com/sports/field-hockey/roster",
+  "source_url": "https://mgoblue.com/sports/field-hockey/roster",
+  "roster_url": "https://mgoblue.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Michigan",
   "ncaa_id": 418,
-  "url": "https://mgoblue.com/sports/field-hockey",
+  "url": "https://www.mgoblue.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 28,
   "players": [
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tilly Gibson",
       "jersey": "1",
       "position": "F",
-      "height": "",
+      "height": "5' 5''",
       "major": "",
       "hometown": "London, England",
       "high_school": "Esher College",
@@ -23,9 +33,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kingsley Goldman",
       "jersey": "2",
       "position": "D",
@@ -39,9 +49,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Burnett",
       "jersey": "3",
       "position": "M",
@@ -55,13 +65,13 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milaw Clause",
       "jersey": "4",
       "position": "M",
-      "height": "",
+      "height": "5' 5''",
       "major": "",
       "hometown": "Stroudsburg, Pa.",
       "high_school": "Blair Academy",
@@ -71,12 +81,12 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Hunter",
       "jersey": "5",
-      "position": "F",
+      "position": "D",
       "height": "5' 2''",
       "major": "",
       "hometown": "Mickleton, N.J.",
@@ -87,9 +97,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lexi Patterson",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adair Patterson",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kelsey Reviello",
       "jersey": "8",
       "position": "M",
@@ -135,10 +145,10 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
-      "name": "Esm\u00e9e de Willigen",
+      "division": "D1",
+      "name": "Esmée de Willigen",
       "jersey": "9",
       "position": "F",
       "height": "5' 5''",
@@ -151,9 +161,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maxine Rogge",
       "jersey": "10",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Payton Maloney",
       "jersey": "11",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Grand",
       "jersey": "12",
       "position": "GK",
@@ -199,9 +209,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dru Moffett",
       "jersey": "13",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Millman",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eva Bernardy",
       "jersey": "15",
       "position": "D",
@@ -247,9 +257,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Ghanbari",
       "jersey": "16",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aurora Gery",
       "jersey": "17",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hala Silverstein",
       "jersey": "18",
       "position": "GK",
@@ -295,9 +305,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Abraham",
       "jersey": "19",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Mitchell",
       "jersey": "20",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cami Wiseman",
       "jersey": "21",
       "position": "F",
@@ -343,10 +353,10 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
-      "name": "Zo\u00eb Bormet",
+      "division": "D1",
+      "name": "Zoë Bormet",
       "jersey": "22",
       "position": "M",
       "height": "5' 7''",
@@ -359,25 +369,25 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliette Manzur",
       "jersey": "24",
       "position": "F",
       "height": "5' 4''",
       "major": "",
       "hometown": "Mareil-Marly, France",
-      "high_school": "Lyc\u00e9e International de Saint-Germain-en-Laye",
+      "high_school": "Lycée International de Saint-Germain-en-Laye",
       "previous_school": "",
       "url": "https://mgoblue.com/sports/field-hockey/roster/juliette-manzur/28237",
       "class": "Senior",
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Beatrice Ottsen",
       "jersey": "25",
       "position": "D",
@@ -391,9 +401,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Alexander",
       "jersey": "26",
       "position": "D",
@@ -407,9 +417,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Machiran",
       "jersey": "27",
       "position": "M",
@@ -423,9 +433,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anjolie Norton",
       "jersey": "28",
       "position": "D",
@@ -439,9 +449,9 @@
       "ncaa_id": 418
     },
     {
-      "team": "Michigan",
+      "team": "University of Michigan",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Huntzicker",
       "jersey": "30",
       "position": "M",

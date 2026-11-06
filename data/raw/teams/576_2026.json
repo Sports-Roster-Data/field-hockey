@@ -1,15 +1,25 @@
 {
-  "team": "Rider",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:45.613494+00:00",
+  "requested_url": "https://gobroncs.com/sports/field-hockey/roster",
+  "source_url": "https://gobroncs.com/sports/field-hockey/roster",
+  "roster_url": "https://gobroncs.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Rider University",
   "ncaa_id": 576,
-  "url": "https://gobroncs.com/sports/field-hockey",
+  "url": "https://www.gobroncs.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 24,
   "players": [
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Fitzpatrick",
       "jersey": "00",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ang Borisow",
       "jersey": "1",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sam Connolly",
       "jersey": "2",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexandra Goins",
       "jersey": "3",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Liv Cox",
       "jersey": "4",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Mahmud",
       "jersey": "5",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Walker",
       "jersey": "6",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Lewis",
       "jersey": "7",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaime Haas",
       "jersey": "8",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Mauer",
       "jersey": "9",
       "position": "M",
@@ -167,15 +177,15 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martina de Cespedes",
       "jersey": "11",
       "position": "F",
       "height": "5-5",
       "major": "International Business",
-      "hometown": "M\u00e1laga, Spain",
+      "hometown": "Málaga, Spain",
       "high_school": "",
       "previous_school": "",
       "url": "https://gobroncs.com/sports/field-hockey/roster/martina-de-cespedes/8862",
@@ -183,9 +193,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lainey Miller",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Samantha Biondi",
       "jersey": "13",
       "position": "F",
@@ -215,15 +225,15 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julianna Zumas",
       "jersey": "14",
       "position": "M",
       "height": "5-6",
       "major": "",
-      "hometown": "",
+      "hometown": "Bethlehem, PA",
       "high_school": "",
       "previous_school": "",
       "url": "https://gobroncs.com/sports/field-hockey/roster/julianna-zumas/8918",
@@ -231,9 +241,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addison McConnell",
       "jersey": "15",
       "position": "D",
@@ -247,9 +257,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Moorea Scott",
       "jersey": "16",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ahleah Prybyla",
       "jersey": "18",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Delaney Mack",
       "jersey": "19",
       "position": "M",
@@ -295,14 +305,14 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ryleigh Damminger",
       "jersey": "20",
-      "position": "F",
+      "position": "M",
       "height": "5-4",
-      "major": "Exercise Science",
+      "major": "Health Science",
       "hometown": "Paulsboro, NJ",
       "high_school": "",
       "previous_school": "",
@@ -311,9 +321,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eja-Maylin Mahdaoui",
       "jersey": "21",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mackenzie Smith",
       "jersey": "22",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hailey Hoffman",
       "jersey": "23",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Bonshak",
       "jersey": "24",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 576
     },
     {
-      "team": "Rider",
+      "team": "Rider University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jade Regnart",
       "jersey": "33",
       "position": "GK",

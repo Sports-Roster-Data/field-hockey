@@ -1,7 +1,17 @@
 {
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:36.147805+00:00",
+  "requested_url": "https://bceagles.com/sports/field-hockey/roster",
+  "source_url": "https://bceagles.com/sports/field-hockey/roster",
+  "roster_url": "https://bceagles.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
   "team": "Boston College",
   "ncaa_id": 67,
-  "url": "https://bceagles.com/sports/field-hockey",
+  "url": "https://www.bceagles.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
@@ -9,7 +19,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Sisco",
       "jersey": "1",
       "position": "M",
@@ -25,7 +35,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Klara Mueffelmann",
       "jersey": "2",
       "position": "F",
@@ -41,7 +51,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex De Cain",
       "jersey": "3",
       "position": "M",
@@ -57,7 +67,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laila Rosenquest",
       "jersey": "4",
       "position": "M",
@@ -73,7 +83,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Regan Welsh",
       "jersey": "5",
       "position": "F",
@@ -89,7 +99,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madeline Leigh",
       "jersey": "6",
       "position": "D",
@@ -105,7 +115,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Melea Weber",
       "jersey": "7",
       "position": "F",
@@ -121,7 +131,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maisy Ricciardelli",
       "jersey": "8",
       "position": "M",
@@ -137,7 +147,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Chisholm",
       "jersey": "9",
       "position": "F",
@@ -153,7 +163,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Pergola",
       "jersey": "10",
       "position": "D",
@@ -169,7 +179,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Bock",
       "jersey": "11",
       "position": "F",
@@ -185,7 +195,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ike Jakobsen",
       "jersey": "12",
       "position": "M",
@@ -201,7 +211,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carmen Chiu",
       "jersey": "13",
       "position": "M",
@@ -217,7 +227,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maeve Seeger",
       "jersey": "15",
       "position": "M",
@@ -233,7 +243,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madelieve Drion",
       "jersey": "16",
       "position": "F",
@@ -249,7 +259,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Parker",
       "jersey": "17",
       "position": "M",
@@ -265,7 +275,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Meehan",
       "jersey": "18",
       "position": "F",
@@ -281,7 +291,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jo VanHoutan",
       "jersey": "20",
       "position": "D",
@@ -297,7 +307,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Powell",
       "jersey": "22",
       "position": "D",
@@ -313,7 +323,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milou Klein",
       "jersey": "23",
       "position": "M",
@@ -329,7 +339,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maren Boyle",
       "jersey": "24",
       "position": "F",
@@ -345,7 +355,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Kramer",
       "jersey": "33",
       "position": "GK",
@@ -361,7 +371,7 @@
     {
       "team": "Boston College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Arianna Fragomeni",
       "jersey": "99",
       "position": "GK",

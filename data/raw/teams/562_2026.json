@@ -1,15 +1,25 @@
 {
-  "team": "Quinnipiac",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:45.455444+00:00",
+  "requested_url": "https://gobobcats.com/sports/field-hockey/roster",
+  "source_url": "https://gobobcats.com/sports/field-hockey/roster",
+  "roster_url": "https://gobobcats.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Quinnipiac University",
   "ncaa_id": 562,
-  "url": "https://gobobcats.com/sports/field-hockey",
+  "url": "https://www.gobobcats.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaelyn Crossman",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Bleier",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaia Jackson",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laci Coppola",
       "jersey": "4",
       "position": "F",
@@ -71,15 +81,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Keyte",
       "jersey": "5",
       "position": "M",
       "height": "5' 6''",
       "major": "",
-      "hometown": "Schwenksville, Pa.",
+      "hometown": "Schwenksville, PA",
       "high_school": "Perkiomen Valley",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/lauren-keyte/15235",
@@ -87,9 +97,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Kidd",
       "jersey": "6",
       "position": "M",
@@ -103,15 +113,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Nelson",
       "jersey": "7",
       "position": "M",
       "height": "5' 5''",
       "major": "",
-      "hometown": "Yardley, Pa.",
+      "hometown": "Yardley, PA",
       "high_school": "The Pennington School",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/emma-nelson/15238",
@@ -119,9 +129,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Lutz",
       "jersey": "8",
       "position": "M",
@@ -135,15 +145,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Lathrop",
       "jersey": "10",
       "position": "M",
       "height": "5' 7''",
       "major": "",
-      "hometown": "Downingtown, Pa.",
+      "hometown": "Downingtown, PA",
       "high_school": "Downingtown West",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/maddie-lathrop/15380",
@@ -151,15 +161,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Shanahan",
       "jersey": "11",
       "position": "D",
       "height": "5' 7''",
       "major": "",
-      "hometown": "Falmouth, Mass.",
+      "hometown": "Falmouth, MA",
       "high_school": "Falmouth",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/katie-shanahan/15239",
@@ -167,9 +177,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Meike van Schoot",
       "jersey": "13",
       "position": "GK",
@@ -183,9 +193,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rozemarijn Van Keulen",
       "jersey": "14",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Mastrella",
       "jersey": "15",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Senne Fassbender",
       "jersey": "17",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martina Calveira",
       "jersey": "19",
       "position": "F",
@@ -247,15 +257,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Zoe Bjelac",
       "jersey": "21",
       "position": "D",
       "height": "5' 9''",
       "major": "",
-      "hometown": "Arnold, Md.",
+      "hometown": "Arnold, MD",
       "high_school": "Broadneck High School",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/zoe-bjelac/15225",
@@ -263,9 +273,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Evelyn Henderson",
       "jersey": "22",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Khazin",
       "jersey": "23",
       "position": "F",
@@ -295,15 +305,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Veronica Goettner",
       "jersey": "24",
       "position": "D",
       "height": "5' 2''",
       "major": "",
-      "hometown": "North Wales, Pa.",
+      "hometown": "North Wales, PA",
       "high_school": "Springside Chestnut Hill Academy",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/veronica-goettner/15232",
@@ -311,9 +321,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jenna Livathares",
       "jersey": "25",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jule Hoefer",
       "jersey": "32",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlie Caunter",
       "jersey": "33",
       "position": "M",
@@ -359,15 +369,15 @@
       "ncaa_id": 562
     },
     {
-      "team": "Quinnipiac",
+      "team": "Quinnipiac University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audrey Everett",
       "jersey": "44",
       "position": "GK",
       "height": "5' 7''",
       "major": "",
-      "hometown": "Wilmington, Del.",
+      "hometown": "Wilmington, DE",
       "high_school": "Sanford School",
       "previous_school": "",
       "url": "https://gobobcats.com/sports/field-hockey/roster/audrey-everett/15231",

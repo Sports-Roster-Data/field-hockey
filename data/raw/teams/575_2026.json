@@ -1,5 +1,15 @@
 {
-  "team": "Richmond",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:09.414727+00:00",
+  "requested_url": "https://richmondspiders.com/sports/field-hockey/roster",
+  "source_url": "https://richmondspiders.com/sports/field-hockey/roster",
+  "roster_url": "https://richmondspiders.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Richmond",
   "ncaa_id": 575,
   "url": "https://richmondspiders.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 24,
   "players": [
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reese Miller",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia McAllister",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elen Nicholls",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Simmons",
       "jersey": "5",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emme Hinson-Hasty",
       "jersey": "6",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Ellis",
       "jersey": "7",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maura Seeger",
       "jersey": "8",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Camila Daud",
       "jersey": "9",
       "position": "M",
@@ -131,13 +141,13 @@
       "high_school": "Saint Mary of the Hills",
       "previous_school": "",
       "url": "https://richmondspiders.com/sports/field-hockey/roster/camila-daud/8105",
-      "class": "Redshirt Junior",
+      "class": "Senior",
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Leah Horwitz",
       "jersey": "10",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eliana deGennaro",
       "jersey": "11",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charly Faherty",
       "jersey": "12",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Russell",
       "jersey": "14",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Freya MacKay",
       "jersey": "15",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maia Dechiario",
       "jersey": "16",
       "position": "D",
@@ -231,25 +241,25 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abril Peroni",
       "jersey": "17",
       "position": "M",
       "height": "5' 7''",
       "major": "",
-      "hometown": "C\u00f3rdoba, Argentina",
-      "high_school": "Academia Arg\u00fcello",
+      "hometown": "Córdoba, Argentina",
+      "high_school": "Academia Argüello",
       "previous_school": "",
       "url": "https://richmondspiders.com/sports/field-hockey/roster/abril-peroni/8502",
       "class": "Freshman",
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Larripa",
       "jersey": "20",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Malena Magnano",
       "jersey": "21",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Eusanio",
       "jersey": "22",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Wiggins",
       "jersey": "24",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lillian Buckwalter",
       "jersey": "25",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Luciana Carpenter",
       "jersey": "28",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Valen Luna Paratore",
       "jersey": "30",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mairead Carey",
       "jersey": "60",
       "position": "GK",
@@ -375,9 +385,9 @@
       "ncaa_id": 575
     },
     {
-      "team": "Richmond",
+      "team": "University of Richmond",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Cimillo",
       "jersey": "70",
       "position": "GK",

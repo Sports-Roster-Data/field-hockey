@@ -1,20 +1,30 @@
 {
-  "team": "Rutgers",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:45.687284+00:00",
+  "requested_url": "https://scarletknights.com/sports/field-hockey/roster",
+  "source_url": "https://scarletknights.com/sports/field-hockey/roster",
+  "roster_url": "https://scarletknights.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Rutgers, The State University of New Jersey, New Brunswick",
   "ncaa_id": 587,
-  "url": "https://scarletknights.com/sports/field-hockey",
+  "url": "https://www.scarletknights.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Nicholls",
       "jersey": "1",
       "position": "GK",
       "height": "",
-      "major": "",
+      "major": "Communication",
       "hometown": "Haddon Heights, N.J.",
       "high_school": "Camden Catholic",
       "previous_school": "",
@@ -23,9 +33,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Beattie",
       "jersey": "2",
       "position": "D",
@@ -39,14 +49,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Talia Schenck",
       "jersey": "3",
       "position": "F",
       "height": "",
-      "major": "",
+      "major": "Nutritional Science",
       "hometown": "Lawrenceville, N.J.",
       "high_school": "Lawrence HS",
       "previous_school": "",
@@ -55,14 +65,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Stazi",
       "jersey": "7",
       "position": "F",
       "height": "",
-      "major": "",
+      "major": "Psychology",
       "hometown": "Sewell, N.J.",
       "high_school": "Camden Catholic",
       "previous_school": "",
@@ -71,9 +81,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martha Goodridge",
       "jersey": "8",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Gandy",
       "jersey": "9",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Frederique Vernooij",
       "jersey": "10",
       "position": "F",
@@ -119,14 +129,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Uprichard",
       "jersey": "11",
       "position": "M",
       "height": "",
-      "major": "",
+      "major": "Graduate School - Sport Performance",
       "hometown": "Belfast, Ireland",
       "high_school": "Belfast Royal Academy",
       "previous_school": "",
@@ -135,10 +145,10 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
-      "name": "J\u00falia Vi\u00f1as Nieto",
+      "division": "D1",
+      "name": "Júlia Viñas Nieto",
       "jersey": "12",
       "position": "M",
       "height": "",
@@ -151,14 +161,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Olshemski",
       "jersey": "13",
       "position": "D",
       "height": "",
-      "major": "Exercise Science",
+      "major": "Public Health",
       "hometown": "Shavertown, Pa.",
       "high_school": "Wyoming Seminary Prepatory School",
       "previous_school": "",
@@ -167,14 +177,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Kuiper",
       "jersey": "14",
       "position": "F",
       "height": "",
-      "major": "",
+      "major": "Communication",
       "hometown": "Oss, Netherlands",
       "high_school": "De Rooi Pannen Tilburg",
       "previous_school": "",
@@ -183,14 +193,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline DeKenipp",
       "jersey": "15",
       "position": "F",
       "height": "",
-      "major": "Undeclared",
+      "major": "Communication",
       "hometown": "Point Pleasant, N.J.",
       "high_school": "Point Pleasant Boro HS",
       "previous_school": "",
@@ -199,9 +209,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Samantha Arnold",
       "jersey": "16",
       "position": "D",
@@ -215,14 +225,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Cogdell",
       "jersey": "17",
       "position": "D",
       "height": "",
-      "major": "Political Science",
+      "major": "Journalism & Media Studies",
       "hometown": "Badingham, England",
       "high_school": "Framlingham College",
       "previous_school": "",
@@ -231,9 +241,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Kidd",
       "jersey": "18",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lyla Rehill",
       "jersey": "20",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Iaccio",
       "jersey": "21",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Krista Lilienthal",
       "jersey": "22",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige Knesich",
       "jersey": "23",
       "position": "GK",
@@ -311,14 +321,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Fraticelli",
       "jersey": "24",
       "position": "F",
       "height": "",
-      "major": "Exercise Science",
+      "major": "Public Health",
       "hometown": "Toms River, N.J.",
       "high_school": "Toms River North",
       "previous_school": "",
@@ -327,9 +337,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eden Doucelin",
       "jersey": "25",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Camryn Johnson",
       "jersey": "26",
       "position": "M",
@@ -359,14 +369,14 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laura Loycke",
       "jersey": "27",
       "position": "M",
       "height": "",
-      "major": "",
+      "major": "Masters - Global Sports Business",
       "hometown": "Stuggart, Germany",
       "high_school": "International School of Stuggart",
       "previous_school": "",
@@ -375,9 +385,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Torney",
       "jersey": "28",
       "position": "D",
@@ -391,9 +401,9 @@
       "ncaa_id": 587
     },
     {
-      "team": "Rutgers",
+      "team": "Rutgers, The State University of New Jersey, New Brunswick",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shivya Desai",
       "jersey": "30",
       "position": "D",

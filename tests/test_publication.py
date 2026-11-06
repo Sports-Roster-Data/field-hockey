@@ -247,6 +247,51 @@ def test_profile_report_rejects_same_sized_but_different_roster(tmp_path):
     assert any("identities do not match" in problem for problem in problems)
 
 
+def test_promotion_failure_restores_every_written_file(tmp_path, monkeypatch):
+    source, destination = tmp_path / "source", tmp_path / "destination"
+    teams = [team(1, "First"), team(2, "Second")]
+    for team_config in teams:
+        write_cache(source, team_config, cache(team_config))
+    destination_json = destination / "json/rosters_fhockey_2026.json"
+    destination_json.parent.mkdir(parents=True)
+    destination_json.write_text("sentinel", encoding="utf-8")
+    destination_cache = publication.cache_path(destination, teams[0], "2026")
+    destination_cache.parent.mkdir(parents=True)
+    destination_cache.write_text(json.dumps(cache(teams[0])), encoding="utf-8")
+    snapshot = publication.load_snapshot(source, "2026", teams)
+
+    original_dump = publication.atomic_json_dump
+    calls = {"count": 0}
+
+    def failing_dump(path, value):
+        calls["count"] += 1
+        if calls["count"] == 2:
+            raise OSError("simulated mid-promotion failure")
+        return original_dump(path, value)
+
+    monkeypatch.setattr(publication, "atomic_json_dump", failing_dump)
+    with pytest.raises(OSError, match="simulated mid-promotion failure"):
+        publication.promote_snapshot(source, destination, snapshot)
+    monkeypatch.setattr(publication, "atomic_json_dump", original_dump)
+
+    assert destination_json.read_text(encoding="utf-8") == "sentinel"
+    assert json.loads(destination_cache.read_text()) == cache(teams[0])
+    assert not publication.cache_path(destination, teams[1], "2026").exists()
+
+
+def test_validate_catches_corrupt_coverage_report(tmp_path):
+    teams = [team(1)]
+    write_cache(tmp_path, teams[0], cache(teams[0]))
+    snapshot = publication.load_snapshot(tmp_path, "2026", teams)
+    coverage = publication.publish_snapshot(tmp_path, snapshot)
+    report_path = tmp_path / "reports/coverage_fhockey_2026.json"
+    stale = dict(coverage)
+    stale["player_count"] = 999
+    publication.atomic_json_dump(report_path, stale)
+
+    assert publication.validate_coverage_report(tmp_path, coverage)
+
+
 def test_successful_promotion_changes_only_target_season(tmp_path, monkeypatch):
     source, destination = tmp_path / "source", tmp_path / "destination"
     manifest = tmp_path / "teams.csv"

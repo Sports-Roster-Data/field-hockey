@@ -1,31 +1,41 @@
 {
-  "team": "UMass Lowell",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:05.155294+00:00",
+  "requested_url": "https://goriverhawks.com/sports/field-hockey/roster",
+  "source_url": "https://goriverhawks.com/sports/field-hockey/roster",
+  "roster_url": "https://goriverhawks.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Massachusetts Lowell",
   "ncaa_id": 368,
-  "url": "https://goriverhawks.com/sports/field-hockey",
+  "url": "https://www.goriverhawks.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 26,
+  "player_count": 24,
   "players": [
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Christina Wagner",
       "jersey": "1",
       "position": "M",
       "height": "5' 5''",
       "major": "Engineering Physics",
       "hometown": "Cicero, N.Y.",
-      "high_school": "Cicero \u2013 North Syracuse",
+      "high_school": "Cicero – North Syracuse",
       "previous_school": "",
       "url": "https://goriverhawks.com/sports/field-hockey/roster/christina-wagner/10316",
       "class": "Senior",
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Setouhi",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karli Penrod",
       "jersey": "3",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Florine Gerrits",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lindsey McGurl",
       "jersey": "5",
       "position": "F",
@@ -87,15 +97,15 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rena Pistilli",
       "jersey": "6",
       "position": "D",
       "height": "5' 6''",
       "major": "Liberal Arts",
-      "hometown": "Lambar\u00e9, Paraguay",
+      "hometown": "Lambaré, Paraguay",
       "high_school": "Nazaret Private School",
       "previous_school": "",
       "url": "https://goriverhawks.com/sports/field-hockey/roster/rena-pistilli/10312",
@@ -103,25 +113,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
-      "name": "Madison Leeper",
-      "jersey": "8",
-      "position": "F",
-      "height": "4' 11''",
-      "major": "Nursing",
-      "hometown": "East Amherst, N.Y.",
-      "high_school": "Sussex Academy",
-      "previous_school": "",
-      "url": "https://goriverhawks.com/sports/field-hockey/roster/madison-leeper/10354",
-      "class": "Graduate",
-      "ncaa_id": 368
-    },
-    {
-      "team": "UMass Lowell",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Sluder",
       "jersey": "9",
       "position": "F",
@@ -135,9 +129,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Helena Herlocher",
       "jersey": "10",
       "position": "M",
@@ -151,10 +145,10 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
-      "name": "Frederique van den Dungen",
+      "division": "D1",
+      "name": "Frédèrique van den Dungen",
       "jersey": "11",
       "position": "D",
       "height": "5' 4''",
@@ -162,14 +156,14 @@
       "hometown": "Rosmalen",
       "high_school": "Sint-Janslyceum",
       "previous_school": "",
-      "url": "https://goriverhawks.com/sports/field-hockey/roster/frederique-van-den-dungen/10325",
-      "class": "Sophomore",
+      "url": "https://goriverhawks.com/sports/field-hockey/roster/frdrique-van-den-dungen/10325",
+      "class": "Freshman",
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Guarneri",
       "jersey": "12",
       "position": "F",
@@ -183,9 +177,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brynn Somers",
       "jersey": "13",
       "position": "D",
@@ -199,9 +193,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shaye Lastella",
       "jersey": "15",
       "position": "M",
@@ -215,9 +209,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kendal Leeland",
       "jersey": "16",
       "position": "D",
@@ -231,9 +225,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Han",
       "jersey": "17",
       "position": "M",
@@ -247,25 +241,25 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alice Van Hemelen",
       "jersey": "18",
       "position": "M",
       "height": "5' 11''",
       "major": "Undeclared",
       "hometown": "Tervuren, Belgium",
-      "high_school": "De l\u2019autre c\u00f4t\u00e9 de l\u2019\u00e9cole",
+      "high_school": "De l’autre côté de l’école",
       "previous_school": "",
       "url": "https://goriverhawks.com/sports/field-hockey/roster/alice-van-hemelen/10315",
       "class": "Senior",
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audrey Carter",
       "jersey": "19",
       "position": "M",
@@ -279,9 +273,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Holly Beckinsale",
       "jersey": "20",
       "position": "M",
@@ -295,9 +289,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mae Kemps",
       "jersey": "21",
       "position": "M",
@@ -311,9 +305,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaleigh McGurl",
       "jersey": "22",
       "position": "M",
@@ -327,9 +321,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaedyn Scarlatos",
       "jersey": "23",
       "position": "D",
@@ -343,9 +337,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Haley Wernig",
       "jersey": "24",
       "position": "F",
@@ -359,9 +353,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kathryn Guertin",
       "jersey": "30",
       "position": "F",
@@ -375,9 +369,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Veerle Mous",
       "jersey": "33",
       "position": "GK",
@@ -391,25 +385,9 @@
       "ncaa_id": 368
     },
     {
-      "team": "UMass Lowell",
+      "team": "University of Massachusetts Lowell",
       "season": "2026",
-      "division": "",
-      "name": "Kat Staruski",
-      "jersey": "77",
-      "position": "GK",
-      "height": "",
-      "major": "",
-      "hometown": "Foxboro, Mass.",
-      "high_school": "Foxboro High",
-      "previous_school": "",
-      "url": "https://goriverhawks.com/sports/field-hockey/roster/kat-staruski/10341",
-      "class": "Freshman",
-      "ncaa_id": 368
-    },
-    {
-      "team": "UMass Lowell",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan MacMiller",
       "jersey": "99",
       "position": "GK",

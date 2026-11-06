@@ -1,15 +1,25 @@
 {
-  "team": "Ohio",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:38.801945+00:00",
+  "requested_url": "https://ohiobobcats.com/sports/fhockey/roster",
+  "source_url": "https://ohiobobcats.com/sports/fhockey/roster",
+  "roster_url": "https://ohiobobcats.com/sports/fhockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Ohio University",
   "ncaa_id": 519,
-  "url": "https://ohiobobcats.com/sports/fhockey",
+  "url": "https://www.ohiobobcats.com/sports/fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gwen Hershberger",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie LaFleur",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Hershberger",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rowan Casey",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Cole",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tiana Nhamoinesu",
       "jersey": "6",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hanna Scheessele",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Deborah James",
       "jersey": "8",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tori Cisney",
       "jersey": "9",
       "position": "M",
@@ -147,13 +157,13 @@
       "high_school": "Annville Cleona",
       "previous_school": "",
       "url": "https://ohiobobcats.com/sports/fhockey/roster/tori-cisney/6870",
-      "class": "Sophomore",
+      "class": "Redshirt Freshman",
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marie De Grande",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mattea Vest",
       "jersey": "11",
       "position": "D",
@@ -183,9 +193,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annie Ryan",
       "jersey": "13",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia de Jong",
       "jersey": "14",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Hill",
       "jersey": "16",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addy Basile",
       "jersey": "17",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adi Geer",
       "jersey": "19",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Scheulen",
       "jersey": "20",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karley DuCoin",
       "jersey": "21",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Iona Roderick",
       "jersey": "22",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Beitzel",
       "jersey": "23",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aaliyah Edwards",
       "jersey": "24",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Florence",
       "jersey": "25",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 519
     },
     {
-      "team": "Ohio",
+      "team": "Ohio University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Schreiner",
       "jersey": "28",
       "position": "GK",

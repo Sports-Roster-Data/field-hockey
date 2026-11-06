@@ -1,15 +1,25 @@
 {
-  "team": "Louisville",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:01.241191+00:00",
+  "requested_url": "https://gocards.com/sports/field-hockey/roster",
+  "source_url": "https://gocards.com/sports/field-hockey/roster",
+  "roster_url": "https://gocards.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Louisville",
   "ncaa_id": 367,
-  "url": "https://gocards.com/sports/field-hockey",
+  "url": "https://www.gocards.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 24,
   "players": [
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Young",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Mauzy",
       "jersey": "2",
       "position": "D",
@@ -39,9 +49,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Parker",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Masters",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chloe Plumb",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lylah Kaminski",
       "jersey": "6",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gigi Edwards",
       "jersey": "7",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bibi van der Lande",
       "jersey": "8",
       "position": "D",
@@ -135,25 +145,25 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tamera Cookman",
       "jersey": "9",
       "position": "M",
       "height": "5' 2''",
       "major": "",
       "hometown": "London, England",
-      "high_school": "St. Teresa\u2019s Effingham",
+      "high_school": "St. Teresa’s Effingham",
       "previous_school": "",
       "url": "https://gocards.com/sports/field-hockey/roster/tamera-cookman/18123",
       "class": "Senior",
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aubreigh Uba",
       "jersey": "10",
       "position": "M",
@@ -167,25 +177,25 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Potter",
       "jersey": "11",
       "position": "M",
       "height": "5' 10''",
       "major": "",
       "hometown": "Whangarei, New Zealand",
-      "high_school": "St. Paul\u2019s Collegiate School",
+      "high_school": "St. Paul’s Collegiate School",
       "previous_school": "",
       "url": "https://gocards.com/sports/field-hockey/roster/gracie-potter/18116",
       "class": "Sophomore",
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tatum Bohnert",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Trijntje Herfkens",
       "jersey": "14",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaelen Perez",
       "jersey": "15",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Daantje Bakker",
       "jersey": "16",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mary Wordelmann",
       "jersey": "17",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reese Johnson",
       "jersey": "18",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maggie Kearin",
       "jersey": "19",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addison Jay",
       "jersey": "20",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annabel Sep",
       "jersey": "21",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Genevieve Vallieres",
       "jersey": "22",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tyler Everslage",
       "jersey": "23",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Guy",
       "jersey": "25",
       "position": "M",
@@ -375,9 +385,9 @@
       "ncaa_id": 367
     },
     {
-      "team": "Louisville",
+      "team": "University of Louisville",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Hume",
       "jersey": "86",
       "position": "GK",

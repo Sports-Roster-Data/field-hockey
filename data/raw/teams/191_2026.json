@@ -1,15 +1,25 @@
 {
-  "team": "Drexel",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:45.591725+00:00",
+  "requested_url": "https://drexeldragons.com/sports/field-hockey/roster",
+  "source_url": "https://drexeldragons.com/sports/field-hockey/roster",
+  "roster_url": "https://drexeldragons.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Drexel University",
   "ncaa_id": 191,
-  "url": "https://drexeldragons.com/sports/field-hockey",
+  "url": "https://www.drexeldragons.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ryan Hickey",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maya Williams",
       "jersey": "2",
       "position": "F",
@@ -39,12 +49,12 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Valentine Van Hellemont",
       "jersey": "3",
-      "position": "M",
+      "position": "F",
       "height": "5' 4''",
       "major": "",
       "hometown": "Lier, Belgium",
@@ -55,9 +65,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callen Todd",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige Hoyer",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Florienne Bosdijk",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Phoebe Thielmann",
       "jersey": "7",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Kushma",
       "jersey": "8",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Hendricks",
       "jersey": "9",
       "position": "D",
@@ -151,9 +161,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Fleur Hamers",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Trexler",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ludy Holst",
       "jersey": "12",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Sarkissian",
       "jersey": "13",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Phebe Herlocher",
       "jersey": "14",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Enslin",
       "jersey": "15",
       "position": "D",
@@ -247,9 +257,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Herceg",
       "jersey": "16",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mikayla Appel",
       "jersey": "17",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cato Nackaerts",
       "jersey": "18",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylah Kelly",
       "jersey": "20",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Pili Lemoine",
       "jersey": "24",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sadie Schultz",
       "jersey": "30",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Haag",
       "jersey": "33",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Haag",
       "jersey": "34",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Halle Geiger",
       "jersey": "66",
       "position": "GK",
@@ -391,9 +401,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sanne Smits",
       "jersey": "77",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 191
     },
     {
-      "team": "Drexel",
+      "team": "Drexel University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alana Poole",
       "jersey": "88",
       "position": "GK",

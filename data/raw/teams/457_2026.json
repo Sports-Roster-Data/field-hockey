@@ -1,15 +1,25 @@
 {
-  "team": "North Carolina",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:05.918689+00:00",
+  "requested_url": "https://goheels.com/sports/field-hockey/roster",
+  "source_url": "https://goheels.com/sports/field-hockey/roster",
+  "roster_url": "https://goheels.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of North Carolina, Chapel Hill",
   "ncaa_id": 457,
-  "url": "https://goheels.com/sports/field-hockey",
+  "url": "https://www.goheels.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 22,
+  "player_count": 25,
   "players": [
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tessa Shahbo",
       "jersey": "0",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charly Bruder",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Devon Anderson",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Catchpole",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan O'Donnell",
       "jersey": "5",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Coco Courtright",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reese Anetsberger",
       "jersey": "8",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Ferri",
       "jersey": "10",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jenna Narleski",
       "jersey": "11",
       "position": "M",
@@ -151,9 +161,25 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Ryleigh Heck",
+      "jersey": "12",
+      "position": "F",
+      "height": "5' 6''",
+      "major": "",
+      "hometown": "Ocean City, N.J.",
+      "high_school": "Eastern",
+      "previous_school": "",
+      "url": "https://goheels.com/sports/field-hockey/roster/ryleigh-heck/28508",
+      "class": "Graduate",
+      "ncaa_id": 457
+    },
+    {
+      "team": "University of North Carolina, Chapel Hill",
+      "season": "2026",
+      "division": "D1",
       "name": "Cecily Moorhead",
       "jersey": "14",
       "position": "F",
@@ -167,9 +193,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eliza Perrin",
       "jersey": "15",
       "position": "F",
@@ -183,9 +209,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Pottebaum",
       "jersey": "16",
       "position": "D",
@@ -199,25 +225,41 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Imme De Leeuw",
       "jersey": "17",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Amsterdam, Netherlands",
-      "high_school": "",
+      "high_school": "Amsterdams Lyceum",
       "previous_school": "",
       "url": "https://goheels.com/sports/field-hockey/roster/imme-de-leeuw/28523",
       "class": "Freshman",
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Sietske Brüning",
+      "jersey": "18",
+      "position": "M",
+      "height": "5' 2''",
+      "major": "",
+      "hometown": "The Hague, Netherlands",
+      "high_school": "Het Maerlant-Lyceum Den Haag",
+      "previous_school": "",
+      "url": "https://goheels.com/sports/field-hockey/roster/sietske-brning/28503",
+      "class": "Graduate",
+      "ncaa_id": 457
+    },
+    {
+      "team": "University of North Carolina, Chapel Hill",
+      "season": "2026",
+      "division": "D1",
       "name": "Molly Nussbaumer",
       "jersey": "19",
       "position": "M",
@@ -231,9 +273,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hope Haynes",
       "jersey": "20",
       "position": "D",
@@ -247,9 +289,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sylvie Notine",
       "jersey": "21",
       "position": "M",
@@ -263,9 +305,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Merritt Skubisz",
       "jersey": "22",
       "position": "GK",
@@ -279,9 +321,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Barbacci",
       "jersey": "24",
       "position": "M",
@@ -295,9 +337,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reid Miller",
       "jersey": "25",
       "position": "M",
@@ -311,9 +353,9 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Golden",
       "jersey": "27",
       "position": "D",
@@ -327,25 +369,41 @@
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Micky van Baasbank",
       "jersey": "28",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Naarden, Netherlands",
-      "high_school": "",
+      "high_school": "Het Willem de Zwijger College",
       "previous_school": "",
       "url": "https://goheels.com/sports/field-hockey/roster/micky-van-baasbank/28524",
       "class": "Freshman",
       "ncaa_id": 457
     },
     {
-      "team": "North Carolina",
+      "team": "University of North Carolina, Chapel Hill",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Dani Mendez",
+      "jersey": "30",
+      "position": "F",
+      "height": "5' 9''",
+      "major": "",
+      "hometown": "Reisterstown, Md.",
+      "high_school": "Garrison Forest",
+      "previous_school": "",
+      "url": "https://goheels.com/sports/field-hockey/roster/dani-mendez/28509",
+      "class": "Graduate",
+      "ncaa_id": 457
+    },
+    {
+      "team": "University of North Carolina, Chapel Hill",
+      "season": "2026",
+      "division": "D1",
       "name": "Charley Vandenstockt",
       "jersey": "81",
       "position": "GK",

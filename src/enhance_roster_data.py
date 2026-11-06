@@ -92,7 +92,8 @@ class ProfileEnhancer:
             items = [(r['url'].strip(), referer_for(r['url'])) for r in targets]
             results = self.fetcher.fetch_many(items, wait_selector=PROFILE_WAIT_SELECTOR)
 
-            for row, (status, html) in zip(targets, results):
+            for row, fetched in zip(targets, results):
+                status, html = fetched[0], fetched[1]
                 if status == 200 and html:
                     try:
                         if parse_player_profile(BeautifulSoup(html, 'html.parser'), row):

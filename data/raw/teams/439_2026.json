@@ -1,15 +1,25 @@
 {
-  "team": "Monmouth",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:38.614801+00:00",
+  "requested_url": "https://monmouthhawks.com/sports/field-hockey/roster",
+  "source_url": "https://monmouthhawks.com/sports/field-hockey/roster",
+  "roster_url": "https://monmouthhawks.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Monmouth University",
   "ncaa_id": 439,
-  "url": "https://monmouthhawks.com/sports/field-hockey",
+  "url": "https://www.monmouthhawks.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 27,
   "players": [
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlie Bowman",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Codi Damerau",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audrey Mullen",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Luisa Schlueter",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abigail Travers",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Florence van Doorn",
       "jersey": "6",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Relik",
       "jersey": "7",
       "position": "M",
@@ -119,10 +129,10 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
-      "name": "Maja Schr\u00f6der",
+      "division": "D1",
+      "name": "Maja Schröder",
       "jersey": "8",
       "position": "D",
       "height": "",
@@ -135,9 +145,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addison Dillon",
       "jersey": "9",
       "position": "D",
@@ -151,9 +161,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Ricks",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milla Frye",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Keely Bowers",
       "jersey": "12",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eulalie Brouwers",
       "jersey": "13",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Moors",
       "jersey": "14",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addison Povilaitis",
       "jersey": "15",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgann Orobono",
       "jersey": "16",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maia McCourt",
       "jersey": "17",
       "position": "M",
@@ -279,10 +289,10 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
-      "name": "\u00c9abha Curran",
+      "division": "D1",
+      "name": "Éabha Curran",
       "jersey": "18",
       "position": "F",
       "height": "5-4",
@@ -295,9 +305,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Oliver",
       "jersey": "19",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Zerfass",
       "jersey": "20",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Stella Goddard-Despot",
       "jersey": "21",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alicia Vanderlyde",
       "jersey": "22",
       "position": "M",
@@ -359,9 +369,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexia Mesmaeker",
       "jersey": "23",
       "position": "F",
@@ -375,9 +385,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Tromble",
       "jersey": "24",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laney Johns",
       "jersey": "25",
       "position": "M",
@@ -407,9 +417,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Campen",
       "jersey": "26",
       "position": "F",
@@ -423,9 +433,9 @@
       "ncaa_id": 439
     },
     {
-      "team": "Monmouth",
+      "team": "Monmouth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Djoeke van Helsdingen",
       "jersey": "33",
       "position": "GK",

@@ -1,15 +1,25 @@
 {
-  "team": "Ohio St.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:54.377700+00:00",
+  "requested_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster",
+  "source_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster",
+  "roster_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "The Ohio State University",
   "ncaa_id": 518,
   "url": "https://ohiostatebuckeyes.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 26,
+  "player_count": 27,
   "players": [
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Stevens",
       "jersey": "00",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Briella Elias",
       "jersey": "1",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Autum Kernechel",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mary Davis",
       "jersey": "3",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laila Hollis",
       "jersey": "4",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Barker",
       "jersey": "5",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Raleigh Kerst",
       "jersey": "6",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Senna Schot",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carmela Maro",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Gober",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Alleva",
       "jersey": "11",
       "position": "GK",
@@ -183,9 +193,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Phillippa Jowett",
       "jersey": "13",
       "position": "D",
@@ -195,13 +205,13 @@
       "high_school": "Repton School",
       "previous_school": "",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/phillippa-jowett/13493",
-      "class": "Freshman",
+      "class": "Graduate",
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lara Mulder",
       "jersey": "14",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karys Craver",
       "jersey": "15",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cece Tomaszewski",
       "jersey": "16",
       "position": "D",
@@ -247,9 +257,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Philippa Schipper",
       "jersey": "17",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emerson Swartz",
       "jersey": "18",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Victoria Kutz",
       "jersey": "19",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Crump",
       "jersey": "20",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reagan Eickhoff",
       "jersey": "21",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Dixon",
       "jersey": "22",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Curtis",
       "jersey": "23",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lea DeWan",
       "jersey": "24",
       "position": "M",
@@ -375,9 +385,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anne Marie Krebs",
       "jersey": "25",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sienna Golden",
       "jersey": "28",
       "position": "F",
@@ -407,9 +417,25 @@
       "ncaa_id": 518
     },
     {
-      "team": "Ohio St.",
+      "team": "The Ohio State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Katie Fichtner",
+      "jersey": "32",
+      "position": "D",
+      "height": "",
+      "major": "Criminology & Criminal Justice",
+      "hometown": "Harwood, Md.",
+      "high_school": "",
+      "previous_school": "Archbishop Spalding",
+      "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/katie-fichtner/13637",
+      "class": "Graduate",
+      "ncaa_id": 518
+    },
+    {
+      "team": "The Ohio State University",
+      "season": "2026",
+      "division": "D1",
       "name": "Madeline Bogle",
       "jersey": "33",
       "position": "D",

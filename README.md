@@ -10,7 +10,9 @@ NCAA Field Hockey roster scraper based on the women's soccer scraper architectur
   - Modern Sidearm layouts: list (`roster-list-item`), card
     (`roster-card-item`, several field-markup variants), and the `s-person-card`
     design system
-  - Table-based rosters, including PrestoSports semantic `data-field` rows
+  - Table-based rosters, including PrestoSports semantic `data-field` rows,
+    older PrestoSports header-labeled tables, and PrestoSports headshot-card
+    layouts with structured bio lists
 - Filters out coaches and support staff (who share the same markup as players on
   modern layouts) by requiring a jersey number
 - Extracts player data:
@@ -214,11 +216,14 @@ returned an empty roster, and automatically **retries** teams that previously
 failed — so an interrupted run resumes without re-scraping everything. Use
 `--refresh` to ignore the cache and re-scrape all teams.
 
-Caches also record a schema version, season, division, UTC fetch timestamp,
-requested and selected roster URLs, fetcher, platform, and season-verification
-outcome. Cache reuse validates team identity, base URL, season, division, and
-schema. New caches use schema version 2; older caches are re-scraped rather than
-silently trusted as current data.
+Caches also record a schema version, season, division, UTC roster-fetch
+timestamp, requested and final roster URLs, fetcher, platform, and
+season-verification outcome. Cache reuse validates team identity, base URL,
+resolved roster URL, season, division, and schema. New caches use schema version
+2; older caches are re-scraped rather than silently trusted as current data.
+Cached teams still honor the selected `--profiles` mode; running a spare roster
+cache with `--profiles missing` or `--profiles always` fetches stored profiles and
+rewrites only player fields, preserving roster provenance.
 
 A season is identified as fall 2026 / academic `2026-27`. Explicit wrong-season
 pages trigger the remaining fallbacks and are never published as 2026. Bare
@@ -259,10 +264,10 @@ By default, every discovered program must have a successful, nonempty roster.
 If an official site remains unavailable, document the team in
 `data/manifests/coverage_exceptions_2026.csv` with its NCAA ID, reason, attempted
 URL, review date, and latest error. Then add `--allow-partial
---coverage-exceptions data/manifests/coverage_exceptions_2026.csv` to validation
-and promotion. This produces `publication_status: "partial"` and lists every
-uncovered team in `data/raw/reports/coverage_fhockey_2026.json`; exceptions are
-never silent.
+--coverage-exceptions data/manifests/coverage_exceptions_2026.csv` to the
+scraper, backfiller, validation, and promotion commands. This produces
+`publication_status: "partial"` and lists every uncovered team in the coverage
+report; exceptions are never silent.
 
 Rebuild derived outputs without fetching:
 

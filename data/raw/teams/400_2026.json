@@ -1,15 +1,25 @@
 {
-  "team": "Massachusetts",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:05.378421+00:00",
+  "requested_url": "https://umassathletics.com/sports/field-hockey/roster",
+  "source_url": "https://umassathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://umassathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Massachusetts, Amherst",
   "ncaa_id": 400,
-  "url": "https://umassathletics.com/sports/field-hockey",
+  "url": "https://www.umassathletics.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Niamh McKenzie",
       "jersey": "1",
       "position": "F",
@@ -23,15 +33,15 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Kent",
       "jersey": "2",
       "position": "M",
       "height": "5' 5''",
       "major": "",
-      "hometown": "",
+      "hometown": "Southampton, England",
       "high_school": "King Edward VI School",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/sophie-kent/18421",
@@ -39,9 +49,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Neva Eisenga",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amy Cornfield",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Carpenter",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Fiene Jenniskens",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lina Kroeger",
       "jersey": "7",
       "position": "D",
@@ -119,25 +129,25 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cara Falconer",
       "jersey": "8",
       "position": "M",
       "height": "5' 8''",
       "major": "",
       "hometown": "Woking, England",
-      "high_school": "Gordon\u2019s School",
+      "high_school": "Gordon’s School",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/cara-falconer/18415",
       "class": "Junior",
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Barrett",
       "jersey": "9",
       "position": "F",
@@ -151,15 +161,15 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Ponzini",
       "jersey": "10",
       "position": "M",
       "height": "5' 7''",
       "major": "",
-      "hometown": "Windham, NH",
+      "hometown": "Windham, N.H.",
       "high_school": "Windham High School",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/sophia-ponzini/18425",
@@ -167,15 +177,15 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Cowan",
       "jersey": "11",
       "position": "F",
       "height": "5' 6''",
       "major": "",
-      "hometown": "Portsmouth, NH",
+      "hometown": "Portsmouth, N.H.",
       "high_school": "The Hill School (PA)",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/anna-cowan/18413",
@@ -183,15 +193,15 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Donald",
       "jersey": "12",
       "position": "M",
       "height": "5' 5''",
       "major": "",
-      "hometown": "Wairarapa, New Zealand",
+      "hometown": "Dannevirke, New Zealand",
       "high_school": "Wairarapa College",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/hannah-donald/18434",
@@ -199,12 +209,12 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elani Sherwood",
       "jersey": "13",
-      "position": "F",
+      "position": "M",
       "height": "5' 3''",
       "major": "",
       "hometown": "Surbiton, England",
@@ -215,9 +225,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Geoghegan",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isla Campbell",
       "jersey": "15",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jenna Herbster",
       "jersey": "16",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Devyn Conlan",
       "jersey": "17",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amber Fairon",
       "jersey": "18",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Savannah Freeland",
       "jersey": "19",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chiara Curcio",
       "jersey": "20",
       "position": "D",
@@ -327,15 +337,15 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katelyn Kearns",
       "jersey": "21",
       "position": "M",
       "height": "5' 6''",
       "major": "",
-      "hometown": "Arnold, Maryland",
+      "hometown": "Annapolis, Md.",
       "high_school": "Broadneck High School",
       "previous_school": "",
       "url": "https://umassathletics.com/sports/field-hockey/roster/katelyn-kearns/18420",
@@ -343,9 +353,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Archer",
       "jersey": "22",
       "position": "M",
@@ -359,10 +369,10 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
-      "name": "Roz\u00e1rie Mr\u00e1zov\u00e1",
+      "division": "D1",
+      "name": "Rozárie Mrázová",
       "jersey": "23",
       "position": "GK",
       "height": "5' 7''",
@@ -375,9 +385,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kristy Leonard",
       "jersey": "26",
       "position": "M",
@@ -391,12 +401,12 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Haynes",
       "jersey": "30",
-      "position": "M",
+      "position": "D",
       "height": "5' 8''",
       "major": "",
       "hometown": "Monmouth Beach, N.J.",
@@ -407,9 +417,9 @@
       "ncaa_id": 400
     },
     {
-      "team": "Massachusetts",
+      "team": "University of Massachusetts, Amherst",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Colleen Conlan",
       "jersey": "98",
       "position": "GK",

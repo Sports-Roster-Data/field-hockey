@@ -1,6 +1,6 @@
 {
   "season": "2024",
-  "generated_at": "2026-11-05T12:05:42.880923+00:00",
+  "generated_at": "2026-11-06T01:04:36.320277+00:00",
   "publication_status": "complete",
   "expected_teams": 82,
   "successful_teams": 82,
@@ -17,5 +17,6 @@
     }
   },
   "uncovered_teams": [],
-  "coverage_exceptions": []
+  "coverage_exceptions": [],
+  "validation_problems": []
 }

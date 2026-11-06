@@ -1,5 +1,15 @@
 {
-  "team": "Longwood",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:31.875570+00:00",
+  "requested_url": "https://longwoodlancers.com/sports/field-hockey/roster",
+  "source_url": "https://longwoodlancers.com/sports/field-hockey/roster",
+  "roster_url": "https://longwoodlancers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Longwood University",
   "ncaa_id": 363,
   "url": "https://longwoodlancers.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 22,
   "players": [
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bree Riggs",
       "jersey": "2",
       "position": "D",
@@ -23,9 +33,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hailey Flick",
       "jersey": "3",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sawyer Anderson",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caitlin Meeker",
       "jersey": "5",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Channy Johnson",
       "jersey": "6",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Skylar Freistat",
       "jersey": "7",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Vertino",
       "jersey": "8",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brenna Kadjeski",
       "jersey": "9",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jordan White",
       "jersey": "10",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Rothenberger",
       "jersey": "11",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aubrey White",
       "jersey": "13",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Barrick",
       "jersey": "17",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caitlin Carraway",
       "jersey": "18",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Meghan Hyatt",
       "jersey": "19",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashtyn Blackburn",
       "jersey": "20",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erin Seery",
       "jersey": "21",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emmie Pisterman",
       "jersey": "22",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Haley Walsh",
       "jersey": "23",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caylin Donlevy",
       "jersey": "25",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Mooldijk",
       "jersey": "33",
       "position": "GK",
@@ -327,9 +337,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addy Zabicki",
       "jersey": "56",
       "position": "GK",
@@ -343,9 +353,9 @@
       "ncaa_id": 363
     },
     {
-      "team": "Longwood",
+      "team": "Longwood University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addie Whitmyer",
       "jersey": "86",
       "position": "GK",

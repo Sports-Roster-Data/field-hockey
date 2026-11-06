@@ -1,15 +1,25 @@
 {
-  "team": "Penn St.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:39.081935+00:00",
+  "requested_url": "https://goPSUsports.com/sports/field-hockey/roster",
+  "source_url": "https://gopsusports.com/sports/field-hockey/roster",
+  "roster_url": "https://goPSUsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Pennsylvania State University",
   "ncaa_id": 539,
-  "url": "https://gopsusports.com/sports/field-hockey",
+  "url": "https://goPSUsports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Freeman",
       "jersey": "1",
       "position": "M/F",
@@ -23,9 +33,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katelyn Strawser",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lara Pyle",
       "jersey": "3",
       "position": "M/F",
@@ -55,13 +65,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chloe D'Hage",
       "jersey": "4",
       "position": "F",
-      "height": "5\u20324\u2033",
+      "height": "",
       "major": "",
       "hometown": "Brisbane, Queensland, Australia",
       "high_school": "All Hallows School",
@@ -71,9 +81,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley O'Donnell",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kerry O'Donnell",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Joji Purdy",
       "jersey": "7",
       "position": "M/F",
@@ -119,9 +129,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Snyder",
       "jersey": "8",
       "position": "D",
@@ -135,13 +145,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Holmes",
       "jersey": "9",
       "position": "D",
-      "height": "5\u20327\u2033",
+      "height": "",
       "major": "",
       "hometown": "Somerset, England, United Kingdom",
       "high_school": "Millfield School",
@@ -151,9 +161,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Marthins",
       "jersey": "10",
       "position": "M/F",
@@ -167,9 +177,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madison Britton",
       "jersey": "11",
       "position": "M/B",
@@ -183,9 +193,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carly Seal",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aby Deverka",
       "jersey": "13",
       "position": "GK",
@@ -215,13 +225,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Camryn Standish",
       "jersey": "14",
       "position": "M/B",
-      "height": "5\u20326\u2033",
+      "height": "",
       "major": "",
       "hometown": "Mechanicsburg, Pa.",
       "high_school": "Mechanicsburg Area Senior",
@@ -231,13 +241,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilah Grace Logan",
       "jersey": "15",
       "position": "M/F",
-      "height": "5\u20326\u2033",
+      "height": "",
       "major": "",
       "hometown": "Richmond, Va.",
       "high_school": "Trinity Episcopal School",
@@ -247,9 +257,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elise DeWan",
       "jersey": "16",
       "position": "D",
@@ -263,13 +273,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kira Takahashi-Trader",
       "jersey": "17",
       "position": "M/B",
-      "height": "5\u20326\u2033",
+      "height": "",
       "major": "",
       "hometown": "Yorktown, Va.",
       "high_school": "Tabb",
@@ -279,9 +289,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cooper Cutchins",
       "jersey": "18",
       "position": "M/B",
@@ -295,9 +305,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Clarkson",
       "jersey": "19",
       "position": "GK",
@@ -311,13 +321,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Macy Adams",
       "jersey": "20",
       "position": "M/F",
-      "height": "5\u20325\u2033",
+      "height": "",
       "major": "",
       "hometown": "Sinking Spring, Pa.",
       "high_school": "Wilson West Lawn",
@@ -327,13 +337,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sienna Dunn",
       "jersey": "21",
       "position": "M",
-      "height": "5\u20323\u2033",
+      "height": "",
       "major": "",
       "hometown": "Peel, Isle of Man",
       "high_school": "Repton School",
@@ -343,9 +353,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emmy McCulley",
       "jersey": "22",
       "position": "M/F",
@@ -359,13 +369,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marie McCracken",
       "jersey": "23",
       "position": "M",
-      "height": "5\u20327\u2033",
+      "height": "",
       "major": "",
       "hometown": "Ephrata, Pa.",
       "high_school": "Ephrata Senior",
@@ -375,9 +385,9 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hope Russo",
       "jersey": "24",
       "position": "M/F",
@@ -391,13 +401,13 @@
       "ncaa_id": 539
     },
     {
-      "team": "Penn St.",
+      "team": "Pennsylvania State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Gaitan",
       "jersey": "26",
       "position": "F",
-      "height": "5\u20325\u2033",
+      "height": "",
       "major": "",
       "hometown": "Belvidere, N.J.",
       "high_school": "Blair Academy",

@@ -1,5 +1,15 @@
 {
-  "team": "VCU",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:09.757102+00:00",
+  "requested_url": "https://vcuathletics.com/sports/field-hockey/roster",
+  "source_url": "https://vcuathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://vcuathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Virginia Commonwealth University",
   "ncaa_id": 740,
   "url": "https://vcuathletics.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 25,
   "players": [
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Bieber",
       "jersey": "1",
       "position": "",
@@ -23,9 +33,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callie Dieffenbacher",
       "jersey": "2",
       "position": "",
@@ -39,9 +49,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Cornwell",
       "jersey": "3",
       "position": "",
@@ -55,9 +65,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Genevieve Webb",
       "jersey": "4",
       "position": "",
@@ -71,9 +81,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cameron Butler",
       "jersey": "5",
       "position": "",
@@ -87,9 +97,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mackenzie White",
       "jersey": "6",
       "position": "",
@@ -103,9 +113,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Zoe Cabrera",
       "jersey": "7",
       "position": "",
@@ -119,9 +129,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Manuela Secondo",
       "jersey": "8",
       "position": "",
@@ -135,9 +145,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amelia Wagner",
       "jersey": "9",
       "position": "",
@@ -151,9 +161,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lina Behrmann",
       "jersey": "10",
       "position": "",
@@ -167,9 +177,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Angelina Gandos",
       "jersey": "11",
       "position": "",
@@ -183,15 +193,15 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josefina Ventimiglia",
       "jersey": "12",
       "position": "",
       "height": "",
       "major": "",
-      "hometown": "San Nicolas de los Arroyos, Argentina",
+      "hometown": "San Nicolas, Argentina",
       "high_school": "",
       "previous_school": "",
       "url": "https://vcuathletics.com/sports/field-hockey/roster/josefina-ventimiglia/6997",
@@ -199,10 +209,10 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
-      "name": "Emily F\u00f6erster",
+      "division": "D1",
+      "name": "Emily Föerster",
       "jersey": "14",
       "position": "",
       "height": "",
@@ -215,9 +225,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Doyle",
       "jersey": "15",
       "position": "",
@@ -231,9 +241,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carley Deaver",
       "jersey": "17",
       "position": "",
@@ -247,25 +257,25 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucia Donati",
       "jersey": "18",
       "position": "",
       "height": "",
       "major": "",
-      "hometown": "C\u00f3rdoba, Argentina",
+      "hometown": "Córdoba, Argentina",
       "high_school": "",
       "previous_school": "",
       "url": "https://vcuathletics.com/sports/field-hockey/roster/lucia-donati/7594",
-      "class": "Freshman",
+      "class": "Junior",
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Zimmerman",
       "jersey": "19",
       "position": "",
@@ -279,25 +289,25 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
-      "name": "Martina Quintana Yugdar",
+      "division": "D1",
+      "name": "Martu Quintana",
       "jersey": "20",
       "position": "",
       "height": "",
       "major": "",
-      "hometown": "Entre R\u00edos, Argentina",
+      "hometown": "Entre Ríos, Argentina",
       "high_school": "",
       "previous_school": "",
-      "url": "https://vcuathletics.com/sports/field-hockey/roster/martina-quintana-yugdar/7595",
+      "url": "https://vcuathletics.com/sports/field-hockey/roster/martu-quintana/7595",
       "class": "Freshman",
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kendal Cusack",
       "jersey": "21",
       "position": "",
@@ -311,10 +321,10 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
-      "name": "Ana Afonso Osorio",
+      "division": "D1",
+      "name": "Ana Afonso",
       "jersey": "22",
       "position": "",
       "height": "",
@@ -322,14 +332,14 @@
       "hometown": "Cordoba, Argentina",
       "high_school": "",
       "previous_school": "",
-      "url": "https://vcuathletics.com/sports/field-hockey/roster/ana-afonso-osorio/6982",
+      "url": "https://vcuathletics.com/sports/field-hockey/roster/ana-afonso/6982",
       "class": "Junior",
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzle Kitzmiller",
       "jersey": "26",
       "position": "",
@@ -343,9 +353,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Spohr",
       "jersey": "27",
       "position": "",
@@ -359,9 +369,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Carley",
       "jersey": "40",
       "position": "GK",
@@ -375,9 +385,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Clements",
       "jersey": "70",
       "position": "GK",
@@ -391,9 +401,9 @@
       "ncaa_id": 740
     },
     {
-      "team": "VCU",
+      "team": "Virginia Commonwealth University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tatum Anderson",
       "jersey": "80",
       "position": "GK",

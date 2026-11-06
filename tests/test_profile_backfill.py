@@ -211,7 +211,11 @@ def test_reordered_roster_resumes_by_profile_url_not_legacy_index(tmp_path, monk
         "updated", "failed"
     ]
 
-    reordered = [players[1], players[0]]
+    reordered = [players[1], dict(players[0])]
+    reordered[1].update({
+        "hometown": "Media, Pa.", "high_school": "Penncrest",
+        "previous_school": "Example Prep",
+    })
     write_cache(tmp_path, config, reordered)
     second_fetcher = RecordingFetcher()
     runner = make_runner(monkeypatch, tmp_path, manifest, second_fetcher)
@@ -223,7 +227,7 @@ def test_reordered_roster_resumes_by_profile_url_not_legacy_index(tmp_path, monk
     ]
     assert resumed["player_results"][
         "1:url:https://example1.test/sports/fh/roster/first"
-    ]["status"] == "updated"
+    ]["status"] == "not_needed"
     assert resumed["player_results"][
         "1:url:https://example1.test/sports/fh/roster/second"
     ]["status"] == "updated"
@@ -352,6 +356,32 @@ def test_missing_expected_cache_leaves_known_good_aggregate_untouched(tmp_path, 
         runner.run(normalize_only=True)
     runner.close()
     assert aggregate.read_text(encoding="utf-8") == "known good"
+
+
+def test_refreshed_sparse_cache_is_retried_not_marked_already_enriched(tmp_path, monkeypatch):
+    config, _players, manifest, cache_path = setup_season(tmp_path)
+    first_fetcher = RecordingFetcher()
+    runner = make_runner(monkeypatch, tmp_path, manifest, first_fetcher)
+    first = runner.run()
+    runner.close()
+    filled_key = next(
+        key for key, result in first["player_results"].items() if result["name"] == "Missing"
+    )
+    players = read_json(cache_path)["players"]
+    sparse = [dict(players[0]), dict(players[1])]
+    sparse[0]["hometown"] = ""
+    sparse[0]["high_school"] = ""
+    sparse[0]["previous_school"] = ""
+    write_cache(tmp_path, config, sparse)
+
+    second_fetcher = RecordingFetcher()
+    runner = make_runner(monkeypatch, tmp_path, manifest, second_fetcher)
+    second = runner.run()
+    runner.close()
+
+    assert len(second_fetcher.items) == 1
+    assert second["player_results"][filled_key]["status"] == "updated"
+    assert second["after_missing"] == {"hometown": 0, "high_school": 0, "previous_school": 0}
 
 
 def test_current_season_requires_division_but_legacy_manifest_allows_blank(tmp_path, monkeypatch):

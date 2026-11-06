@@ -37,6 +37,7 @@ from roster_publication import (
     PublicationError,
     atomic_json_dump,
     load_snapshot,
+    load_exceptions,
     load_team_manifest,
     normalize_season,
     publish_snapshot,
@@ -619,30 +620,39 @@ class SeasonVerifier:
     def classify(html, season: str) -> str:
         candidates = []
         if html.title and html.title.get_text():
-            candidates.append(html.title.get_text())
+            candidates.append(('title', html.title.get_text()))
         for tag in html.find_all(['h1', 'h2', 'h3']):
-            candidates.append(tag.get_text())
-        text = ' '.join(candidates)
-        if not text.strip():
+            candidates.append(('heading', tag.get_text()))
+        if not any(text.strip() for _kind, text in candidates):
             return 'unknown'
-
-        text = re.sub(r'[–—]', '-', text)
         try:
             expected = int(season)
         except ValueError:
             return 'unknown'
 
-        ranges = list(re.finditer(r'\b(20\d{2})\s*-\s*(20\d{2}|\d{2})\b', text))
-        for match in ranges:
-            if int(match.group(1)) == expected:
+        def year_evidence(raw_text):
+            text = re.sub(r'[–—]', '-', FieldExtractors.clean_text(raw_text))
+            ranges = list(re.finditer(r'\b(20\d{2})\s*-\s*(20\d{2}|\d{2})\b', text))
+            if any(int(match.group(1)) == expected for match in ranges):
                 return 'matched'
+            # Remove academic-year ranges before looking for a standalone year,
+            # so 2025-26 cannot satisfy a fall-2026 request.
+            without_ranges = re.sub(r'\b20\d{2}\s*-\s*(?:20\d{2}|\d{2})\b', ' ', text)
+            if re.search(rf'(?<!\d){expected}(?!\d)', without_ranges):
+                return 'matched'
+            if ranges or re.search(r'\b20\d{2}\b', without_ranges):
+                return 'mismatch'
+            return 'unknown'
 
-        # Remove academic-year ranges before looking for a standalone year, so
-        # the ending year in 2025-26 cannot satisfy a fall-2026 request.
-        without_ranges = re.sub(r'\b20\d{2}\s*-\s*(?:20\d{2}|\d{2})\b', ' ', text)
-        if re.search(rf'(?<!\d){expected}(?!\d)', without_ranges):
+        # An explicitly dated page title outweighs unrelated schedule/nav
+        # headings carrying another year.
+        title_evidence = year_evidence(candidates[0][1]) if candidates[0][0] == 'title' else 'unknown'
+        if title_evidence in ('matched', 'mismatch'):
+            return title_evidence
+
+        if any(year_evidence(text) == 'matched' for _kind, text in candidates):
             return 'matched'
-        if ranges or re.search(r'\b20\d{2}\b', without_ranges):
+        if any(year_evidence(text) == 'mismatch' for _kind, text in candidates):
             return 'mismatch'
         return 'unknown'
 
@@ -821,11 +831,11 @@ class RequestsFetcher:
 
     def fetch(self, url: str, referer: Optional[str] = None,
               wait_selector: Optional[str] = None, wait_ms: Optional[int] = None,
-              timeout: int = 30) -> Tuple[int, bytes]:
+              timeout: int = 30) -> Tuple[int, bytes, str]:
         # wait_selector/wait_ms are accepted for API parity with BrowserFetcher
         response = self.session.get(url, headers=self._request_headers(referer),
                                     timeout=timeout, allow_redirects=True)
-        return response.status_code, response.content
+        return response.status_code, response.content, str(response.url)
 
     def fetch_many(self, items, wait_selector=None, wait_ms=None, concurrency=None):
         """Serial fetch (the requests fallback does not parallelize)."""
@@ -836,7 +846,7 @@ class RequestsFetcher:
                 results.append(self.fetch(url, referer=referer))
             except requests.RequestException as e:
                 logger.warning(f"RequestsFetcher error for {url}: {e}")
-                results.append((0, None))
+                results.append((0, None, url))
         return results
 
     def close(self) -> None:
@@ -960,7 +970,7 @@ class BrowserFetcher:
 
                     html = await page.content()
                     self.pages_fetched += 1
-                    return (status, html)
+                    return (status, html, page.url)
                 except Exception as e:
                     last_err = e
                     logger.warning(f"BrowserFetcher error ({attempt + 1}/{self.retries + 1}) for {url}: {e}")
@@ -971,7 +981,7 @@ class BrowserFetcher:
                     await asyncio.sleep(2 ** attempt)  # exponential backoff
 
             logger.error(f"BrowserFetcher failed for {url}: {last_err}")
-            return (0, None)
+            return (0, None, url)
 
     async def _fetch_many(self, items, wait_selector, wait_ms, concurrency):
         sem = asyncio.Semaphore(concurrency)
@@ -984,7 +994,8 @@ class BrowserFetcher:
         """Fetch many URLs concurrently.
 
         items: list of url strings or (url, referer) tuples.
-        Returns a list of (status, html|None) aligned to the input order.
+        Returns a list of ``(status, html|None, final_url)`` aligned to input order.
+        Older external callers may ignore the third element.
         """
         norm = [(i if isinstance(i, tuple) else (i, None)) for i in items]
         if not norm:
@@ -1160,13 +1171,15 @@ class StandardScraper:
             logger.info(f"Fetching {len(items)} roster page(s)")
             fetched = self.fetcher.fetch_many(items, wait_selector=ROSTER_WAIT_SELECTOR)
             next_pending = []
-            for index, (status, html) in zip(pending, fetched):
+            for index, fetched in zip(pending, fetched):
                 entry = entries[index]
                 team = entry['team']
-                source_url = entry['candidates'][entry['candidate_index']]
+                requested_url = entry['candidates'][entry['candidate_index']]
+                status, html = fetched[0], fetched[1]
+                final_url = fetched[2] if len(fetched) > 2 else requested_url
                 result = self._parse_roster_result(
                     team, season, team.get('division', division), status, html,
-                    entry['requested_url'], source_url,
+                    entry['requested_url'], final_url,
                 )
                 entry['result'] = result
                 retryable = result.status in {
@@ -1236,7 +1249,7 @@ class StandardScraper:
             provenance['season_verification'] = 'url_only'
 
         players = self._extract_players(
-            soup, team['ncaa_id'], team_name, season, division, team['url']
+            soup, team['ncaa_id'], team_name, season, division, source_url or team['url']
         )
         platform = self._detect_platform(soup)
         if platform == 'unknown':
@@ -1270,7 +1283,8 @@ class StandardScraper:
         items = [(p.url, self._referer_for(p.url)) for p in targets]
         results = self.fetcher.fetch_many(items, wait_selector=PROFILE_WAIT_SELECTOR)
 
-        for player, (status, html) in zip(targets, results):
+        for player, fetched in zip(targets, results):
+            status, html = fetched[0], fetched[1]
             if status == 200 and html:
                 try:
                     parse_player_profile(BeautifulSoup(html, 'html.parser'), player)
@@ -1330,6 +1344,136 @@ class StandardScraper:
             ))
         return players
 
+    def _extract_prestosports_player_cards(self, html, team_id: int, team_name: str,
+                                           season: str, division: str, base_url: str) -> List[Player]:
+        """Extract PrestoSports headshot-card layouts with structured bio lists."""
+        players = []
+        for card in html.select('.player-card'):
+            profile = card.select_one("a[href*='/bios/']")
+            if not profile:
+                continue
+            number = card.select_one('.number, .jersey-number')
+            name_block = card.select_one('.pl-name') or card.select_one('.bio-card-name-and-year .name')
+            name = FieldExtractors.clean_text(
+                (name_block or profile).get_text(' ', strip=True))
+            if not name:
+                continue
+            player = Player(
+                team_id=team_id,
+                team=team_name,
+                season=season,
+                division=division,
+                jersey=FieldExtractors.extract_jersey_number(
+                    (number.get_text(' ', strip=True) if number else '')),
+                name=name,
+                url=urljoin(base_url.rstrip('/') + '/', profile.get('href', '')),
+            )
+            bio = card.select_one('.bio-data')
+            if bio:
+                for item in bio.find_all('li'):
+                    text = FieldExtractors.clean_text(item.get_text(' ', strip=True))
+                    match = re.match(r'^([A-Za-z0-9 ./_-]+?)\s*:\s*(.+)$', text)
+                    if not match:
+                        continue
+                    label, value = match.groups()
+                    key = re.sub(r'[^\w]', '', label.casefold())
+                    if key in {'position', 'pos'}:
+                        player.position = FieldExtractors.extract_position(value)
+                    elif key in {'class', 'year'}:
+                        player.year = FieldExtractors.normalize_academic_year(value)
+                    elif key in {'height', 'ht'}:
+                        player.height = FieldExtractors.extract_height(value)
+                    elif key == 'hometown':
+                        player.hometown = value
+                    elif key in {'highschool', 'highschool2'}:
+                        player.high_school = value
+                    elif key.startswith('previous'):
+                        player.previous_school = value
+                    elif key == 'major':
+                        player.major = value
+            bio_text = FieldExtractors.clean_text(
+                card.select_one('.bio-attr-short').get_text(' ', strip=True)
+                if card.select_one('.bio-attr-short') else '')
+            if not player.position and bio_text:
+                player.position = FieldExtractors.extract_position(bio_text)
+            if not player.height and bio_text:
+                player.height = FieldExtractors.extract_height(bio_text)
+            if not player.year and bio_text:
+                player.year = FieldExtractors.normalize_academic_year(bio_text)
+            if not player.hometown:
+                player.hometown, player.high_school = FieldExtractors.extract_hometown_parts(bio_text)
+            players.append(player)
+        return players
+
+    def _extract_prestosports_header_table(self, html, team_id: int, team_name: str,
+                                           season: str, division: str, base_url: str) -> List[Player]:
+        """Extract older PrestoSports table rosters without ``data-field`` attrs."""
+        players = []
+
+        def cell_text(cell) -> str:
+            if cell is None:
+                return ''
+            fragment = BeautifulSoup(str(cell), 'html.parser')
+            for label in fragment.select('.label'):
+                label.decompose()
+            return FieldExtractors.clean_text(fragment.get_text(' ', strip=True))
+
+        for table in html.find_all('table'):
+            header_cells = table.find_all('th', scope='col')
+            labels = [FieldExtractors.clean_text(th.get_text(' ', strip=True)).lower()
+                      for th in header_cells]
+            if not any('name' in label for label in labels):
+                continue
+            if not any(('hometown' in label or 'high school' in label) for label in labels):
+                continue
+            header_index = next(i for i, label in enumerate(labels) if 'name' in label)
+
+            for row in table.find_all('tr'):
+                name_cell = row.find('th', scope='row')
+                profile = name_cell.find('a', href=re.compile(r'/bios/')) if name_cell else None
+                if not name_cell or not profile:
+                    continue
+                name = FieldExtractors.clean_text(profile.get_text(' ', strip=True))
+                if not name:
+                    continue
+                tail_cells = row.find_all(['td', 'th'])
+                tail_cells = tail_cells[tail_cells.index(name_cell) + 1:]
+                tail_labels = labels[header_index + 1:]
+                if len(tail_cells) < len(tail_labels):
+                    continue
+                values = dict(zip(tail_labels, tail_cells))
+                jersey_cells = [cell for label, cell in zip(labels, row.find_all(['td', 'th']))
+                                if ('no.' in label or 'jersey' in label) and cell is not name_cell
+                                and re.fullmatch(r'\d{1,2}', cell_text(cell) or '')]
+                jersey = jersey_cells[0].get_text(' ', strip=True) if jersey_cells else ''
+                hometown_text = cell_text(next(
+                    (cell for label, cell in values.items()
+                     if 'hometown' in label or 'high school' in label), None))
+                hometown, high_school = FieldExtractors.extract_hometown_parts(hometown_text)
+                players.append(Player(
+                    team_id=team_id,
+                    team=team_name,
+                    season=season,
+                    division=division,
+                    jersey=FieldExtractors.extract_jersey_number(jersey),
+                    name=name,
+                    position=FieldExtractors.extract_position(
+                        cell_text(values.get(next((label for label in values if 'pos' in label or 'position' in label), ''), None))
+                    ),
+                    height=FieldExtractors.extract_height(
+                        cell_text(values.get(next((label for label in values if 'ht.' in label or label.startswith('ht') or 'height' in label), ''), None))
+                    ),
+                    year=FieldExtractors.normalize_academic_year(
+                        cell_text(values.get(next((label for label in values if 'yr' in label or label.startswith('cl') or 'class' in label), ''), None))
+                    ),
+                    major=cell_text(values.get(next((label for label in values if 'major' in label), ''), None)),
+                    hometown=hometown,
+                    high_school=high_school,
+                    previous_school=cell_text(values.get(next((label for label in values if 'previous' in label), ''), None)),
+                    url=urljoin(base_url.rstrip('/') + '/', profile.get('href', '')),
+                ))
+        return players
+
     def _extract_players(self, html, team_id: int, team_name: str, season: str,
                          division: str, base_url: str) -> List[Player]:
         """Extract players from HTML"""
@@ -1341,9 +1485,10 @@ class StandardScraper:
         if not roster_items:
             # Modern Sidearm layouts replaced the classic markup on many sites.
             # Try each newer layout, then fall back to a generic table.
-            for extractor in (self._extract_prestosports, self._extract_list_items,
-                              self._extract_player_list_items, self._extract_card_items,
-                              self._extract_person_cards):
+            for extractor in (self._extract_prestosports, self._extract_prestosports_player_cards,
+                              self._extract_prestosports_header_table,
+                              self._extract_list_items, self._extract_player_list_items,
+                              self._extract_card_items, self._extract_person_cards):
                 players = extractor(html, team_id, team_name, season, division, base_url)
                 if players:
                     return players
@@ -1914,6 +2059,47 @@ class RosterManager:
         except Exception as error:
             logger.warning(f"  Failed to write cache for {team['team']}: {error}")
 
+    def _player_from_dict(self, player_dict: Dict) -> Player:
+        return Player(
+            team_id=player_dict.get('ncaa_id'),
+            team=player_dict.get('team', ''),
+            season=player_dict.get('season', ''),
+            division=player_dict.get('division', ''),
+            name=player_dict.get('name', ''),
+            jersey=player_dict.get('jersey', ''),
+            position=player_dict.get('position', ''),
+            height=player_dict.get('height', ''),
+            year=player_dict.get('class', ''),
+            major=player_dict.get('major', ''),
+            hometown=player_dict.get('hometown', ''),
+            high_school=player_dict.get('high_school', ''),
+            previous_school=player_dict.get('previous_school', ''),
+            url=player_dict.get('url', ''),
+        )
+
+    def _reconcile_cached_players(self, team: Dict, cached: Dict) -> List[Dict]:
+        """Apply the requested profile policy to cached players as well.
+
+        A previously scraped cache may predate a profile-heavy run or a sparse
+        refresh, so cache reuse must not bypass the selected profile mode.
+        """
+        original = cached.get('players', [])
+        if not original or self.scraper.profiles_mode == 'never':
+            return original
+        players = [self._player_from_dict(player) for player in original]
+        before = {id(player): player.to_dict() for player in players}
+        self.scraper.enrich_profiles(players)
+        updated = [player.to_dict() for player in players]
+        if updated == original:
+            return original
+        logger.info("  Updated %s player detail(s) from profile mode %s",
+                    sum(a != b for a, b in zip(updated, original)),
+                    self.scraper.profiles_mode)
+        cached['players'] = updated
+        cached['player_count'] = len(updated)
+        atomic_json_dump(self._cache_file(team['ncaa_id']), cached)
+        return updated
+
     def scrape_teams(self, teams: List[Dict], max_teams: Optional[int] = None,
                      refresh: bool = False) -> List[Dict]:
         """
@@ -1944,8 +2130,9 @@ class RosterManager:
                 if cached is not None:
                     status = cached.get('status', 'empty')
                     logger.info(f"  (cached) status={status} players={cached.get('player_count', 0)}")
-                    self._record(team, status, cached.get('players', []), cached.get('detail', ''))
-                    all_player_dicts.extend(cached.get('players', []))
+                    player_dicts = self._reconcile_cached_players(team, cached)
+                    self._record(team, status, player_dicts, cached.get('detail', ''))
+                    all_player_dicts.extend(player_dicts)
                 else:
                     pending.append(team)
 
@@ -1994,10 +2181,14 @@ class RosterManager:
                 'team': team_name, 'ncaa_id': team_id, 'url': team_url,
             })
 
-    def publish_season(self, teams: List[Dict]):
+    def publish_season(self, teams: List[Dict], exceptions: Optional[Dict[int, Dict[str, str]]] = None,
+                       allow_partial: bool = False):
         """Publish derived outputs from the complete manifest's caches."""
         snapshot = load_snapshot(self.output_dir, self.season, teams)
-        coverage = publish_snapshot(self.output_dir, snapshot)
+        coverage = publish_snapshot(
+            self.output_dir, snapshot,
+            exceptions=exceptions, allow_partial=allow_partial,
+        )
         logger.info(
             "Published %s players from %s/%s teams (%s)",
             len(snapshot.players), coverage['successful_teams'],
@@ -2059,6 +2250,10 @@ Examples:
                         help='Max concurrent page loads, global (default: 6)')
     parser.add_argument('--per-host', type=int, default=3,
                         help='Max concurrent page loads per site, e.g. profiles (default: 3)')
+    parser.add_argument('--coverage-exceptions',
+                        help='Committed CSV of reviewed coverage exceptions for partial publication')
+    parser.add_argument('--allow-partial', action='store_true',
+                        help='Publish a reviewed partial season instead of refusing incomplete coverage')
     parser.add_argument('--delay-min', type=float, default=0.3,
                         help='Minimum jittered delay before each fetch, seconds (default: 0.3)')
     parser.add_argument('--delay-max', type=float, default=0.8,
@@ -2090,7 +2285,11 @@ Examples:
         player_dicts = manager.scrape_teams(teams, max_teams=args.limit, refresh=args.refresh)
 
         try:
-            manager.publish_season(all_teams)
+            manager.publish_season(
+                all_teams,
+                exceptions=load_exceptions(args.coverage_exceptions),
+                allow_partial=args.allow_partial,
+            )
         except PublicationError as error:
             logger.warning("Season outputs not published: %s", error)
     finally:

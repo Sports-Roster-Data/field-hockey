@@ -1,5 +1,15 @@
 {
-  "team": "UAlbany",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:54.657069+00:00",
+  "requested_url": "https://ualbanysports.com/sports/field-hockey/roster",
+  "source_url": "https://ualbanysports.com/sports/field-hockey/roster",
+  "roster_url": "https://ualbanysports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University at Albany",
   "ncaa_id": 14,
   "url": "https://ualbanysports.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 18,
   "players": [
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aurora Hogan",
       "jersey": "2",
       "position": "D",
@@ -23,12 +33,12 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Palazzo",
       "jersey": "3",
-      "position": "M",
+      "position": "F",
       "height": "5-4",
       "major": "",
       "hometown": "Macungie, Pa.",
@@ -39,9 +49,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Finleigh McClain",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Salameh",
       "jersey": "5",
       "position": "F",
@@ -71,9 +81,25 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Quinty Reumer",
+      "jersey": "7",
+      "position": "D",
+      "height": "5-9",
+      "major": "",
+      "hometown": "Hoofddorp, The Netherlands",
+      "high_school": "",
+      "previous_school": "",
+      "url": "https://ualbanysports.com/sports/field-hockey/roster/quinty-reumer/11599",
+      "class": "Freshman",
+      "ncaa_id": 14
+    },
+    {
+      "team": "University at Albany",
+      "season": "2026",
+      "division": "D1",
       "name": "Julieta Martinez",
       "jersey": "8",
       "position": "F",
@@ -87,9 +113,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jette Kurz",
       "jersey": "9",
       "position": "F",
@@ -103,9 +129,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Victoria Derdoy",
       "jersey": "10",
       "position": "F",
@@ -119,15 +145,15 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
-      "name": "Mara K\u00fcskes",
+      "division": "D1",
+      "name": "Mara Küskes",
       "jersey": "11",
       "position": "D",
       "height": "5-7",
       "major": "",
-      "hometown": "M\u00f6nchengladbach, Germany",
+      "hometown": "Mönchengladbach, Germany",
       "high_school": "",
       "previous_school": "",
       "url": "https://ualbanysports.com/sports/field-hockey/roster/mara-k-uuml-skes/11496",
@@ -135,9 +161,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lillian Willis",
       "jersey": "14",
       "position": "M",
@@ -151,9 +177,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mathilda Prada",
       "jersey": "16",
       "position": "M",
@@ -167,9 +193,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Pilar Lorenzini",
       "jersey": "17",
       "position": "D",
@@ -183,9 +209,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Pleun van Rosmalen",
       "jersey": "18",
       "position": "D",
@@ -199,9 +225,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Staron",
       "jersey": "20",
       "position": "F",
@@ -215,25 +241,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
-      "name": "Quinty Reumer",
-      "jersey": "22",
-      "position": "M",
-      "height": "5-9",
-      "major": "",
-      "hometown": "Hoofddorp, The Netherlands",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://ualbanysports.com/sports/field-hockey/roster/quinty-reumer/11599",
-      "class": "Freshman",
-      "ncaa_id": 14
-    },
-    {
-      "team": "UAlbany",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tatum Hickey",
       "jersey": "23",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Samantha Siter",
       "jersey": "26",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Merle Vaandrager",
       "jersey": "37",
       "position": "GK",
@@ -279,9 +289,9 @@
       "ncaa_id": 14
     },
     {
-      "team": "UAlbany",
+      "team": "University at Albany",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Bowman",
       "jersey": "60",
       "position": "GK",

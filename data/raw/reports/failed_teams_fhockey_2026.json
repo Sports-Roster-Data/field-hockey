@@ -1,0 +1,22 @@
+[
+  {
+    "team": "Goucher College",
+    "ncaa_id": 1467,
+    "division": "D3",
+    "url": "https://athletics.goucher.edu/sports/fh/index",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+    "platform": ""
+  },
+  {
+    "team": "Keystone College",
+    "ncaa_id": 30047,
+    "division": "D3",
+    "url": "https://www.gokcgiants.com/fh?path=fhockey",
+    "status": "season_unverified",
+    "error": "current-roster URL has no positive 2026 season evidence",
+    "source_url": "https://www.gokcgiants.com/fh?path=fhockey/roster.aspx",
+    "platform": ""
+  }
+]

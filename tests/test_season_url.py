@@ -75,6 +75,27 @@ def test_season_classifier_distinguishes_current_prior_and_unknown():
     assert verify("Field Hockey Roster") == "unknown"
 
 
+def test_unrelated_matching_heading_does_not_override_roster_title():
+    soup = BeautifulSoup(
+        "<html><title>2025 Field Hockey Roster</title><h2>2026 Schedule</h2></html>",
+        "html.parser",
+    )
+    assert SeasonVerifier.classify(soup, "2026") == "mismatch"
+
+
+def test_redirect_final_url_is_used_for_season_qualification():
+    scraper = StandardScraper(fetcher=SeasonUrlFetcher(), scrape_profiles=False)
+    team = {"ncaa_id": 509, "team": "Northwestern", "division": "D1",
+            "url": "https://nusports.com/sports/field-hockey"}
+    no_label = CARD_HTML.replace("Field Hockey 2026", "Field Hockey Roster")
+    result = scraper._parse_roster_result(
+        team, "2026", "D1", 200, no_label,
+        "https://nusports.com/sports/field-hockey/roster/2025",
+        "https://nusports.com/sports/field-hockey/roster",
+    )
+    assert result.status == "season_unverified"
+
+
 def test_footer_year_does_not_establish_season():
     soup = BeautifulSoup(
         "<html><head></head><body><footer>Copyright 2026</footer></body></html>", "html.parser"

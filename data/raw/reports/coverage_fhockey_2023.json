@@ -1,6 +1,6 @@
 {
   "season": "2023",
-  "generated_at": "2026-11-05T12:05:42.783524+00:00",
+  "generated_at": "2026-11-06T01:04:36.160560+00:00",
   "publication_status": "incomplete",
   "expected_teams": 82,
   "successful_teams": 81,
@@ -24,5 +24,6 @@
       "url": "https://odusports.com/sports/field-hockey"
     }
   ],
-  "coverage_exceptions": []
+  "coverage_exceptions": [],
+  "validation_problems": []
 }

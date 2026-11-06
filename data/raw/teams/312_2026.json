@@ -1,15 +1,25 @@
 {
-  "team": "Iowa",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:01.105749+00:00",
+  "requested_url": "https://www.hawkeyesports.com/sports/fhockey/roster",
+  "source_url": "https://hawkeyesports.com/sports/fhockey/roster",
+  "roster_url": "https://www.hawkeyesports.com/sports/fhockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "table",
+  "team": "University of Iowa",
   "ncaa_id": 312,
-  "url": "https://hawkeyesports.com/sports/fhockey",
+  "url": "https://www.hawkeyesports.com/sports/fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 27,
   "players": [
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sabrina McGroarty",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rachel Herbine",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Niamh de Jong",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lieve van Kessel",
       "jersey": "5",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tess Reed",
       "jersey": "6",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gia Whalen",
       "jersey": "7",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Miranda Jackson",
       "jersey": "8",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amber Millard-Smith",
       "jersey": "9",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dionne van Aalsum",
       "jersey": "10",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Peyton Shellaway",
       "jersey": "11",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Meg Tebben",
       "jersey": "12",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Myra van de Kop",
       "jersey": "13",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren DeRose",
       "jersey": "14",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Fiene ten Seldam",
       "jersey": "15",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lexie Haig",
       "jersey": "16",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Maney",
       "jersey": "17",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reine van Hoof",
       "jersey": "18",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mae van Aalsum",
       "jersey": "19",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jordan Byers",
       "jersey": "20",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Claessens",
       "jersey": "21",
       "position": "GK",
@@ -327,9 +337,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mack Panko",
       "jersey": "22",
       "position": "GK",
@@ -343,26 +353,26 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
-      "name": "T\u00e9a Fortpied",
+      "division": "D1",
+      "name": "Téa Fortpied",
       "jersey": "23",
       "position": "D",
       "height": "",
       "major": "",
       "hometown": "Chaumont-Gistoux, Belgium",
-      "high_school": "Lyc\u00e9e de Berlaymont",
+      "high_school": "Lycée de Berlaymont",
       "previous_school": "",
       "url": "https://hawkeyesports.com/sports/fhockey/roster/player/tea-fortpied",
       "class": "",
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
-      "name": "Fr\u00e9derique van Cleef",
+      "division": "D1",
+      "name": "Fréderique van Cleef",
       "jersey": "24",
       "position": "F",
       "height": "",
@@ -375,9 +385,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaia Beaudoin",
       "jersey": "25",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Edwards",
       "jersey": "28",
       "position": "D",
@@ -407,9 +417,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Johnson",
       "jersey": "33",
       "position": "GK",
@@ -423,9 +433,9 @@
       "ncaa_id": 312
     },
     {
-      "team": "Iowa",
+      "team": "University of Iowa",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Allie Curry",
       "jersey": "44",
       "position": "GK",

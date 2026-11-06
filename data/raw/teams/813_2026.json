@@ -1,15 +1,25 @@
 {
-  "team": "Yale",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:13.621648+00:00",
+  "requested_url": "https://yalebulldogs.com/sports/field-hockey/roster",
+  "source_url": "https://yalebulldogs.com/sports/field-hockey/roster",
+  "roster_url": "https://yalebulldogs.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Yale University",
   "ncaa_id": 813,
   "url": "https://yalebulldogs.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 20,
+  "player_count": 19,
   "players": [
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Pigg",
       "jersey": "00",
       "position": "",
@@ -23,9 +33,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaitlyn Chang",
       "jersey": "1",
       "position": "",
@@ -39,9 +49,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lore Laniyan",
       "jersey": "3",
       "position": "",
@@ -55,9 +65,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hettie Whittington",
       "jersey": "4",
       "position": "",
@@ -71,9 +81,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Leathem",
       "jersey": "5",
       "position": "",
@@ -87,9 +97,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carys Isherwood",
       "jersey": "6",
       "position": "",
@@ -103,9 +113,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chiara Picciafuoco",
       "jersey": "7",
       "position": "",
@@ -119,9 +129,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carys Donahoe",
       "jersey": "8",
       "position": "",
@@ -135,9 +145,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Victoria Collee",
       "jersey": "9",
       "position": "",
@@ -151,9 +161,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Ramsey",
       "jersey": "10",
       "position": "",
@@ -167,9 +177,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tabs Collier",
       "jersey": "11",
       "position": "",
@@ -183,9 +193,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emilia Puddicombe",
       "jersey": "12",
       "position": "",
@@ -199,9 +209,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Issy Baileff",
       "jersey": "13",
       "position": "",
@@ -215,9 +225,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Mueller",
       "jersey": "15",
       "position": "",
@@ -231,9 +241,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Buchowski",
       "jersey": "16",
       "position": "",
@@ -247,9 +257,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Angelina Che",
       "jersey": "18",
       "position": "",
@@ -263,25 +273,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
-      "name": "Ella Ou",
-      "jersey": "19",
-      "position": "",
-      "height": "5-3",
-      "major": "",
-      "hometown": "Houston, Texas",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://yalebulldogs.com/sports/field-hockey/roster/ella-ou/22591",
-      "class": "Sophomore",
-      "ncaa_id": 813
-    },
-    {
-      "team": "Yale",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Liza Semenenko",
       "jersey": "21",
       "position": "",
@@ -295,9 +289,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gigi Caldero",
       "jersey": "28",
       "position": "",
@@ -311,9 +305,9 @@
       "ncaa_id": 813
     },
     {
-      "team": "Yale",
+      "team": "Yale University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amelie Schwarzkopf",
       "jersey": "42",
       "position": "",

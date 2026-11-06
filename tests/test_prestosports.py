@@ -66,6 +66,90 @@ def test_prestosports_data_fields_extract_complete_players():
     assert all(player.division == "D2" for player in result.players)
 
 
+PRESTO_HEADER_HTML = """
+<html><head><title>2026 Example Field Hockey Roster</title></head>
+<body><table><thead><tr>
+<th scope="col"><a> No. </a></th><th scope="col"><a>Name</a></th>
+<th scope="col"><a> Yr. </a></th><th scope="col"><a> Pos. </a></th>
+<th scope="col">Ht.</th><th scope="col">Hometown/High School</th>
+</tr></thead><tbody>
+<tr><td class="jersey-number d-md-none"><span class="badge">1</span></td>
+<td class="jersey-number d-none d-md-table-cell"><span class="label">No.:</span>1</td>
+<th scope="row"><a href="/sports/fh/2026-27/bios/jane-doe">Jane Doe</a></th>
+<td><span class="label">Yr.:</span> Fr</td><td><span class="label">Pos.:</span>M</td>
+<td><span class="label">Ht.:</span>5-4</td>
+<td><span class="label">Hometown/High School:</span>Boston, Mass. / Boston Latin</td></tr>
+</tbody></table></body></html>
+"""
+
+
+def test_prestosports_header_table_extract_without_data_fields():
+    scraper = StandardScraper(fetcher=object(), scrape_profiles=False)
+    team = {"ncaa_id": 621, "team": "Salem State", "url": "https://salemstate.test",
+            "division": "D3"}
+    result = scraper._parse_roster_result(
+        team, "2026", "D3", 200, PRESTO_HEADER_HTML,
+        "https://salemstate.test/sports/fh/2026-27/roster",
+        "https://salemstate.test/sports/fh/2026-27/roster",
+    )
+    assert result.status == "ok"
+    assert result.players[0].name == "Jane Doe"
+    assert result.players[0].jersey == "1"
+    assert result.players[0].position == "M"
+    assert result.players[0].height == "5-4"
+    assert result.players[0].hometown == "Boston, Mass."
+    assert result.players[0].high_school == "Boston Latin"
+    assert result.players[0].url == "https://salemstate.test/sports/fh/2026-27/bios/jane-doe"
+
+
+PRESTO_CARD_HTML = """
+<html><head><title>2026 Goucher Field Hockey Roster</title></head><body>
+<div class="player-card card">
+  <div class="card-front card-data w-100 h-100 bg-white rounded d-flex flex-column align-items-center justify-content-between">
+    <div class="player-image position-relative w-100 overflow-hidden"><span class="ratio"></span></div>
+    <div class="player-card-footer p-3 position-relative w-100">
+      <div class="d-flex justify-content-between align-items-center flex-grow w-100">
+        <button type="button"></button>
+        <div class="bio-card-name-and-year"><a href="/sports/fh/2026-27/bios/jane-doe-jane_doe_1sha"><span class="name"><span class="firstname">Jane</span><span class="lastname">Doe</span></span></a></div>
+        <span aria-label="Jersey Number 00" class="number fw-bold position-relative float-end text-center text-white">00</span>
+      </div>
+      <div class="bio-attr-short d-flex align-items-center justify-content-start gap-2 mt-1 w-100"><span class="text-muted">Goalkeeper</span><span class="text-muted">Jr.</span><span class="text-muted">5-2</span></div>
+    </div>
+  </div>
+  <div class="player-short-bio card-back card-data w-100 h-100 overflow-hidden p-3 position-absolute">
+    <div class="bio-data">
+      <ul>
+        <li><span class="fw-bold">Position:</span> Goalkeeper</li>
+        <li><span class="fw-bold">Class:</span> Jr.</li>
+        <li><span class="fw-bold">Height:</span> 5-2</li>
+        <li><span class="fw-bold">Hometown:</span> Boston, MA</li>
+        <li><span class="fw-bold">Highschool:</span> Boston Latin</li>
+      </ul>
+    </div>
+    <a class="btn btn-primary full-bio fw-bold btn-block text-center overflow-hidden" href="/sports/fh/2026-27/bios/jane-doe-jane_doe_1sha">Full Bio</a>
+  </div>
+</div>
+</body></html>
+"""
+
+
+def test_prestosports_player_cards_extract_structured_fields():
+    scraper = StandardScraper(fetcher=object(), scrape_profiles=False)
+    team = {"ncaa_id": 1467, "team": "Goucher", "url": "https://goucher.test", "division": "D3"}
+    url = "https://goucher.test/sports/fh/2026-27/roster"
+    result = scraper._parse_roster_result(team, "2026", "D3", 200, PRESTO_CARD_HTML, url, url)
+    assert result.status == "ok"
+    player = result.players[0]
+    assert player.name == "Jane Doe"
+    assert player.jersey == "00"
+    assert player.position == "GK"
+    assert player.year == "Junior"
+    assert player.height == "5-2"
+    assert player.hometown == "Boston, MA"
+    assert player.high_school == "Boston Latin"
+    assert player.url == "https://goucher.test/sports/fh/2026-27/bios/jane-doe-jane_doe_1sha"
+
+
 def test_prestosports_academic_year_url_is_season_qualified():
     scraper = StandardScraper(fetcher=object(), scrape_profiles=False)
     html = PRESTO_HTML.replace(

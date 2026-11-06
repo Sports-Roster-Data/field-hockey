@@ -1,7 +1,17 @@
 {
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:13.561314+00:00",
+  "requested_url": "https://tribeathletics.com/sports/field-hockey/roster",
+  "source_url": "https://tribeathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://tribeathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
   "team": "William & Mary",
   "ncaa_id": 786,
-  "url": "https://tribeathletics.com/sports/field-hockey",
+  "url": "https://www.tribeathletics.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 28,
@@ -9,7 +19,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gia Zarro",
       "jersey": "2",
       "position": "M",
@@ -25,7 +35,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alivia Boatwright",
       "jersey": "3",
       "position": "M",
@@ -41,7 +51,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mackinzie Brown",
       "jersey": "4",
       "position": "D",
@@ -57,7 +67,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josie Mae Gruendel",
       "jersey": "5",
       "position": "F",
@@ -73,7 +83,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Ermellini",
       "jersey": "6",
       "position": "F",
@@ -89,7 +99,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Johnson",
       "jersey": "7",
       "position": "M",
@@ -105,7 +115,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Arden Mankovich",
       "jersey": "8",
       "position": "F",
@@ -121,7 +131,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erma Grey Bailey",
       "jersey": "9",
       "position": "M",
@@ -137,7 +147,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bridget Lawn",
       "jersey": "10",
       "position": "D",
@@ -153,7 +163,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Rossman",
       "jersey": "12",
       "position": "M",
@@ -169,7 +179,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anya Green",
       "jersey": "13",
       "position": "M",
@@ -185,7 +195,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alora Chappell",
       "jersey": "14",
       "position": "M",
@@ -201,7 +211,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emilia Rubel",
       "jersey": "15",
       "position": "M",
@@ -217,7 +227,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Clawson",
       "jersey": "16",
       "position": "M",
@@ -233,7 +243,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sam Daly",
       "jersey": "17",
       "position": "M",
@@ -249,7 +259,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellen Ford",
       "jersey": "18",
       "position": "M",
@@ -265,7 +275,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caitlin Wong",
       "jersey": "19",
       "position": "M",
@@ -281,7 +291,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callia Uviedo",
       "jersey": "20",
       "position": "M",
@@ -297,7 +307,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josette DeGour",
       "jersey": "21",
       "position": "M",
@@ -313,7 +323,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Darcy Kopsinis",
       "jersey": "22",
       "position": "D",
@@ -329,7 +339,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hailey Haynes",
       "jersey": "23",
       "position": "M",
@@ -345,7 +355,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Longo",
       "jersey": "24",
       "position": "D",
@@ -361,7 +371,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hayden Haynes",
       "jersey": "25",
       "position": "M",
@@ -377,7 +387,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Bell",
       "jersey": "26",
       "position": "D",
@@ -393,7 +403,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren McManus",
       "jersey": "27",
       "position": "M",
@@ -409,7 +419,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sam Legge",
       "jersey": "28",
       "position": "M",
@@ -425,7 +435,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Cari",
       "jersey": "30",
       "position": "GK",
@@ -441,7 +451,7 @@
     {
       "team": "William & Mary",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexandra de Jesus",
       "jersey": "50",
       "position": "GK",

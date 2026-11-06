@@ -1,5 +1,15 @@
 {
-  "team": "Michigan St.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:32.584794+00:00",
+  "requested_url": "https://msuspartans.com/sports/field-hockey/roster",
+  "source_url": "https://msuspartans.com/sports/field-hockey/roster",
+  "roster_url": "https://msuspartans.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Michigan State University",
   "ncaa_id": 416,
   "url": "https://msuspartans.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 25,
   "players": [
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Herbert",
       "jersey": "0",
       "position": "GK",
@@ -23,25 +33,25 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lola Munoz de Verger",
       "jersey": "1",
       "position": "GK",
       "height": "",
       "major": "",
       "hometown": "Madrid, Spain",
-      "high_school": "Colegio Nuestra Se\u00f1ora Del Recuerdo",
+      "high_school": "Colegio Nuestra Señora Del Recuerdo",
       "previous_school": "",
       "url": "https://msuspartans.com/sports/field-hockey/roster/lola-munoz-de-verger/17632",
       "class": "Junior",
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nina Angeli",
       "jersey": "2",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bianca Pizano",
       "jersey": "3",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Arnold",
       "jersey": "4",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mora Cavazza",
       "jersey": "5",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clare Arvai",
       "jersey": "6",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Corbo",
       "jersey": "7",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Minke Klijn",
       "jersey": "8",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella McKernan",
       "jersey": "9",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Grabowski",
       "jersey": "10",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lizzie Segar",
       "jersey": "11",
       "position": "D",
@@ -199,25 +209,25 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Serena Mailhe",
       "jersey": "12",
       "position": "D",
       "height": "",
       "major": "",
       "hometown": "Buenos Aires, Argentina",
-      "high_school": "Santo Tom\u00e1s de Aquino",
+      "high_school": "Santo Tomás de Aquino",
       "previous_school": "",
       "url": "https://msuspartans.com/sports/field-hockey/roster/serena-mailhe/17420",
       "class": "Senior",
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilian Knorr",
       "jersey": "14",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aiden Weinmann",
       "jersey": "15",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carmen Maudlin",
       "jersey": "16",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Horace",
       "jersey": "17",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caro Schaefer",
       "jersey": "18",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Scarlett Wood",
       "jersey": "19",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Kendall",
       "jersey": "20",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rilyn Lehman",
       "jersey": "21",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maria-Sophie Mueller",
       "jersey": "22",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emmy Wellejus",
       "jersey": "23",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Tambroni",
       "jersey": "24",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 416
     },
     {
-      "team": "Michigan St.",
+      "team": "Michigan State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Catherine Wolf",
       "jersey": "31",
       "position": "GK",

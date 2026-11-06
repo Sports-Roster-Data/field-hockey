@@ -12,6 +12,8 @@ class FakeScraper:
         self.fetcher = FakeFetcher()
         self.calls = []
         self.name_suffix = "Player"
+        self.profiles_mode = "never"
+        self.profile_targets = 0
 
     def scrape_rosters(self, teams, season, division=""):
         self.calls.append([team["ncaa_id"] for team in teams])
@@ -31,7 +33,9 @@ class FakeScraper:
         return results
 
     def enrich_profiles(self, players):
-        pass
+        self.profile_targets += len(players)
+        for player in players:
+            player.hometown = "Profile Added"
 
     def close(self):
         pass
@@ -94,3 +98,23 @@ def test_valid_cache_is_reused_and_wrong_season_cache_is_retried(tmp_path):
     cache_path.write_text(json.dumps(value), encoding="utf-8")
     cached_manager.scrape_teams([teams[0]])
     assert cached_fake.calls == [[1]]
+
+
+def test_cached_team_does_not_bypass_selected_profile_mode(tmp_path):
+    manifest = write_manifest(tmp_path)
+    manager, fake = manager_with_fake(tmp_path)
+    manager.scraper.profiles_mode = "never"
+    teams = manager.load_teams(str(manifest))
+    manager.scrape_teams(teams, refresh=True)
+    manager.publish_season(teams)
+
+    refreshed_manager, refreshed_fake = manager_with_fake(tmp_path)
+    refreshed_manager.scraper.profiles_mode = "missing"
+    refreshed_manager.scrape_teams(teams)
+    assert refreshed_fake.calls == []
+    assert refreshed_fake.profile_targets == 2
+    aggregate = json.loads((tmp_path / "json/rosters_fhockey_2026.json").read_text())
+    assert [player["hometown"] for player in aggregate] == ["Profile Added", "Profile Added"]
+    cache = json.loads((tmp_path / "teams/1_2026.json").read_text())
+    assert cache["players"][0]["hometown"] == "Profile Added"
+    assert cache["fetched_at"]

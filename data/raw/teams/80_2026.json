@@ -1,15 +1,25 @@
 {
-  "team": "Brown",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:41.374160+00:00",
+  "requested_url": "https://brownbears.com/sports/field-hockey/roster",
+  "source_url": "https://brownbears.com/sports/field-hockey/roster",
+  "roster_url": "https://brownbears.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Brown University",
   "ncaa_id": 80,
-  "url": "https://brownbears.com/sports/field-hockey",
+  "url": "https://www.brownbears.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Karine Myklebust",
       "jersey": "1",
       "position": "M",
@@ -17,15 +27,15 @@
       "major": "",
       "hometown": "Los Gatos, Calif.",
       "high_school": "Leigh High School",
-      "previous_school": "",
+      "previous_school": "Columbia University",
       "url": "https://brownbears.com/sports/field-hockey/roster/mia-karine-myklebust/23823",
       "class": "Senior",
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kiersten Smith",
       "jersey": "2",
       "position": "F",
@@ -39,12 +49,12 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Zoe Lawrence",
       "jersey": "3",
-      "position": "F",
+      "position": "M",
       "height": "5' 6''",
       "major": "",
       "hometown": "Oxshott, U.K.",
@@ -55,9 +65,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Almeida",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Lattuada",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Paturzo",
       "jersey": "6",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Clark",
       "jersey": "7",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Lahoti",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Burger",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Siedem",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire McKnight",
       "jersey": "11",
       "position": "F",
@@ -183,12 +193,12 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Estelle Ballet",
       "jersey": "12",
-      "position": "M",
+      "position": "D",
       "height": "5' 8''",
       "major": "",
       "hometown": "St. Louis, Mo.",
@@ -199,28 +209,28 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexandra Madrid",
       "jersey": "13",
       "position": "M",
       "height": "5' 3''",
       "major": "",
       "hometown": "Houston, Texas",
-      "high_school": "St. John\u2019s School",
+      "high_school": "St. John’s School",
       "previous_school": "",
       "url": "https://brownbears.com/sports/field-hockey/roster/alexandra-madrid/23820",
       "class": "Junior",
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliette Meijaard",
       "jersey": "14",
-      "position": "F",
+      "position": "M",
       "height": "5' 5''",
       "major": "",
       "hometown": "Rotterdam, Netherlands",
@@ -231,9 +241,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Daisy Tuthill",
       "jersey": "15",
       "position": "D",
@@ -247,12 +257,12 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Jury",
       "jersey": "16",
-      "position": "M",
+      "position": "D",
       "height": "5' 3''",
       "major": "",
       "hometown": "Crediton, Devon, England",
@@ -263,9 +273,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Frances Moriniere",
       "jersey": "17",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lizzie Loftus",
       "jersey": "18",
       "position": "D",
@@ -295,12 +305,12 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sadie Schultz",
       "jersey": "21",
-      "position": "M",
+      "position": "F",
       "height": "5' 8''",
       "major": "",
       "hometown": "Ann Arbor, Mich.",
@@ -311,9 +321,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gretchen Scott",
       "jersey": "22",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mary Gilman",
       "jersey": "27",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylee Del Monte",
       "jersey": "33",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 80
     },
     {
-      "team": "Brown",
+      "team": "Brown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Parker",
       "jersey": "36",
       "position": "GK",

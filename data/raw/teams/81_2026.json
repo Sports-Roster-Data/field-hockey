@@ -1,15 +1,25 @@
 {
-  "team": "Bryant",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:41.527833+00:00",
+  "requested_url": "https://bryantbulldogs.com/sports/field-hockey/roster",
+  "source_url": "https://bryantbulldogs.com/sports/field-hockey/roster",
+  "roster_url": "https://bryantbulldogs.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Bryant University",
   "ncaa_id": 81,
-  "url": "https://bryantbulldogs.com/sports/field-hockey",
+  "url": "https://www.bryantbulldogs.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Smith",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Morris",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elsa Bishop",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carly Dimock",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jordi Higgins",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Nissen",
       "jersey": "6",
       "position": "M",
@@ -103,12 +113,12 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jasmijn van Leeuwen",
       "jersey": "7",
-      "position": "F",
+      "position": "M",
       "height": "5-6",
       "major": "",
       "hometown": "Heemstede, Netherlands",
@@ -119,9 +129,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kerin Birch",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "India Hayes",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddy DeFilippo",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Picard",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elyse Bouchard",
       "jersey": "12",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Valentina Funes",
       "jersey": "13",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Murphy",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emerson Johnson",
       "jersey": "15",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ainara Xarau",
       "jersey": "17",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Liv Martino",
       "jersey": "18",
       "position": "D",
@@ -279,25 +289,25 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
-      "name": "Sasha Hammomd",
+      "division": "D1",
+      "name": "Sasha Hammond",
       "jersey": "19",
-      "position": "D",
+      "position": "F",
       "height": "5-5",
       "major": "",
       "hometown": "Evanston, Ill.",
       "high_school": "Evanston Township",
       "previous_school": "",
-      "url": "https://bryantbulldogs.com/sports/field-hockey/roster/sasha-hammomd/18465",
+      "url": "https://bryantbulldogs.com/sports/field-hockey/roster/sasha-hammond/18465",
       "class": "Freshman",
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callie Caito",
       "jersey": "20",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julie Diderich",
       "jersey": "21",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maud van Lierop",
       "jersey": "22",
       "position": "GK",
@@ -343,9 +353,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Sedicino",
       "jersey": "24",
       "position": "M",
@@ -359,9 +369,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Joss",
       "jersey": "25",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabrielle Dwyer",
       "jersey": "27",
       "position": "D",
@@ -391,9 +401,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Moira Kenneally",
       "jersey": "33",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 81
     },
     {
-      "team": "Bryant",
+      "team": "Bryant University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sara DeSousa",
       "jersey": "99",
       "position": "GK",

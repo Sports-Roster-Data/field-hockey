@@ -1,15 +1,25 @@
 {
-  "team": "Northeastern",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:38.670442+00:00",
+  "requested_url": "https://nuhuskies.com/sports/field-hockey/roster",
+  "source_url": "https://nuhuskies.com/sports/field-hockey/roster",
+  "roster_url": "https://nuhuskies.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Northeastern University",
   "ncaa_id": 500,
-  "url": "https://nuhuskies.com/sports/field-hockey",
+  "url": "https://www.nuhuskies.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 20,
+  "player_count": 19,
   "players": [
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ibby Welldon",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Ojea Quintana",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Helen Baldy",
       "jersey": "3",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Yelen",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Phoebe Hall",
       "jersey": "5",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juana Gonzalez-Peyru",
       "jersey": "7",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Sanchez",
       "jersey": "8",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Funk",
       "jersey": "9",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Mega",
       "jersey": "10",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jessica Garden",
       "jersey": "11",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Johnson",
       "jersey": "12",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Simon",
       "jersey": "13",
       "position": "M",
@@ -199,25 +209,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
-      "name": "Alex Byrne",
-      "jersey": "15",
-      "position": "D",
-      "height": "5-2",
-      "major": "",
-      "hometown": "Ballymena, Northern Ireland",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://nuhuskies.com/sports/field-hockey/roster/alex-byrne/10917",
-      "class": "Graduate Student",
-      "ncaa_id": 500
-    },
-    {
-      "team": "Northeastern",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Camille Armaganian",
       "jersey": "18",
       "position": "D",
@@ -231,9 +225,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addison Polakoff",
       "jersey": "19",
       "position": "F",
@@ -247,9 +241,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Walton",
       "jersey": "21",
       "position": "D",
@@ -263,9 +257,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Puccio",
       "jersey": "23",
       "position": "F",
@@ -279,9 +273,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maggie Lundy",
       "jersey": "24",
       "position": "F",
@@ -295,9 +289,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amelia Albers",
       "jersey": "25",
       "position": "F",
@@ -311,9 +305,9 @@
       "ncaa_id": 500
     },
     {
-      "team": "Northeastern",
+      "team": "Northeastern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aiko Price",
       "jersey": "99",
       "position": "GK",

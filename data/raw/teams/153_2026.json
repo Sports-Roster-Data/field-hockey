@@ -1,5 +1,15 @@
 {
-  "team": "Colgate",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:41.999017+00:00",
+  "requested_url": "https://colgateathletics.com/sports/field-hockey/roster",
+  "source_url": "https://colgateathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://colgateathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Colgate University",
   "ncaa_id": 153,
   "url": "https://colgateathletics.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 20,
   "players": [
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Milia",
       "jersey": "2",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Lochhead",
       "jersey": "4",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aiden Cronk",
       "jersey": "5",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Rohlfing",
       "jersey": "6",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alli Troth",
       "jersey": "7",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Willis",
       "jersey": "8",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Minah Cho",
       "jersey": "9",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annie Lake",
       "jersey": "10",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Macy Rehak",
       "jersey": "11",
       "position": "D",
@@ -151,9 +161,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Shushansky",
       "jersey": "13",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Widdowson",
       "jersey": "15",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Augusta Santarelli",
       "jersey": "16",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Rose",
       "jersey": "19",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elicia Bikhazi-Green",
       "jersey": "20",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Rotteveel",
       "jersey": "22",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Liza Rogers",
       "jersey": "25",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kyleigh Welusz",
       "jersey": "27",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Poliafico",
       "jersey": "29",
       "position": "F",
@@ -295,14 +305,14 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kennedy Glinn",
       "jersey": "88",
       "position": "GK",
       "height": "5-4",
-      "major": "Undeclared",
+      "major": "Molecular Biology",
       "hometown": "Glencoe, Ill.",
       "high_school": "",
       "previous_school": "",
@@ -311,9 +321,9 @@
       "ncaa_id": 153
     },
     {
-      "team": "Colgate",
+      "team": "Colgate University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marissa Buck",
       "jersey": "96",
       "position": "GK",

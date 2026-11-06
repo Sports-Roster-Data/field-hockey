@@ -1,6 +1,6 @@
 {
   "season": "2021",
-  "generated_at": "2026-11-05T12:05:42.583515+00:00",
+  "generated_at": "2026-11-06T01:04:35.793280+00:00",
   "publication_status": "incomplete",
   "expected_teams": 82,
   "successful_teams": 79,
@@ -36,5 +36,6 @@
       "url": "https://uconnhuskies.com/sports/field-hockey"
     }
   ],
-  "coverage_exceptions": []
+  "coverage_exceptions": [],
+  "validation_problems": []
 }

@@ -1,15 +1,25 @@
 {
-  "team": "Towson",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:54.564948+00:00",
+  "requested_url": "https://towsontigers.com/sports/field-hockey/roster",
+  "source_url": "https://towsontigers.com/sports/field-hockey/roster",
+  "roster_url": "https://towsontigers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Towson University",
   "ncaa_id": 711,
-  "url": "https://towsontigers.com/sports/field-hockey",
+  "url": "https://www.towsontigers.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Goodman",
       "jersey": "0",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava McConnell",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Stevie Schultz",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Jefferson",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jillian LaBar",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Skylar Santucci",
       "jersey": "6",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ann Njoroge",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Ippolito",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Else Wismans",
       "jersey": "9",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gianna Tripodi",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bailey Masten",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Compton",
       "jersey": "12",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lydia Bennett",
       "jersey": "13",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Thunnissen",
       "jersey": "14",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Patton",
       "jersey": "15",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alaina Lomonaco",
       "jersey": "16",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Pien van der Horst",
       "jersey": "18",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gianna Yordanopoulos",
       "jersey": "19",
       "position": "F",
@@ -295,10 +305,10 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
-      "name": "Josefina Sayal",
+      "division": "D1",
+      "name": "Josefina Sayal Aguirre",
       "jersey": "20",
       "position": "D",
       "height": "5-7",
@@ -306,14 +316,14 @@
       "hometown": "Buenos Aires, Argentina",
       "high_school": "",
       "previous_school": "",
-      "url": "https://towsontigers.com/sports/field-hockey/roster/josefina-sayal/24841",
+      "url": "https://towsontigers.com/sports/field-hockey/roster/josefina-sayal-aguirre/24841",
       "class": "Junior",
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anouk Westerink",
       "jersey": "21",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Miller",
       "jersey": "22",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Conklin",
       "jersey": "23",
       "position": "M",
@@ -359,9 +369,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Handelong",
       "jersey": "25",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Delfina Larripa",
       "jersey": "28",
       "position": "F",
@@ -391,9 +401,9 @@
       "ncaa_id": 711
     },
     {
-      "team": "Towson",
+      "team": "Towson University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Redding",
       "jersey": "77",
       "position": "GK",

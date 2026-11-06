@@ -85,7 +85,7 @@ def _make_browser_fetcher(**kwargs):
 def test_browser_fetcher_renders_localhost(local_server):
     fetcher = _make_browser_fetcher()
     try:
-        status, html = fetcher.fetch(f"{local_server}/roster/2025")
+        status, html = fetcher.fetch(f"{local_server}/roster/2025")[:2]
         assert status == 200
         soup = BeautifulSoup(html, "html.parser")
         assert soup.find("li", class_="sidearm-roster-player") is not None
@@ -119,7 +119,7 @@ def test_fetch_many_runs_concurrently(slow_server):
         elapsed = time.time() - start
 
         assert len(results) == 6
-        assert all(status == 200 for status, _ in results)
+        assert all(result[0] == 200 for result in results)
         assert elapsed < 1.8, f"expected concurrent fetch, took {elapsed:.2f}s"
     finally:
         fetcher.close()

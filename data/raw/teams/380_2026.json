@@ -1,15 +1,25 @@
 {
-  "team": "Maine",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:01.416396+00:00",
+  "requested_url": "https://goblackbears.com/sports/field-hockey/roster",
+  "source_url": "https://goblackbears.com/sports/field-hockey/roster",
+  "roster_url": "https://goblackbears.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Maine",
   "ncaa_id": 380,
   "url": "https://goblackbears.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 20,
+  "player_count": 19,
   "players": [
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jayde Temby",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Heidi Fletcher",
       "jersey": "2",
       "position": "M",
@@ -35,13 +45,13 @@
       "high_school": "Crostyx Hockey Club",
       "previous_school": "",
       "url": "https://goblackbears.com/sports/field-hockey/roster/heidi-fletcher/13317",
-      "class": "Freshman",
+      "class": "Graduate",
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Floor Dijkhuizen",
       "jersey": "3",
       "position": "M",
@@ -55,25 +65,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
-      "name": "Fiona G\u00fcnsch",
-      "jersey": "4",
-      "position": "GK",
-      "height": "",
-      "major": "",
-      "hometown": "Adendorf, Germany",
-      "high_school": "Adendorf",
-      "previous_school": "",
-      "url": "https://goblackbears.com/sports/field-hockey/roster/fiona-gnsch/13321",
-      "class": "Freshman",
-      "ncaa_id": 380
-    },
-    {
-      "team": "Maine",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Leyden Churchill",
       "jersey": "5",
       "position": "F",
@@ -87,9 +81,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Miller",
       "jersey": "6",
       "position": "F",
@@ -103,9 +97,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Chisholm",
       "jersey": "7",
       "position": "F",
@@ -119,9 +113,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Louisa Plaehn",
       "jersey": "8",
       "position": "D",
@@ -135,9 +129,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Saylor Kuefler",
       "jersey": "10",
       "position": "F",
@@ -151,15 +145,15 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte McNeill",
       "jersey": "11",
       "position": "F",
       "height": "",
       "major": "",
-      "hometown": "Harleysville, PA",
+      "hometown": "Harleysville, Pa.",
       "high_school": "Souderton Area",
       "previous_school": "",
       "url": "https://goblackbears.com/sports/field-hockey/roster/charlotte-mcneill/13318",
@@ -167,9 +161,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Kowalewski",
       "jersey": "12",
       "position": "D",
@@ -183,9 +177,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Allison Sweetser",
       "jersey": "15",
       "position": "F",
@@ -199,9 +193,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brynn Dzengelewski",
       "jersey": "16",
       "position": "M",
@@ -215,9 +209,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martha Barratt",
       "jersey": "17",
       "position": "F",
@@ -231,9 +225,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Connie Davies",
       "jersey": "18",
       "position": "D",
@@ -247,9 +241,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Taylor Stanford",
       "jersey": "19",
       "position": "F",
@@ -263,9 +257,9 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabrielle Sousa",
       "jersey": "21",
       "position": "M",
@@ -279,25 +273,25 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
-      "name": "Luisa M\u00fcller",
+      "division": "D1",
+      "name": "Luisa Müller",
       "jersey": "22",
       "position": "D",
       "height": "",
       "major": "",
       "hometown": "Munich, Germany",
-      "high_school": "ASV M\u00fcnchen",
+      "high_school": "ASV München",
       "previous_school": "",
       "url": "https://goblackbears.com/sports/field-hockey/roster/luisa-mller/13319",
       "class": "Freshman",
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eloise Penty",
       "jersey": "24",
       "position": "D",
@@ -311,15 +305,15 @@
       "ncaa_id": 380
     },
     {
-      "team": "Maine",
+      "team": "University of Maine",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annabel Halkes",
       "jersey": "33",
       "position": "GK",
       "height": "",
       "major": "",
-      "hometown": "Haarlem, Netherland",
+      "hometown": "Haarlem, The Netherlands",
       "high_school": "Almeerse Hockey Club",
       "previous_school": "",
       "url": "https://goblackbears.com/sports/field-hockey/roster/annabel-halkes/13320",

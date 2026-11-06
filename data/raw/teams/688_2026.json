@@ -1,5 +1,15 @@
 {
-  "team": "Syracuse",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:49.805715+00:00",
+  "requested_url": "https://cuse.com/sports/field-hockey/roster",
+  "source_url": "https://cuse.com/sports/field-hockey/roster",
+  "roster_url": "https://cuse.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Syracuse University",
   "ncaa_id": 688,
   "url": "https://cuse.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 26,
   "players": [
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jessie Eiselin",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Taylor Bigbie",
       "jersey": "2",
       "position": "M",
@@ -39,25 +49,25 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
-      "name": "Elisa Carvajal Manriquez",
+      "division": "D1",
+      "name": "Elisa Carvajal",
       "jersey": "3",
       "position": "M",
-      "height": "",
+      "height": "5' 2''",
       "major": "",
       "hometown": "Santiago, Chile",
-      "high_school": "",
+      "high_school": "Redland School",
       "previous_school": "",
-      "url": "https://cuse.com/sports/field-hockey/roster/elisa-carvajal-manriquez/25826",
-      "class": "Freshman",
+      "url": "https://cuse.com/sports/field-hockey/roster/elisa-carvajal/25826",
+      "class": "Sophomore",
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hattie Madden",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaitlyn Harding",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Belle van de Pas",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bo Madden",
       "jersey": "7",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige Mogar",
       "jersey": "8",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Catalina Pravda",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Fieve Frenken",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Anne McCooey",
       "jersey": "11",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Genevieve Huston",
       "jersey": "12",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jovie Weaver",
       "jersey": "13",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellis Cannon",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sammie Goin",
       "jersey": "15",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jess Liddell",
       "jersey": "17",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Millicent Wright",
       "jersey": "18",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karsin Beatty",
       "jersey": "20",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ally Snyder",
       "jersey": "21",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace O'Connor",
       "jersey": "22",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Brewer",
       "jersey": "24",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Jones",
       "jersey": "26",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aubrey Turner",
       "jersey": "28",
       "position": "F",
@@ -375,9 +385,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tane King",
       "jersey": "30",
       "position": "GK",
@@ -391,9 +401,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chloe Page",
       "jersey": "32",
       "position": "D",
@@ -407,9 +417,9 @@
       "ncaa_id": 688
     },
     {
-      "team": "Syracuse",
+      "team": "Syracuse University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addie Youree",
       "jersey": "88",
       "position": "GK",

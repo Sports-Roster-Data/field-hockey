@@ -1,5 +1,15 @@
 {
-  "team": "Sacred Heart",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:49.241131+00:00",
+  "requested_url": "https://sacredheartpioneers.com/sports/field-hockey/roster",
+  "source_url": "https://sacredheartpioneers.com/sports/field-hockey/roster",
+  "roster_url": "https://sacredheartpioneers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Sacred Heart University",
   "ncaa_id": 590,
   "url": "https://sacredheartpioneers.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 24,
   "players": [
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brianna Cooper",
       "jersey": "0",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eva Stones",
       "jersey": "1",
       "position": "D",
@@ -39,9 +49,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bell Mazza",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bridget McLaughlin",
       "jersey": "3",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Winters",
       "jersey": "4",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katy Adams",
       "jersey": "5",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Schultz",
       "jersey": "6",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma-Rose Phillips",
       "jersey": "7",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erin Lynch",
       "jersey": "8",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia DePrima",
       "jersey": "9",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Celia Benson",
       "jersey": "10",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cate McConaghy",
       "jersey": "11",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rylie Wyckoff",
       "jersey": "12",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hailey Vogt",
       "jersey": "13",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ruby Butler",
       "jersey": "14",
       "position": "GK",
@@ -247,9 +257,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Holly DeAngelo",
       "jersey": "15",
       "position": "M",
@@ -263,25 +273,25 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dylan Oszeyczik",
       "jersey": "16",
-      "position": "",
+      "position": "D",
       "height": "",
       "major": "",
-      "hometown": "",
-      "high_school": "",
+      "hometown": "Phoenixville, Pa.",
+      "high_school": "Methacton",
       "previous_school": "",
       "url": "https://sacredheartpioneers.com/sports/field-hockey/roster/dylan-oszeyczik/18848",
       "class": "Fy.",
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lizzie Day",
       "jersey": "21",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Blaire Sparks",
       "jersey": "22",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren King",
       "jersey": "23",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annie Collier",
       "jersey": "24",
       "position": "F",
@@ -343,9 +353,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Barrett",
       "jersey": "27",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Joey Pompeo",
       "jersey": "29",
       "position": "M",
@@ -375,16 +385,16 @@
       "ncaa_id": 590
     },
     {
-      "team": "Sacred Heart",
+      "team": "Sacred Heart University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Piper Almy",
       "jersey": "99",
       "position": "GK",
       "height": "",
       "major": "",
-      "hometown": "",
-      "high_school": "",
+      "hometown": "Trumbull, Conn.",
+      "high_school": "Trumbull",
       "previous_school": "",
       "url": "https://sacredheartpioneers.com/sports/field-hockey/roster/piper-almy/18852",
       "class": "Sophomore",

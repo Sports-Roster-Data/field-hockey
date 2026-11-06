@@ -1,15 +1,25 @@
 {
-  "team": "UC Davis",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:54.917619+00:00",
+  "requested_url": "https://ucdavisaggies.com/sports/field-hockey/roster",
+  "source_url": "https://ucdavisaggies.com/sports/field-hockey/roster",
+  "roster_url": "https://ucdavisaggies.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of California, Davis",
   "ncaa_id": 108,
-  "url": "https://ucdavisaggies.com/sports/field-hockey",
+  "url": "https://www.ucdavisaggies.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 22,
   "players": [
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aidan Claeys",
       "jersey": "00",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Main",
       "jersey": "1",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sutton Van Dyk",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Anderson",
       "jersey": "3",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Franken",
       "jersey": "4",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Caldera",
       "jersey": "5",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Wood",
       "jersey": "6",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Connally",
       "jersey": "7",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addie Goldstein",
       "jersey": "8",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Kim",
       "jersey": "9",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Edwards",
       "jersey": "10",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Oona Buckley",
       "jersey": "11",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Larissa Roldan",
       "jersey": "12",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elle Louise Kocmond",
       "jersey": "13",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Linnea Liljenstrand-Mjoen",
       "jersey": "14",
       "position": "",
@@ -247,9 +257,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tristen Stanimir",
       "jersey": "15",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jamie Dempsey",
       "jersey": "17",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cosi Karleski",
       "jersey": "20",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Bruns",
       "jersey": "21",
       "position": "",
@@ -311,12 +321,12 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clare Torres",
       "jersey": "23",
-      "position": "",
+      "position": "F",
       "height": "5-5",
       "major": "",
       "hometown": "San Jose, Calif.",
@@ -327,9 +337,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Catalina Stefanich",
       "jersey": "28",
       "position": "",
@@ -343,9 +353,9 @@
       "ncaa_id": 108
     },
     {
-      "team": "UC Davis",
+      "team": "University of California, Davis",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addy Collingwood",
       "jersey": "34",
       "position": "GK",

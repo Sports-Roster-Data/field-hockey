@@ -1,5 +1,15 @@
 {
-  "team": "App State",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:35.556754+00:00",
+  "requested_url": "https://appstatesports.com/sports/field-hockey/roster",
+  "source_url": "https://appstatesports.com/sports/field-hockey/roster",
+  "roster_url": "https://appstatesports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Appalachian State University",
   "ncaa_id": 27,
   "url": "https://appstatesports.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 20,
   "players": [
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Livingston",
       "jersey": "2",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Darby Reyburn",
       "jersey": "3",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Baylie Phillips",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rylie Novak",
       "jersey": "5",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Callery",
       "jersey": "7",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie DeHart",
       "jersey": "9",
       "position": "D",
@@ -103,25 +113,25 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reagan Bailey",
       "jersey": "10",
       "position": "F",
       "height": "",
       "major": "",
       "hometown": "York, Pa.",
-      "high_school": "",
+      "high_school": "Dallastown",
       "previous_school": "",
       "url": "https://appstatesports.com/sports/field-hockey/roster/reagan-bailey/11107",
       "class": "Freshman",
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carlotta Fabian",
       "jersey": "12",
       "position": "F",
@@ -135,25 +145,25 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chloe Hook",
       "jersey": "13",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Willow Street, Pa.",
-      "high_school": "",
+      "high_school": "Penn Manor",
       "previous_school": "",
       "url": "https://appstatesports.com/sports/field-hockey/roster/chloe-hook/11108",
       "class": "Freshman",
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madie Baker",
       "jersey": "14",
       "position": "D",
@@ -163,13 +173,13 @@
       "high_school": "Nansemond River High School",
       "previous_school": "",
       "url": "https://appstatesports.com/sports/field-hockey/roster/madie-baker/11112",
-      "class": "Junior",
+      "class": "Senior",
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kassie Paul",
       "jersey": "16",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amparo Figueroa",
       "jersey": "21",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brynn Shaffer",
       "jersey": "22",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Baxter",
       "jersey": "24",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mai Hattori",
       "jersey": "25",
       "position": "D",
@@ -247,41 +257,41 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jackie Kerner",
       "jersey": "27",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Crofton, Md.",
-      "high_school": "",
+      "high_school": "Crofton",
       "previous_school": "",
       "url": "https://appstatesports.com/sports/field-hockey/roster/jackie-kerner/11109",
       "class": "Freshman",
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Hook",
       "jersey": "33",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Willow Street, Pa.",
-      "high_school": "",
+      "high_school": "Penn Manor",
       "previous_school": "",
       "url": "https://appstatesports.com/sports/field-hockey/roster/morgan-hook/11110",
       "class": "Freshman",
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Calista Schwartz",
       "jersey": "34",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dakota Anderson",
       "jersey": "77",
       "position": "GK",
@@ -311,9 +321,9 @@
       "ncaa_id": 27
     },
     {
-      "team": "App State",
+      "team": "Appalachian State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Grace Bramble",
       "jersey": "99",
       "position": "GK",

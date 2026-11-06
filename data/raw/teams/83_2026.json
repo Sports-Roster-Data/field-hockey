@@ -1,5 +1,15 @@
 {
-  "team": "Bucknell",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:41.681617+00:00",
+  "requested_url": "https://bucknellbison.com/sports/field-hockey/roster",
+  "source_url": "https://bucknellbison.com/sports/field-hockey/roster",
+  "roster_url": "https://bucknellbison.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Bucknell University",
   "ncaa_id": 83,
   "url": "https://bucknellbison.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 21,
   "players": [
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ryane Fisahn",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sally Hunter",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliana Serafin",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Sanford",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Kothari",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aubrey DelOrefice",
       "jersey": "6",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Corropolese",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Franca Eigen",
       "jersey": "8",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bella Notaro",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carolyn Schiavo",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elodie Nevitt",
       "jersey": "11",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Espenshade",
       "jersey": "12",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige McMeekin",
       "jersey": "13",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Luci DiTosto",
       "jersey": "14",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexis Schulz",
       "jersey": "18",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Parker",
       "jersey": "19",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sylvie McCarroll",
       "jersey": "20",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Lintz",
       "jersey": "21",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "McKenna Wilson",
       "jersey": "22",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Althouse",
       "jersey": "24",
       "position": "GK",
@@ -327,9 +337,9 @@
       "ncaa_id": 83
     },
     {
-      "team": "Bucknell",
+      "team": "Bucknell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Zanelli",
       "jersey": "99",
       "position": "GK",

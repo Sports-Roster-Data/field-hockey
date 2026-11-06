@@ -1,15 +1,25 @@
 {
-  "team": "Dartmouth",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:45.274679+00:00",
+  "requested_url": "https://dartmouthsports.com/sports/field-hockey/roster",
+  "source_url": "https://dartmouthsports.com/sports/field-hockey/roster",
+  "roster_url": "https://dartmouthsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Dartmouth College",
   "ncaa_id": 172,
-  "url": "https://dartmouthsports.com/sports/field-hockey",
+  "url": "https://www.dartmouthsports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylie McKinley",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Raina Johns",
       "jersey": "2",
       "position": "D",
@@ -39,12 +49,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gemma Franco",
       "jersey": "4",
-      "position": "F",
+      "position": "M",
       "height": "5' 4''",
       "major": "",
       "hometown": "Chicago, Ill.",
@@ -55,9 +65,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ally Brosie",
       "jersey": "5",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Venezia",
       "jersey": "6",
       "position": "F",
@@ -87,12 +97,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Dumigan",
       "jersey": "7",
-      "position": "F",
+      "position": "M",
       "height": "5' 6''",
       "major": "Cognitive Science",
       "hometown": "Oklahoma City, Okla.",
@@ -103,9 +113,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amelie Luessmann",
       "jersey": "8",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Thornton",
       "jersey": "9",
       "position": "M",
@@ -135,12 +145,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Fonseca",
       "jersey": "10",
-      "position": "D",
+      "position": "M",
       "height": "5' 3''",
       "major": "Engineering",
       "hometown": "Santiago, Chile",
@@ -151,9 +161,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katherina Cohen",
       "jersey": "11",
       "position": "D",
@@ -167,12 +177,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eliza Martin",
       "jersey": "12",
-      "position": "M",
+      "position": "F",
       "height": "5' 6''",
       "major": "Neuroscience",
       "hometown": "Louisville, Ky.",
@@ -183,9 +193,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Langlands",
       "jersey": "13",
       "position": "F",
@@ -199,12 +209,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Bowman",
       "jersey": "14",
-      "position": "D",
+      "position": "M",
       "height": "5' 8''",
       "major": "Government",
       "hometown": "Aldeburgh, England",
@@ -215,10 +225,10 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
-      "name": "Mackenzie Motroni",
+      "division": "D1",
+      "name": "Cookie Motroni",
       "jersey": "16",
       "position": "D",
       "height": "5' 3''",
@@ -226,30 +236,30 @@
       "hometown": "Short Hills, N.J.",
       "high_school": "Oak Knoll School",
       "previous_school": "",
-      "url": "https://dartmouthsports.com/sports/field-hockey/roster/mackenzie-motroni/41658",
+      "url": "https://dartmouthsports.com/sports/field-hockey/roster/cookie-motroni/41658",
       "class": "Fy.",
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
-      "name": "Lucia Campa\u00f1o",
+      "division": "D1",
+      "name": "Lucia Campaño",
       "jersey": "17",
       "position": "M",
       "height": "5' 8''",
       "major": "Economics",
       "hometown": "Buenos Aires, Argentina",
-      "high_school": "St. Matthew\u2019s College North",
+      "high_school": "St. Matthew’s College North",
       "previous_school": "",
       "url": "https://dartmouthsports.com/sports/field-hockey/roster/lucia-campao/41641",
       "class": "Senior",
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madeline Windsor",
       "jersey": "18",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isabel Andrews",
       "jersey": "19",
       "position": "GK",
@@ -279,9 +289,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ruby Walsh",
       "jersey": "20",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Russo",
       "jersey": "23",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Sewell",
       "jersey": "24",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julie Seth",
       "jersey": "28",
       "position": "GK",
@@ -343,9 +353,9 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maria Ariza Solans",
       "jersey": "29",
       "position": "F",
@@ -359,12 +369,12 @@
       "ncaa_id": 172
     },
     {
-      "team": "Dartmouth",
+      "team": "Dartmouth College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "McLaine Leik",
       "jersey": "30",
-      "position": "D",
+      "position": "F",
       "height": "5' 10''",
       "major": "History",
       "hometown": "Chicago, Ill.",

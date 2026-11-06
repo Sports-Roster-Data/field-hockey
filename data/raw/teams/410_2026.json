@@ -1,15 +1,25 @@
 {
-  "team": "Merrimack",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:32.203004+00:00",
+  "requested_url": "https://merrimackathletics.com/sports/field-hockey/roster",
+  "source_url": "https://merrimackathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://merrimackathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Merrimack College",
   "ncaa_id": 410,
-  "url": "https://merrimackathletics.com/sports/field-hockey",
+  "url": "https://www.merrimackathletics.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddy Cherry",
       "jersey": "1",
       "position": "D",
@@ -23,9 +33,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Dwyer",
       "jersey": "2",
       "position": "",
@@ -39,9 +49,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cecelia Crosby",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erin Cottam",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gianna Cioni",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ayla Hallock",
       "jersey": "6",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carly Green",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Darla Mahoney",
       "jersey": "8",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jade Shabo",
       "jersey": "9",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Lloyd",
       "jersey": "10",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaitlyn Welsh",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alisia Hamm",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Beichert",
       "jersey": "13",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Zoe Gitlin",
       "jersey": "16",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Parker Parker",
       "jersey": "17",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Breslin",
       "jersey": "18",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reilly Desmond",
       "jersey": "19",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maryann Nunn",
       "jersey": "21",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Delaney Weiler",
       "jersey": "22",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Wackowski",
       "jersey": "24",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kayla Whitters",
       "jersey": "31",
       "position": "GK",
@@ -343,9 +353,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audra Szymborski",
       "jersey": "50",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 410
     },
     {
-      "team": "Merrimack",
+      "team": "Merrimack College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tabytha Wedderman",
       "jersey": "99",
       "position": "GK",

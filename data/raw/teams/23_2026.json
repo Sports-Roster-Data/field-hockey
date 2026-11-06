@@ -1,15 +1,25 @@
 {
-  "team": "American",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:35.454727+00:00",
+  "requested_url": "https://aueagles.com/sports/field-hockey/roster",
+  "source_url": "https://aueagles.com/sports/field-hockey/roster",
+  "roster_url": "https://aueagles.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "American University",
   "ncaa_id": 23,
-  "url": "https://aueagles.com/sports/field-hockey",
+  "url": "https://www.aueagles.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jordan Reicher",
       "jersey": "1",
       "position": "",
@@ -23,9 +33,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jill DuVarney",
       "jersey": "2",
       "position": "",
@@ -39,9 +49,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Skylar Duffy",
       "jersey": "3",
       "position": "",
@@ -55,9 +65,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Willemse",
       "jersey": "4",
       "position": "",
@@ -71,9 +81,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaleigh Missimer",
       "jersey": "5",
       "position": "",
@@ -87,9 +97,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Steinman",
       "jersey": "6",
       "position": "",
@@ -103,9 +113,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elle Ridge",
       "jersey": "7",
       "position": "",
@@ -119,9 +129,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alyssa Freeman",
       "jersey": "8",
       "position": "",
@@ -135,9 +145,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Huddleston",
       "jersey": "9",
       "position": "",
@@ -151,9 +161,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nora Tromble",
       "jersey": "11",
       "position": "",
@@ -167,9 +177,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylie Briggs",
       "jersey": "12",
       "position": "",
@@ -183,9 +193,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Clouse",
       "jersey": "13",
       "position": "",
@@ -199,9 +209,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kendall Varty",
       "jersey": "14",
       "position": "",
@@ -215,9 +225,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sydney Huddleston",
       "jersey": "15",
       "position": "",
@@ -231,9 +241,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emilia Winkler",
       "jersey": "17",
       "position": "",
@@ -247,9 +257,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maura Read",
       "jersey": "18",
       "position": "",
@@ -263,9 +273,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddy Snyder",
       "jersey": "19",
       "position": "",
@@ -279,9 +289,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Morraye",
       "jersey": "20",
       "position": "",
@@ -295,9 +305,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sienna Klein",
       "jersey": "21",
       "position": "",
@@ -311,9 +321,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katelyn Dulin",
       "jersey": "22",
       "position": "",
@@ -327,9 +337,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Kantz",
       "jersey": "23",
       "position": "",
@@ -343,9 +353,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Perazzoli",
       "jersey": "24",
       "position": "",
@@ -359,9 +369,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Guydish",
       "jersey": "26",
       "position": "",
@@ -375,9 +385,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sam Kockx",
       "jersey": "27",
       "position": "",
@@ -391,9 +401,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cate Jones",
       "jersey": "88",
       "position": "",
@@ -407,9 +417,9 @@
       "ncaa_id": 23
     },
     {
-      "team": "American",
+      "team": "American University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Teagan Harmon",
       "jersey": "99",
       "position": "",

@@ -1,15 +1,25 @@
 {
-  "team": "Boston U.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:36.353977+00:00",
+  "requested_url": "https://goterriers.com/sports/field-hockey/roster",
+  "source_url": "https://goterriers.com/sports/field-hockey/roster",
+  "roster_url": "https://goterriers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Boston University",
   "ncaa_id": 68,
-  "url": "https://goterriers.com/sports/field-hockey",
+  "url": "https://www.goterriers.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 21,
   "players": [
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Hudson",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mallory Hudson",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bella Bergner",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Hammer",
       "jersey": "4",
       "position": "F",
@@ -71,13 +81,13 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milena Franco Ferreiro",
       "jersey": "5",
       "position": "M",
-      "height": "5' 8''",
+      "height": "5' 7''",
       "major": "",
       "hometown": "Buenos Aires, Argentina",
       "high_school": "ORT Belgrano",
@@ -87,9 +97,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Lauro",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Johnson",
       "jersey": "7",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tiger Fellner",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jenna Park",
       "jersey": "9",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shea Freda",
       "jersey": "10",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Frederique van Beijma",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,25 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
+      "name": "Molly Driscoll",
+      "jersey": "12",
+      "position": "F",
+      "height": "5' 4''",
+      "major": "",
+      "hometown": "Watertown, Mass.",
+      "high_school": "Watertown",
+      "previous_school": "",
+      "url": "https://goterriers.com/sports/field-hockey/roster/molly-driscoll/27372",
+      "class": "Sophomore",
+      "ncaa_id": 68
+    },
+    {
+      "team": "Boston University",
+      "season": "2026",
+      "division": "D1",
       "name": "Maggie Driscoll",
       "jersey": "14",
       "position": "M",
@@ -199,25 +225,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
-      "name": "Molly Driscoll",
-      "jersey": "15",
-      "position": "F",
-      "height": "5' 4''",
-      "major": "",
-      "hometown": "Watertown, Mass.",
-      "high_school": "Watertown",
-      "previous_school": "",
-      "url": "https://goterriers.com/sports/field-hockey/roster/molly-driscoll/27372",
-      "class": "Sophomore",
-      "ncaa_id": 68
-    },
-    {
-      "team": "Boston U.",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bella Cloutier",
       "jersey": "16",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline O'Brien",
       "jersey": "20",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ailsa Hemeon",
       "jersey": "21",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Purcell",
       "jersey": "22",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rachel Turer",
       "jersey": "24",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Johnson",
       "jersey": "26",
       "position": "D",
@@ -311,9 +321,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Ortyl",
       "jersey": "96",
       "position": "GK",
@@ -327,9 +337,9 @@
       "ncaa_id": 68
     },
     {
-      "team": "Boston U.",
+      "team": "Boston University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Wilson",
       "jersey": "99",
       "position": "GK",

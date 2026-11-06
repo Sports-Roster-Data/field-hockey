@@ -1,15 +1,25 @@
 {
-  "team": "Miami (OH)",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:32.323743+00:00",
+  "requested_url": "https://miamiredhawks.com/sports/field-hockey/roster",
+  "source_url": "https://miamiredhawks.com/sports/field-hockey/roster",
+  "roster_url": "https://miamiredhawks.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Miami University (Ohio)",
   "ncaa_id": 414,
-  "url": "https://miamiredhawks.com/sports/field-hockey",
+  "url": "https://www.miamiredhawks.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 29,
   "players": [
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sloane Wearren",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Borghese",
       "jersey": "2",
       "position": "",
@@ -39,9 +49,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylie Coughlin",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maggie Reed",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elena Schumacher",
       "jersey": "5",
       "position": "",
@@ -87,10 +97,10 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
-      "name": "Sofia Scarlatti",
+      "division": "D1",
+      "name": "Toto Scarlatti",
       "jersey": "6",
       "position": "M",
       "height": "",
@@ -98,14 +108,14 @@
       "hometown": "Mendoza, Argentina",
       "high_school": "I.S.E.P.",
       "previous_school": "Banco Mendoza",
-      "url": "https://miamiredhawks.com/sports/field-hockey/roster/sofia-scarlatti/11278",
+      "url": "https://miamiredhawks.com/sports/field-hockey/roster/toto-scarlatti/11278",
       "class": "Freshman",
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Justina Intzes",
       "jersey": "7",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tina Garofoli",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Malena Batisteza",
       "jersey": "9",
       "position": "",
@@ -151,9 +161,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lu Eyheracher",
       "jersey": "10",
       "position": "M",
@@ -167,41 +177,41 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Clayton",
       "jersey": "11",
       "position": "M",
       "height": "",
       "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
+      "hometown": "Louisville, Ky.",
+      "high_school": "Sacred Heart Academy",
+      "previous_school": "IFHCK",
       "url": "https://miamiredhawks.com/sports/field-hockey/roster/ella-clayton/11146",
       "class": "Freshman",
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "AC Kosek",
       "jersey": "12",
       "position": "M",
       "height": "",
       "major": "",
-      "hometown": "",
-      "high_school": "",
-      "previous_school": "",
+      "hometown": "Louisville, Ky.",
+      "high_school": "Sacred Heart Academy",
+      "previous_school": "IFHCK",
       "url": "https://miamiredhawks.com/sports/field-hockey/roster/ac-kosek/11147",
       "class": "Freshman",
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Davidson",
       "jersey": "13",
       "position": "GK",
@@ -215,9 +225,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucia Ventos",
       "jersey": "14",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Finley Payne",
       "jersey": "15",
       "position": "",
@@ -247,25 +257,25 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bet Gifra",
       "jersey": "16",
       "position": "F",
       "height": "",
       "major": "",
       "hometown": "Valladoreix, Spain",
-      "high_school": "Jesu\u00eftes Sant Gervasi - Infant Jes\u00fas",
+      "high_school": "Jesuïtes Sant Gervasi - Infant Jesús",
       "previous_school": "Junior",
       "url": "https://miamiredhawks.com/sports/field-hockey/roster/bet-gifra/11129",
       "class": "Sophomore",
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Virginia Olin",
       "jersey": "17",
       "position": "",
@@ -279,9 +289,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Judit Garcia Gregori",
       "jersey": "18",
       "position": "M",
@@ -295,25 +305,25 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Meg Canfield",
       "jersey": "19",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Austin, Texas",
-      "high_school": "St. Stephen\u2019s Episcopal",
+      "high_school": "St. Stephen’s Episcopal",
       "previous_school": "Lone Star",
       "url": "https://miamiredhawks.com/sports/field-hockey/roster/meg-canfield/11124",
       "class": "Senior",
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Kuzmicky",
       "jersey": "20",
       "position": "",
@@ -327,9 +337,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Bertolot",
       "jersey": "21",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mireia Gifra",
       "jersey": "22",
       "position": "D",
@@ -359,10 +369,10 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
-      "name": "J\u00fclia Fernandez",
+      "division": "D1",
+      "name": "Jülia Fernandez",
       "jersey": "23",
       "position": "D",
       "height": "",
@@ -375,9 +385,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Malena Sabez",
       "jersey": "25",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicky Sjouken",
       "jersey": "26",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "MC Wolz",
       "jersey": "27",
       "position": "M",
@@ -423,9 +433,9 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jilly Lawn",
       "jersey": "28",
       "position": "D",
@@ -439,15 +449,15 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Macarena Gonzalez",
       "jersey": "33",
       "position": "GK",
       "height": "",
       "major": "",
-      "hometown": "Tucum\u00e1n, Argentina",
+      "hometown": "Tucumán, Argentina",
       "high_school": "Los Cerros",
       "previous_school": "UMass",
       "url": "https://miamiredhawks.com/sports/field-hockey/roster/macarena-gonzalez/11149",
@@ -455,10 +465,10 @@
       "ncaa_id": 414
     },
     {
-      "team": "Miami (OH)",
+      "team": "Miami University (Ohio)",
       "season": "2026",
-      "division": "",
-      "name": "M\u00e1xi Aguirregomezcorta",
+      "division": "D1",
+      "name": "Máxi Aguirregomezcorta",
       "jersey": "50",
       "position": "M",
       "height": "",

@@ -1,15 +1,25 @@
 {
-  "team": "Ball St.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:35.699395+00:00",
+  "requested_url": "https://ballstatesports.com/sports/field-hockey/roster",
+  "source_url": "https://ballstatesports.com/sports/field-hockey/roster",
+  "roster_url": "https://ballstatesports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Ball State University",
   "ncaa_id": 47,
-  "url": "https://ballstatesports.com/sports/field-hockey",
+  "url": "https://www.ballstatesports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Lasky",
       "jersey": "2",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Kate Covert",
       "jersey": "4",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jade Vandevoorde",
       "jersey": "5",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Massey",
       "jersey": "6",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Miller",
       "jersey": "7",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Vivienne Quinn",
       "jersey": "8",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caity McGough",
       "jersey": "9",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emalene Harter",
       "jersey": "10",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Verratti",
       "jersey": "11",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martina Pratt",
       "jersey": "12",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Lewis",
       "jersey": "13",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lois van Wijk",
       "jersey": "14",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Francois",
       "jersey": "16",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chidochashe Munyonga",
       "jersey": "17",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sage Pilarski",
       "jersey": "18",
       "position": "D",
@@ -247,9 +257,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jemimah Kriechelberg",
       "jersey": "19",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Braiden Scheffler",
       "jersey": "20",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "GiGi Ranoldo",
       "jersey": "21",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaitlyn Talley",
       "jersey": "22",
       "position": "F",
@@ -311,10 +321,10 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
-      "name": "Isabella F\u00f6lster",
+      "division": "D1",
+      "name": "Isabella Fölster",
       "jersey": "23",
       "position": "F",
       "height": "",
@@ -327,9 +337,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tayla Grabham",
       "jersey": "28",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cali Hyman",
       "jersey": "44",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 47
     },
     {
-      "team": "Ball St.",
+      "team": "Ball State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carleigh Hofelich",
       "jersey": "75",
       "position": "GK",

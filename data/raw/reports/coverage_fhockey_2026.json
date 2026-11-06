@@ -1,0 +1,78 @@
+{
+  "season": "2026",
+  "generated_at": "2026-11-06T06:52:45.736448+00:00",
+  "publication_status": "partial",
+  "expected_teams": 281,
+  "successful_teams": 279,
+  "player_count": 6402,
+  "divisions": {
+    "D1": {
+      "expected": 82,
+      "successful": 82,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 1998
+    },
+    "D2": {
+      "expected": 34,
+      "successful": 34,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 785
+    },
+    "D3": {
+      "expected": 165,
+      "successful": 163,
+      "empty": 0,
+      "failed": 2,
+      "unsupported": 0,
+      "waived": 2,
+      "players": 3619
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "division": "D3",
+      "url": "https://athletics.goucher.edu/sports/fh/index",
+      "status": "http_error",
+      "error": "HTTP 202",
+      "source_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+      "platform": ""
+    },
+    {
+      "team": "Keystone College",
+      "ncaa_id": 30047,
+      "division": "D3",
+      "url": "https://www.gokcgiants.com/fh?path=fhockey",
+      "status": "season_unverified",
+      "error": "current-roster URL has no positive 2026 season evidence",
+      "source_url": "https://www.gokcgiants.com/fh?path=fhockey/roster.aspx",
+      "platform": ""
+    }
+  ],
+  "coverage_exceptions": [
+    {
+      "org_id": "1467",
+      "team": "Goucher College",
+      "reason": "Official PrestoSports roster page does not expose parseable player rows as of 2026-11-05",
+      "attempted_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+      "review_date": "2026-11-05",
+      "latest_error": "no supported roster markup found for prestosports"
+    },
+    {
+      "org_id": "30047",
+      "team": "Keystone College",
+      "reason": "Official 2026 roster page returned without parseable player data",
+      "attempted_url": "https://www.gokcgiants.com/sports/field-hockey/roster",
+      "review_date": "2026-11-05",
+      "latest_error": "current-roster URL has no positive 2026 season evidence"
+    }
+  ],
+  "validation_problems": []
+}

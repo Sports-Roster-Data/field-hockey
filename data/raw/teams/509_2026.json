@@ -1,15 +1,25 @@
 {
-  "team": "Northwestern",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:38.737310+00:00",
+  "requested_url": "https://www.nusports.com/sports/field-hockey/roster",
+  "source_url": "https://nusports.com/sports/field-hockey/roster",
+  "roster_url": "https://www.nusports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Northwestern University",
   "ncaa_id": 509,
-  "url": "https://nusports.com/sports/field-hockey",
+  "url": "https://www.nusports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 27,
   "players": [
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lindsey Brown",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Kotz",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Bent-Cole",
       "jersey": "3",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Sessa",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kerry McCormick",
       "jersey": "5",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Arnold",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aerin Krys",
       "jersey": "7",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Raquel Hofmeister",
       "jersey": "8",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ilse Tromp",
       "jersey": "9",
       "position": "D",
@@ -151,9 +161,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Piper Borz",
       "jersey": "11",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jessica Freedman",
       "jersey": "12",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bree Moffett",
       "jersey": "13",
       "position": "D",
@@ -199,10 +209,10 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
-      "name": "R\u00f3is\u00edn Sexton",
+      "division": "D1",
+      "name": "Róisín Sexton",
       "jersey": "14",
       "position": "M",
       "height": "",
@@ -215,9 +225,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sol Martinez",
       "jersey": "15",
       "position": "M",
@@ -227,13 +237,13 @@
       "high_school": "",
       "previous_school": "",
       "url": "https://nusports.com/sports/field-hockey/roster/player/sol-martinez",
-      "class": "First-Year",
+      "class": "Junior",
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Soriano",
       "jersey": "16",
       "position": "M",
@@ -247,15 +257,15 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kiera Sack",
       "jersey": "17",
       "position": "M",
       "height": "",
       "major": "",
-      "hometown": "Havertown, Delaware",
+      "hometown": "Havertown, Pennsylvania",
       "high_school": "",
       "previous_school": "",
       "url": "https://nusports.com/sports/field-hockey/roster/player/keira-sack",
@@ -263,9 +273,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laura Salamanca",
       "jersey": "18",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eleanor Evarts",
       "jersey": "19",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emilie Kirschner",
       "jersey": "20",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Kokinis",
       "jersey": "21",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Faye Post",
       "jersey": "22",
       "position": "GK",
@@ -343,9 +353,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Epke",
       "jersey": "23",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Montgomery Ferguson",
       "jersey": "24",
       "position": "M",
@@ -375,9 +385,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eva Nemeth",
       "jersey": "26",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nadia Nemeth",
       "jersey": "27",
       "position": "M",
@@ -407,9 +417,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kayla Joyce",
       "jersey": "39",
       "position": "GK",
@@ -423,9 +433,9 @@
       "ncaa_id": 509
     },
     {
-      "team": "Northwestern",
+      "team": "Northwestern University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliana Boon",
       "jersey": "77",
       "position": "GK",

@@ -13,6 +13,7 @@ import csv
 import hashlib
 import json
 import os
+import shutil
 import tempfile
 from collections import Counter
 from dataclasses import dataclass
@@ -297,14 +298,17 @@ def assess_snapshot(
 
     uncovered = snapshot.zero_teams + snapshot.failed_teams
     uncovered_ids = {team["ncaa_id"] for team in uncovered}
-    for team in uncovered:
-        ncaa_id = team["ncaa_id"]
-        if ncaa_id not in exceptions:
-            problems.append(f"unwaived {team.get('status', 'empty')} result: {team['team']} ({ncaa_id})")
-    for ncaa_id in exceptions.keys() - uncovered_ids:
-        problems.append(f"stale coverage exception for successful team {ncaa_id}")
-    if uncovered and exceptions and not allow_partial:
-        problems.append("coverage exceptions require explicit --allow-partial")
+    if strict:
+        for team in uncovered:
+            ncaa_id = team["ncaa_id"]
+            if ncaa_id not in exceptions:
+                problems.append(
+                    f"unwaived {team.get('status', 'empty')} result: {team['team']} ({ncaa_id})"
+                )
+        for ncaa_id in exceptions.keys() - uncovered_ids:
+            problems.append(f"stale coverage exception for successful team {ncaa_id}")
+        if uncovered and exceptions and not allow_partial:
+            problems.append("coverage exceptions require explicit --allow-partial")
 
     if strict:
         for cache in snapshot.caches:
@@ -463,6 +467,25 @@ def validate_publication(raw_dir: str | Path, snapshot: Snapshot) -> list[str]:
     return problems
 
 
+def validate_coverage_report(
+    raw_dir: str | Path,
+    expected: dict[str, Any],
+) -> list[str]:
+    path = Path(raw_dir) / "reports" / f"coverage_fhockey_{expected['season']}.json"
+    try:
+        with open(path, encoding="utf-8") as handle:
+            actual = json.load(handle)
+    except (OSError, json.JSONDecodeError) as error:
+        return [f"unreadable or missing coverage report: {error}"]
+    comparable_actual = dict(actual)
+    comparable_expected = dict(expected)
+    comparable_actual.pop("generated_at", None)
+    comparable_expected.pop("generated_at", None)
+    if comparable_actual != comparable_expected:
+        return ["coverage report does not match the assessed snapshot"]
+    return []
+
+
 def validate_profile_report(
     raw_dir: str | Path,
     snapshot: Snapshot,
@@ -494,9 +517,16 @@ def validate_profile_report(
     if set(results) != expected_keys:
         problems.append("profile report player identities do not match current caches")
     summary = report.get("summary") or {}
+    record_states = Counter(
+        str(record.get("status", "")) for record in results.values() if isinstance(record, dict)
+    )
     for state in ("pending", "failed"):
         if summary.get(state, 0):
             problems.append(f"profile report has {summary[state]} {state} profile(s)")
+        if record_states[state]:
+            problems.append(f"profile report contains {record_states[state]} {state} record(s)")
+        if summary.get(state, 0) != record_states[state]:
+            problems.append(f"profile summary and records disagree for {state}")
     expected_missing = {
         field: sum(not (player.get(field) or "").strip() for player in snapshot.players)
         for field in ("hometown", "high_school", "previous_school")
@@ -511,25 +541,69 @@ def promote_snapshot(
     destination: str | Path,
     snapshot: Snapshot,
 ) -> None:
-    source, destination = Path(source), Path(destination)
-    for team in snapshot.teams:
-        path = cache_path(source, team, snapshot.season)
-        with open(path, encoding="utf-8") as handle:
-            value = json.load(handle)
-        atomic_json_dump(cache_path(destination, team, snapshot.season), value)
+    """Promote target-season files with per-file rollback journaling.
 
-    relative_paths = [
-        Path("json") / f"rosters_fhockey_{snapshot.season}.json",
-        Path("csv") / f"rosters_fhockey_{snapshot.season}.csv",
-        Path("reports") / f"zero_players_fhockey_{snapshot.season}.json",
-        Path("reports") / f"failed_teams_fhockey_{snapshot.season}.json",
-        Path("reports") / f"profile_enrichment_fhockey_{snapshot.season}.json",
-        Path("reports") / f"coverage_fhockey_{snapshot.season}.json",
-    ]
-    for relative in relative_paths:
-        source_path = source / relative
-        if source_path.exists():
-            atomic_text_dump(destination / relative, source_path.read_text(encoding="utf-8"))
+    Other seasons are deliberately untouched. If a write fails midway, every
+    file written by this call is restored so the destination cannot combine
+    cache generations.
+    """
+    source, destination = Path(source), Path(destination)
+    backup_paths: list[tuple[Path, Path | None]] = []
+
+    def begin_write(target: Path) -> None:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if not target.exists():
+            backup_paths.append((target, None))
+            return
+        descriptor, backup = tempfile.mkstemp(
+            prefix=f".{target.name}.promotion-backup.", dir=target.parent
+        )
+        os.close(descriptor)
+        os.unlink(backup)
+        shutil.copy2(target, backup)
+        backup_paths.append((target, Path(backup)))
+
+    def rollback() -> None:
+        for target, backup in reversed(backup_paths):
+            if backup is None:
+                try:
+                    target.unlink()
+                except FileNotFoundError:
+                    pass
+                continue
+            if backup.exists():
+                os.replace(backup, target)
+
+    try:
+        for team in snapshot.teams:
+            source_cache = cache_path(source, team, snapshot.season)
+            with open(source_cache, encoding="utf-8") as handle:
+                value = json.load(handle)
+            target = cache_path(destination, team, snapshot.season)
+            begin_write(target)
+            atomic_json_dump(target, value)
+
+        relative_paths = [
+            Path("json") / f"rosters_fhockey_{snapshot.season}.json",
+            Path("csv") / f"rosters_fhockey_{snapshot.season}.csv",
+            Path("reports") / f"zero_players_fhockey_{snapshot.season}.json",
+            Path("reports") / f"failed_teams_fhockey_{snapshot.season}.json",
+            Path("reports") / f"profile_enrichment_fhockey_{snapshot.season}.json",
+            Path("reports") / f"coverage_fhockey_{snapshot.season}.json",
+        ]
+        for relative in relative_paths:
+            source_path = source / relative
+            if source_path.exists():
+                target = destination / relative
+                begin_write(target)
+                atomic_text_dump(target, source_path.read_text(encoding="utf-8"))
+    except Exception:
+        rollback()
+        raise
+
+    for _target, backup in backup_paths:
+        if backup is not None and backup.exists():
+            backup.unlink()
 
 
 def _add_common(parser: argparse.ArgumentParser, raw_default: bool = True) -> None:
@@ -555,14 +629,16 @@ def main() -> None:
         _add_common(subparser)
         if command == "validate":
             subparser.add_argument("--strict", action="store_true")
+            subparser.add_argument("--historical", action="store_true")
     promote = subparsers.add_parser("promote")
     _add_common(promote, raw_default=False)
     promote.add_argument("--source", required=True)
     promote.add_argument("--dest", required=True)
     promote.add_argument("--strict", action="store_true")
+    promote.add_argument("--historical", action="store_true")
 
     args = parser.parse_args()
-    historical = args.command == "rebuild-historical"
+    historical = args.command == "rebuild-historical" or getattr(args, "historical", False)
     snapshot = _load(args, historical=historical)
     exceptions = load_exceptions(args.coverage_exceptions)
     raw_dir = Path(args.raw_dir if hasattr(args, "raw_dir") else args.source)
@@ -570,7 +646,8 @@ def main() -> None:
     if args.command in {"rebuild", "rebuild-historical"}:
         coverage = publish_snapshot(
             raw_dir, snapshot, exceptions=exceptions,
-            allow_partial=args.allow_partial, historical=historical,
+            allow_partial=args.allow_partial if hasattr(args, "allow_partial") else False,
+            historical=historical,
         )
         print(json.dumps(coverage, indent=2))
         return
@@ -581,7 +658,10 @@ def main() -> None:
     )
     if args.command == "validate":
         problems.extend(validate_publication(raw_dir, snapshot))
-        problems.extend(validate_profile_report(raw_dir, snapshot, required=False))
+        if not historical:
+            problems.extend(validate_profile_report(raw_dir, snapshot, required=False))
+        if not getattr(args, "historical", False):
+            problems.extend(validate_coverage_report(raw_dir, coverage))
         if problems:
             raise PublicationError(problems)
         print(json.dumps(coverage, indent=2))

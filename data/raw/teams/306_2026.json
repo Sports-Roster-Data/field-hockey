@@ -1,15 +1,25 @@
 {
-  "team": "Indiana",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:52.371215+00:00",
+  "requested_url": "https://iuhoosiers.com/sports/field-hockey/roster",
+  "source_url": "https://iuhoosiers.com/sports/field-hockey/roster",
+  "roster_url": "https://iuhoosiers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Indiana University, Bloomington",
   "ncaa_id": 306,
-  "url": "https://iuhoosiers.com/sports/field-hockey",
+  "url": "https://www.iuhoosiers.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karly Redman",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jessie Mauro",
       "jersey": "2",
       "position": "D",
@@ -39,9 +49,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elise Eves",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Freeman",
       "jersey": "4",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Keke Sluiter",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Rottinghaus",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Stutte",
       "jersey": "7",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elle Obenour",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Winner",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Helen Grahe",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Qualls",
       "jersey": "11",
       "position": "D",
@@ -183,9 +193,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Glasper",
       "jersey": "14",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Agustina Gamonal",
       "jersey": "15",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mijntje Hagen",
       "jersey": "16",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Celia Arroyo Cabezudo",
       "jersey": "17",
       "position": "F",
@@ -241,31 +251,31 @@
       "major": "",
       "hometown": "Santander, Spain",
       "high_school": "",
-      "previous_school": "Esclavas Del Sagrado Coraz\u00f3n de Jes\u00fas",
+      "previous_school": "Esclavas Del Sagrado Corazón de Jesús",
       "url": "https://iuhoosiers.com/sports/field-hockey/roster/celia-arroyo-cabezudo/20997",
       "class": "Sophomore",
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
-      "name": "Berta S\u00e1enz de Santa Mar\u00eda",
+      "division": "D1",
+      "name": "Berta Sáenz de Santa María",
       "jersey": "20",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "Santander, Spain",
       "high_school": "",
-      "previous_school": "Esclavas Del Sagrado Coraz\u00f3n de Jes\u00fas",
+      "previous_school": "Esclavas Del Sagrado Corazón de Jesús",
       "url": "https://iuhoosiers.com/sports/field-hockey/roster/berta-senz-de-santa-mara/21265",
       "class": "Freshman",
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabriela Garayo Aranceta",
       "jersey": "22",
       "position": "M",
@@ -273,15 +283,15 @@
       "major": "",
       "hometown": "Santander, Spain",
       "high_school": "",
-      "previous_school": "Torrevelo-Pe\u00f1alabra",
+      "previous_school": "Torrevelo-Peñalabra",
       "url": "https://iuhoosiers.com/sports/field-hockey/roster/gabriela-garayo-aranceta/21261",
       "class": "Freshman",
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Javi Baeza",
       "jersey": "24",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sadie Canelli",
       "jersey": "26",
       "position": "GK",
@@ -311,9 +321,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Theresa Ricci",
       "jersey": "27",
       "position": "F",
@@ -327,9 +337,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sydney Meltzer",
       "jersey": "32",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Riddle",
       "jersey": "33",
       "position": "D",
@@ -359,10 +369,10 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
-      "name": "In\u00e9s Garcia Prado",
+      "division": "D1",
+      "name": "Inés Garcia Prado",
       "jersey": "34",
       "position": "M",
       "height": "5' 2''",
@@ -375,9 +385,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kai Killian",
       "jersey": "76",
       "position": "GK",
@@ -391,9 +401,9 @@
       "ncaa_id": 306
     },
     {
-      "team": "Indiana",
+      "team": "Indiana University, Bloomington",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isa Smulders",
       "jersey": "77",
       "position": "GK",

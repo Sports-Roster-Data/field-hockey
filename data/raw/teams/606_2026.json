@@ -1,5 +1,15 @@
 {
-  "team": "Saint Joseph's",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:49.492629+00:00",
+  "requested_url": "https://sjuhawks.com/sports/field-hockey/roster",
+  "source_url": "https://sjuhawks.com/sports/field-hockey/roster",
+  "roster_url": "https://sjuhawks.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Saint Joseph's University",
   "ncaa_id": 606,
   "url": "https://sjuhawks.com/sports/field-hockey",
   "status": "ok",
@@ -7,10 +17,10 @@
   "player_count": 27,
   "players": [
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
-      "name": "Avi Wagner",
+      "division": "D1",
+      "name": "Avianna Wagner",
       "jersey": "00",
       "position": "GK",
       "height": "5-6",
@@ -18,14 +28,14 @@
       "hometown": "Philadelphia, Pa.",
       "high_school": "Science Leadership Academy",
       "previous_school": "",
-      "url": "https://sjuhawks.com/sports/field-hockey/roster/avi-wagner/10441",
+      "url": "https://sjuhawks.com/sports/field-hockey/roster/avianna-wagner/10441",
       "class": "Junior",
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erika Culp",
       "jersey": "1",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tristan Groff",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amy Noonan",
       "jersey": "3",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milou Kluyt",
       "jersey": "4",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabby Balzano",
       "jersey": "5",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dani Murphy",
       "jersey": "6",
       "position": "M",
@@ -119,10 +129,10 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
-      "name": "Ad\u00e8le Jardemar",
+      "division": "D1",
+      "name": "Adèle Jardemar",
       "jersey": "7",
       "position": "D",
       "height": "5-7",
@@ -130,14 +140,14 @@
       "hometown": "Saint Germain en Laye, France",
       "high_school": "Institut Notre Dame",
       "previous_school": "",
-      "url": "https://sjuhawks.com/sports/field-hockey/roster/ad-le-jardemar/10437",
+      "url": "https://sjuhawks.com/sports/field-hockey/roster/ad-232-le-jardemar/10437",
       "class": "Junior",
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Michaela Henyan",
       "jersey": "8",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Enslin",
       "jersey": "9",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Calista Boos",
       "jersey": "10",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Karlie Mertz",
       "jersey": "11",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cat Arentz",
       "jersey": "12",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Bianchino",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaclyn Vena",
       "jersey": "15",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily DeWan",
       "jersey": "16",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Monica Piccioli",
       "jersey": "17",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bella Sanchez",
       "jersey": "18",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alison Buffington",
       "jersey": "19",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jasmijn Albers",
       "jersey": "20",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Hanich",
       "jersey": "21",
       "position": "D",
@@ -343,15 +353,15 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gigi Martin",
       "jersey": "22",
       "position": "F",
       "height": "5-7",
       "major": "",
-      "hometown": "Rold\u00e1n, Argentina",
+      "hometown": "Roldán, Argentina",
       "high_school": "ISPI Paul Harris No. 9086",
       "previous_school": "",
       "url": "https://sjuhawks.com/sports/field-hockey/roster/gigi-martin/10444",
@@ -359,9 +369,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kiki Bruning",
       "jersey": "23",
       "position": "F",
@@ -375,9 +385,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke James",
       "jersey": "24",
       "position": "F",
@@ -391,9 +401,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Haley Fox",
       "jersey": "25",
       "position": "D",
@@ -407,9 +417,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Talya Harvey",
       "jersey": "26",
       "position": "M",
@@ -423,9 +433,9 @@
       "ncaa_id": 606
     },
     {
-      "team": "Saint Joseph's",
+      "team": "Saint Joseph's University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Johnson",
       "jersey": "30",
       "position": "GK",

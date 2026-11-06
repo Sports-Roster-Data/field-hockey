@@ -1,15 +1,25 @@
 {
-  "team": "Delaware",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:00.870799+00:00",
+  "requested_url": "https://bluehens.com/sports/field-hockey/roster",
+  "source_url": "https://bluehens.com/sports/field-hockey/roster",
+  "roster_url": "https://bluehens.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Delaware",
   "ncaa_id": 180,
-  "url": "https://bluehens.com/sports/field-hockey",
+  "url": "https://www.bluehens.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Cosner",
       "jersey": "1",
       "position": "D",
@@ -23,9 +33,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Penelope Kousouris",
       "jersey": "2",
       "position": "M",
@@ -39,14 +49,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Judy",
       "jersey": "3",
       "position": "M",
       "height": "5' 8''",
-      "major": "",
+      "major": "Early Childhood Education",
       "hometown": "Newark, Del.",
       "high_school": "Caravel Academy",
       "previous_school": "",
@@ -55,14 +65,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avary Miller",
       "jersey": "4",
       "position": "M",
       "height": "5' 2''",
-      "major": "",
+      "major": "Kinesiology",
       "hometown": "Lewes, Del.",
       "high_school": "Cape Henlopen",
       "previous_school": "",
@@ -71,9 +81,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Rattay",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tetje Williamson",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Linde van Leeuwen",
       "jersey": "7",
       "position": "D",
@@ -119,14 +129,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lexi Causa",
       "jersey": "9",
       "position": "M",
       "height": "5' 8''",
-      "major": "Sport Management",
+      "major": "Communication",
       "hometown": "Easton, Pa.",
       "high_school": "Easton Area",
       "previous_school": "",
@@ -135,9 +145,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Cellini",
       "jersey": "10",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elle Patterson",
       "jersey": "11",
       "position": "D",
@@ -167,14 +177,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Robertson",
       "jersey": "12",
       "position": "M",
       "height": "5' 6''",
-      "major": "University Studies",
+      "major": "Finance",
       "hometown": "Edinburgh, Scotland",
       "high_school": "Millfield School",
       "previous_school": "",
@@ -183,14 +193,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Saar de Boer",
       "jersey": "13",
       "position": "M",
       "height": "5' 7''",
-      "major": "",
+      "major": "Sport Management",
       "hometown": "Amersfoort, The Netherlands",
       "high_school": "Vathorst College",
       "previous_school": "",
@@ -199,9 +209,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brynn String",
       "jersey": "14",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Rigual",
       "jersey": "15",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Fiest",
       "jersey": "17",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Livia van't Hek",
       "jersey": "18",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carmella Gannon",
       "jersey": "19",
       "position": "M",
@@ -279,14 +289,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Klesel",
       "jersey": "20",
       "position": "F",
       "height": "5' 5''",
-      "major": "",
+      "major": "Civil Engineering",
       "hometown": "Houston, Texas",
       "high_school": "Episcopal",
       "previous_school": "",
@@ -295,14 +305,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Michielsen",
       "jersey": "21",
       "position": "M",
       "height": "5' 4''",
-      "major": "International Business",
+      "major": "International Business Master's",
       "hometown": "Bloemendaal, the Netherlands",
       "high_school": "International School of Amsterdam",
       "previous_school": "",
@@ -311,9 +321,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire O'Connor",
       "jersey": "22",
       "position": "M",
@@ -323,13 +333,13 @@
       "high_school": "Lower Merion",
       "previous_school": "",
       "url": "https://bluehens.com/sports/field-hockey/roster/claire-oconnor/32240",
-      "class": "Freshman",
+      "class": "Sophomore",
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katie Clarke",
       "jersey": "24",
       "position": "M",
@@ -343,14 +353,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josefina D'Alessandro",
       "jersey": "26",
       "position": "F",
       "height": "5' 6''",
-      "major": "",
+      "major": "International Business Master's",
       "hometown": "Buenos Aires, Argentina",
       "high_school": "United",
       "previous_school": "",
@@ -359,14 +369,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juulke Zanders",
       "jersey": "28",
       "position": "M",
       "height": "5' 5''",
-      "major": "",
+      "major": "University Studies",
       "hometown": "Venlo, The Netherlands",
       "high_school": "Wings Agora, Roermond",
       "previous_school": "",
@@ -375,9 +385,9 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabby Prentice",
       "jersey": "86",
       "position": "GK",
@@ -391,14 +401,14 @@
       "ncaa_id": 180
     },
     {
-      "team": "Delaware",
+      "team": "University of Delaware",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jane Baldy",
       "jersey": "99",
       "position": "GK",
       "height": "5' 7''",
-      "major": "",
+      "major": "Kinesiology",
       "hometown": "Ellicott City, Md.",
       "high_school": "Centennial",
       "previous_school": "",

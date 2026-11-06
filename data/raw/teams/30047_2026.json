@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D3",
+  "fetched_at": "2026-11-06T01:15:27.843743+00:00",
+  "requested_url": "https://www.gokcgiants.com/sports/field-hockey/roster",
+  "source_url": "https://www.gokcgiants.com/fh?path=fhockey/roster.aspx",
+  "roster_url": "https://www.gokcgiants.com/sports/field-hockey/roster",
+  "fetcher": "RequestsFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Keystone College",
+  "ncaa_id": 30047,
+  "url": "https://www.gokcgiants.com/fh?path=fhockey",
+  "status": "season_unverified",
+  "detail": "current-roster URL has no positive 2026 season evidence",
+  "player_count": 0,
+  "players": []
+}

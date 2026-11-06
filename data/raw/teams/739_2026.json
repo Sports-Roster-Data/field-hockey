@@ -1,15 +1,25 @@
 {
-  "team": "Villanova",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:09.704843+00:00",
+  "requested_url": "https://villanova.com/sports/field-hockey/roster",
+  "source_url": "https://villanova.com/sports/field-hockey/roster",
+  "roster_url": "https://villanova.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Villanova University",
   "ncaa_id": 739,
-  "url": "https://villanova.com/sports/field-hockey",
+  "url": "https://www.villanova.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Borkowski",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jane Bresnahan",
       "jersey": "3",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige Pehrkon",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Cognetti",
       "jersey": "5",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Wenk",
       "jersey": "6",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maeve Boston",
       "jersey": "7",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addie Froehlich",
       "jersey": "8",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Esmee de Lange",
       "jersey": "9",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Aimee Largoza",
       "jersey": "10",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shannon Arber",
       "jersey": "11",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Evangeline Minnella",
       "jersey": "12",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Ritt",
       "jersey": "13",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adie Minnella",
       "jersey": "16",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Zimmerman",
       "jersey": "17",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anne Stiska",
       "jersey": "19",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Foscarini",
       "jersey": "20",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Soldan",
       "jersey": "21",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gemma Lysaght",
       "jersey": "22",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katharina Balks",
       "jersey": "24",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Allysen Whitehead",
       "jersey": "25",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Erin Mitchell",
       "jersey": "26",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Colleen Finnan",
       "jersey": "32",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddi Sears",
       "jersey": "35",
       "position": "GK",
@@ -375,9 +385,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Famke Poolman",
       "jersey": "39",
       "position": "GK",
@@ -391,9 +401,9 @@
       "ncaa_id": 739
     },
     {
-      "team": "Villanova",
+      "team": "Villanova University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Carey Werley",
       "jersey": "44",
       "position": "D",

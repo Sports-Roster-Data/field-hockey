@@ -1,15 +1,25 @@
 {
-  "team": "Duke",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:45.726401+00:00",
+  "requested_url": "https://goduke.com/sports/field-hockey/roster",
+  "source_url": "https://goduke.com/sports/field-hockey/roster",
+  "roster_url": "https://goduke.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Duke University",
   "ncaa_id": 193,
-  "url": "https://goduke.com/sports/field-hockey",
+  "url": "https://www.goduke.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 25,
   "players": [
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alessia Cicuto",
       "jersey": "00",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abigail Gerdeman",
       "jersey": "1",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madison Beach",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliette Schulten",
       "jersey": "3",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callie Rogers",
       "jersey": "4",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sydney Beare",
       "jersey": "5",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Floor Hoogendoorn",
       "jersey": "6",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kyle Massey",
       "jersey": "7",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Juliette Gatsonides",
       "jersey": "8",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Fidalgo Schioppa",
       "jersey": "9",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shae Wozniak",
       "jersey": "10",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Soldan",
       "jersey": "11",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maggie Kondrath",
       "jersey": "12",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Stockdale",
       "jersey": "13",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alaina McVeigh",
       "jersey": "14",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adriana Ensani",
       "jersey": "15",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Donnellan",
       "jersey": "16",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Butler",
       "jersey": "17",
       "position": "F",
@@ -295,25 +305,25 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Boehringer",
       "jersey": "18",
       "position": "M",
       "height": "5' 6''",
       "major": "",
       "hometown": "Munich, Germany",
-      "high_school": "Gymnasium M\u00fcnchen-Nord Elite Schule des Sports",
+      "high_school": "Gymnasium München-Nord Elite Schule des Sports",
       "previous_school": "",
       "url": "https://goduke.com/sports/field-hockey/roster/julia-boehringer/24135",
       "class": "Junior",
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Callie McCarron",
       "jersey": "19",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Philine Klas",
       "jersey": "20",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Catherine Rosser",
       "jersey": "21",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Stella Bumgarner",
       "jersey": "22",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Miller",
       "jersey": "27",
       "position": "D",
@@ -391,9 +401,9 @@
       "ncaa_id": 193
     },
     {
-      "team": "Duke",
+      "team": "Duke University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaiya Chepow",
       "jersey": "55",
       "position": "GK",

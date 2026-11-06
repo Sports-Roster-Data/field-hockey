@@ -1,15 +1,25 @@
 {
-  "team": "Bellarmine",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:36.088081+00:00",
+  "requested_url": "https://athletics.bellarmine.edu/sports/field-hockey/roster",
+  "source_url": "https://athletics.bellarmine.edu/sports/field-hockey/roster",
+  "roster_url": "https://athletics.bellarmine.edu/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Bellarmine University",
   "ncaa_id": 52,
   "url": "https://athletics.bellarmine.edu/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 25,
+  "player_count": 24,
   "players": [
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Booth",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reilly Casey",
       "jersey": "2",
       "position": "D",
@@ -39,9 +49,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annie McCarthy",
       "jersey": "3",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Buchanan",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anouk Richters",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Blair Bowman",
       "jersey": "6",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Dominique Hudson",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Luna Tuncay",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Wende de Witte",
       "jersey": "9",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilli Vera",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eve Gladys",
       "jersey": "11",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mira Alcorn",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaylah Eashoo",
       "jersey": "13",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Gladys",
       "jersey": "14",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amy Stripling",
       "jersey": "15",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amber Lacy",
       "jersey": "17",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isabella Diaz",
       "jersey": "18",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cami Paris",
       "jersey": "21",
       "position": "M",
@@ -295,25 +305,25 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annie Malloy",
       "jersey": "22",
       "position": "D",
       "height": "5-3",
       "major": "Business Administration",
       "hometown": "St. Louis, MO",
-      "high_school": "St. Joseph\u2019s Academy",
+      "high_school": "St. Joseph’s Academy",
       "previous_school": "",
       "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster/annie-malloy/10176",
       "class": "Junior",
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Shasteen",
       "jersey": "23",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Skylar Sokal",
       "jersey": "24",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Yasmine Bounoua",
       "jersey": "25",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Bonnell",
       "jersey": "37",
       "position": "M",
@@ -375,9 +385,9 @@
       "ncaa_id": 52
     },
     {
-      "team": "Bellarmine",
+      "team": "Bellarmine University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Clauser",
       "jersey": "95",
       "position": "GK",
@@ -388,22 +398,6 @@
       "previous_school": "",
       "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster/megan-clauser/10171",
       "class": "Junior",
-      "ncaa_id": 52
-    },
-    {
-      "team": "Bellarmine",
-      "season": "2026",
-      "division": "",
-      "name": "Martha Hoefer",
-      "jersey": "99",
-      "position": "GK",
-      "height": "5-6",
-      "major": "Neuroscience",
-      "hometown": "Heidelberg, Germany",
-      "high_school": "Bunsen-Gymnasium Heidelberg",
-      "previous_school": "",
-      "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster/martha-hoefer/10228",
-      "class": "Freshman",
       "ncaa_id": 52
     }
   ]

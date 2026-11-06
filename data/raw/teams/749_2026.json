@@ -1,15 +1,25 @@
 {
-  "team": "Wake Forest",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:13.423063+00:00",
+  "requested_url": "https://godeacs.com/sports/field-hockey/roster",
+  "source_url": "https://godeacs.com/sports/field-hockey/roster",
+  "roster_url": "https://godeacs.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Wake Forest University",
   "ncaa_id": 749,
-  "url": "https://godeacs.com/sports/field-hockey/",
+  "url": "https://godeacs.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 27,
   "players": [
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Lala",
       "jersey": "0",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ruby Butterfield",
       "jersey": "1",
       "position": "GK",
@@ -39,9 +49,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brenna Campagna",
       "jersey": "2",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Grace Raynes",
       "jersey": "3",
       "position": "D",
@@ -71,9 +81,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Bianca Rees-Gibbs",
       "jersey": "4",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Vera Kelly",
       "jersey": "6",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Pollock",
       "jersey": "7",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Moore",
       "jersey": "8",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Faye Janse",
       "jersey": "10",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amelia Blood",
       "jersey": "11",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sela Provenzano",
       "jersey": "12",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Storey",
       "jersey": "13",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rory Heslin",
       "jersey": "14",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Mudd",
       "jersey": "15",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Bettencourt",
       "jersey": "16",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cecilia Cowart",
       "jersey": "18",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reabetswe Phume",
       "jersey": "19",
       "position": "D",
@@ -279,41 +289,41 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lena Keller",
       "jersey": "20",
       "position": "M",
       "height": "5' 6''",
       "major": "",
       "hometown": "Berlin, Germany",
-      "high_school": "Sportschule im Olympiapark \u2013 Poelchau-Schule",
+      "high_school": "Sportschule im Olympiapark – Poelchau-Schule",
       "previous_school": "",
       "url": "https://godeacs.com/sports/field-hockey/roster/lena-keller/9374",
       "class": "Junior",
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Montag",
       "jersey": "21",
       "position": "D",
       "height": "5' 7''",
       "major": "",
       "hometown": "Berlin, Germany",
-      "high_school": "Sportschule im Olympiapark \u2013 Poelchau-Schule",
+      "high_school": "Sportschule im Olympiapark – Poelchau-Schule",
       "previous_school": "",
       "url": "https://godeacs.com/sports/field-hockey/roster/mia-montag/9377",
       "class": "Junior",
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olive Bodel",
       "jersey": "22",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Schoenbeck",
       "jersey": "23",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Leary",
       "jersey": "24",
       "position": "M",
@@ -359,9 +369,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Allie Campbell",
       "jersey": "25",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Logan Marthinus",
       "jersey": "26",
       "position": "F",
@@ -391,13 +401,13 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Margot Leary",
       "jersey": "27",
       "position": "D",
-      "height": "",
+      "height": "5' 7''",
       "major": "",
       "hometown": "St. Louis, Mo.",
       "high_school": "Villa Duchesne",
@@ -407,9 +417,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Florence Tuthill",
       "jersey": "28",
       "position": "M",
@@ -423,9 +433,9 @@
       "ncaa_id": 749
     },
     {
-      "team": "Wake Forest",
+      "team": "Wake Forest University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Grebe",
       "jersey": "34",
       "position": "GK",

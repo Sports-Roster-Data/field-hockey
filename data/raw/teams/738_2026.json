@@ -1,18 +1,28 @@
 {
-  "team": "Vermont",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:06:09.534130+00:00",
+  "requested_url": "https://uvmathletics.com/sports/field-hockey/roster",
+  "source_url": "https://uvmathletics.com/sports/field-hockey/roster",
+  "roster_url": "https://uvmathletics.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "University of Vermont",
   "ncaa_id": 738,
-  "url": "https://uvmathletics.com/sports/field-hockey",
+  "url": "https://www.uvmathletics.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
-  "player_count": 25,
+  "player_count": 24,
   "players": [
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anyia Woods",
       "jersey": "2",
-      "position": "M",
+      "position": "D",
       "height": "5-6",
       "major": "",
       "hometown": "Suffolk, VA",
@@ -23,12 +33,12 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Peters",
       "jersey": "3",
-      "position": "F",
+      "position": "M",
       "height": "5-1",
       "major": "",
       "hometown": "Vestal N.Y.",
@@ -39,9 +49,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gloria Allen",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isi McMahon",
       "jersey": "5",
       "position": "F",
@@ -71,12 +81,12 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Fiona McMahon",
       "jersey": "6",
-      "position": "M",
+      "position": "D",
       "height": "5-7",
       "major": "",
       "hometown": "Rome, N.Y.",
@@ -87,9 +97,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lara Cleophas",
       "jersey": "7",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Weaver",
       "jersey": "9",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabby Santini",
       "jersey": "10",
       "position": "M",
@@ -135,12 +145,12 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alicia Battistelli",
       "jersey": "11",
-      "position": "M",
+      "position": "F",
       "height": "5-9",
       "major": "",
       "hometown": "Palmyra, PA",
@@ -151,9 +161,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Veerle Nijhuis",
       "jersey": "12",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Abby Wilber",
       "jersey": "13",
       "position": "D",
@@ -183,9 +193,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isabel Schollema",
       "jersey": "16",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Enden",
       "jersey": "17",
       "position": "M",
@@ -215,25 +225,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
-      "name": "MaKenna Baessler",
-      "jersey": "18",
-      "position": "M",
-      "height": "5-4",
-      "major": "",
-      "hometown": "Reading, Pa.",
-      "high_school": "",
-      "previous_school": "",
-      "url": "https://uvmathletics.com/sports/field-hockey/roster/makenna-baessler/12380",
-      "class": "Freshman",
-      "ncaa_id": 738
-    },
-    {
-      "team": "Vermont",
-      "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddy Weaver",
       "jersey": "19",
       "position": "D",
@@ -247,12 +241,12 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Addie DelOrefice",
       "jersey": "20",
-      "position": "M",
+      "position": "F",
       "height": "5-7",
       "major": "",
       "hometown": "Berwyn, Pa.",
@@ -263,15 +257,15 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Consu de Castro",
       "jersey": "21",
       "position": "F",
       "height": "5-7",
       "major": "",
-      "hometown": "Chascom\u00fas, Argentina",
+      "hometown": "Chascomús, Argentina",
       "high_school": "",
       "previous_school": "",
       "url": "https://uvmathletics.com/sports/field-hockey/roster/consu-de-castro/12348",
@@ -279,9 +273,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Klara Mikulaskova",
       "jersey": "23",
       "position": "D",
@@ -295,9 +289,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Forfa",
       "jersey": "24",
       "position": "F",
@@ -311,9 +305,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Mouson",
       "jersey": "25",
       "position": "F",
@@ -327,9 +321,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jaime Lewis",
       "jersey": "26",
       "position": "F",
@@ -343,9 +337,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Morgan",
       "jersey": "28",
       "position": "D",
@@ -359,9 +353,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Milou Nijveldt",
       "jersey": "33",
       "position": "GK",
@@ -375,9 +369,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ila Gunner",
       "jersey": "35",
       "position": "GK",
@@ -391,9 +385,9 @@
       "ncaa_id": 738
     },
     {
-      "team": "Vermont",
+      "team": "University of Vermont",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Joelle Cameron",
       "jersey": "37",
       "position": "GK",

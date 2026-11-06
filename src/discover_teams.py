@@ -526,7 +526,8 @@ class FetchRouter:
         if browser:
             if not self.browser_enabled:
                 return 0, "", "browser_disabled"
-            status, html = self._browser().fetch_many([(url, None)], wait_ms=2000, concurrency=1)[0]
+            fetched = self._browser().fetch_many([(url, None)], wait_ms=2000, concurrency=1)[0]
+            status, html = fetched[0], fetched[1]
             return status, html or "", "browser"
         status, content = self._requests().fetch(url, timeout=25)
         return status, content.decode("utf-8", "replace"), "requests"

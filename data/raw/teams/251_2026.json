@@ -1,15 +1,25 @@
 {
-  "team": "Georgetown",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:52.005346+00:00",
+  "requested_url": "https://guhoyas.com/sports/field-hockey/roster",
+  "source_url": "https://guhoyas.com/sports/field-hockey/roster",
+  "roster_url": "https://guhoyas.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Georgetown University",
   "ncaa_id": 251,
-  "url": "https://guhoyas.com/sports/field-hockey",
+  "url": "https://guhoyas.com/index.aspx?path=fhockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lexi Burger",
       "jersey": "1",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Katherine Malloy",
       "jersey": "3",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nina Mayro",
       "jersey": "4",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Colleen Maloney",
       "jersey": "5",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Fitzgerald",
       "jersey": "6",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elena Perez Alejandro",
       "jersey": "7",
       "position": "M",
@@ -103,9 +113,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Laney Reiser",
       "jersey": "8",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mary Stevens",
       "jersey": "9",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kerry Elliott",
       "jersey": "10",
       "position": "D",
@@ -151,9 +161,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adelae Chierici",
       "jersey": "11",
       "position": "M",
@@ -167,9 +177,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elizabeth Rossotti",
       "jersey": "12",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Sutton",
       "jersey": "13",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Subiela",
       "jersey": "14",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Suko",
       "jersey": "15",
       "position": "D",
@@ -231,9 +241,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lindsay Morin",
       "jersey": "17",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kaitlin Brice",
       "jersey": "18",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ireland Donahue",
       "jersey": "19",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Lee",
       "jersey": "20",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate McManaman",
       "jersey": "21",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tatum Johnson",
       "jersey": "22",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Krebs",
       "jersey": "23",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Tilger",
       "jersey": "24",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Gill",
       "jersey": "27",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lily Saal",
       "jersey": "28",
       "position": "M",
@@ -391,9 +401,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Duff",
       "jersey": "29",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 251
     },
     {
-      "team": "Georgetown",
+      "team": "Georgetown University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Fahey",
       "jersey": "33",
       "position": "GK",

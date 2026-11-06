@@ -1,15 +1,25 @@
 {
-  "team": "Temple",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:54.149634+00:00",
+  "requested_url": "https://owlsports.com/sports/field-hockey/roster",
+  "source_url": "https://owlsports.com/sports/field-hockey/roster",
+  "roster_url": "https://owlsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Temple University",
   "ncaa_id": 690,
-  "url": "https://owlsports.com/sports/field-hockey",
+  "url": "https://www.owlsports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 28,
   "players": [
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marsha Ariesen",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kathryn Gauvin",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marissa Cagliola",
       "jersey": "3",
       "position": "F",
@@ -55,9 +65,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Vickery",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucia Campenni",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Martin",
       "jersey": "7",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mallory Buzydlowski",
       "jersey": "8",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Yaya Copal",
       "jersey": "9",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lonneke Kerkhof",
       "jersey": "10",
       "position": "D",
@@ -151,25 +161,25 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lotje Aalderink",
       "jersey": "11",
       "position": "D",
       "height": "5' 8''",
       "major": "Psychology",
       "hometown": "Oosterbeek, Netherlands",
-      "high_school": "Thomas \u00e0 Kempis",
+      "high_school": "Thomas à Kempis",
       "previous_school": "",
       "url": "https://owlsports.com/sports/field-hockey/roster/lotje-aalderink/19060",
       "class": "Junior",
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emmie Goldberg",
       "jersey": "12",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maura Simpson",
       "jersey": "13",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audrey Nelson",
       "jersey": "14",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Weaver",
       "jersey": "15",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jip Josephus Jitta",
       "jersey": "16",
       "position": "GK",
@@ -247,9 +257,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucia Magro",
       "jersey": "17",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Winslow DiPeso",
       "jersey": "19",
       "position": "M",
@@ -279,10 +289,10 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
-      "name": "Math\u00e9a Lassalle",
+      "division": "D1",
+      "name": "Mathéa Lassalle",
       "jersey": "20",
       "position": "F",
       "height": "5' 8''",
@@ -295,9 +305,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lise Korver",
       "jersey": "21",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Luisa Walter",
       "jersey": "22",
       "position": "F",
@@ -327,25 +337,25 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mina Uezbe",
       "jersey": "23",
       "position": "M",
       "height": "5' 11''",
       "major": "Sport Management",
       "hometown": "Bremen, Germany",
-      "high_school": "Sportbetonte Oberschule an der Ronzelenstra\u00dfe",
+      "high_school": "Sportbetonte Oberschule an der Ronzelenstraße",
       "previous_school": "",
       "url": "https://owlsports.com/sports/field-hockey/roster/mina-uezbe/19135",
       "class": "Freshman",
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reagan Stauts",
       "jersey": "24",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Isabella Pisano",
       "jersey": "25",
       "position": "M",
@@ -375,9 +385,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rozlyn Maciejewski",
       "jersey": "27",
       "position": "D",
@@ -391,9 +401,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Whitney Walker",
       "jersey": "28",
       "position": "F",
@@ -407,9 +417,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madison Logan",
       "jersey": "31",
       "position": "F",
@@ -423,9 +433,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Gallagher",
       "jersey": "32",
       "position": "M",
@@ -439,9 +449,9 @@
       "ncaa_id": 690
     },
     {
-      "team": "Temple",
+      "team": "Temple University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alex Lepore",
       "jersey": "33",
       "position": "GK",

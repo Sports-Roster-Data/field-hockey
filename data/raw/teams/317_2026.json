@@ -1,15 +1,25 @@
 {
-  "team": "James Madison",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:52.575748+00:00",
+  "requested_url": "https://jmusports.com/sports/field-hockey/roster",
+  "source_url": "https://jmusports.com/sports/field-hockey/roster",
+  "roster_url": "https://jmusports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "James Madison University",
   "ncaa_id": 317,
-  "url": "https://jmusports.com/sports/field-hockey",
+  "url": "https://www.jmusports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 21,
   "players": [
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Drexler-Amey",
       "jersey": "1",
       "position": "M",
@@ -23,9 +33,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Puck Jansen",
       "jersey": "2",
       "position": "D",
@@ -39,25 +49,25 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Haley Cole",
       "jersey": "3",
       "position": "M",
       "height": "5' 4''",
       "major": "Health Sciences",
       "hometown": "Centreville, Md.",
-      "high_school": "Queen Anne\u2019s County",
+      "high_school": "Queen Anne’s County",
       "previous_school": "",
       "url": "https://jmusports.com/sports/field-hockey/roster/haley-cole/24426",
       "class": "Freshman",
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Turner",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kenzie King",
       "jersey": "5",
       "position": "D",
@@ -87,15 +97,15 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Dunstan",
       "jersey": "6",
       "position": "D",
       "height": "5' 5''",
       "major": "Health Sciences",
-      "hometown": "Sydney, New South Wales",
+      "hometown": "Sydney, Australia",
       "high_school": "Mercy Catholic College",
       "previous_school": "",
       "url": "https://jmusports.com/sports/field-hockey/roster/ella-dunstan/24427",
@@ -103,9 +113,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Campbell Shelley",
       "jersey": "8",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Azul Covarrubias",
       "jersey": "9",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Diede Donders",
       "jersey": "10",
       "position": "F",
@@ -151,25 +161,25 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Ruckman",
       "jersey": "11",
-      "position": "D",
+      "position": "F",
       "height": "5' 6''",
       "major": "Media Arts and Design",
       "hometown": "Edgewater, Md.",
       "high_school": "Archbishop Spalding",
       "previous_school": "",
       "url": "https://jmusports.com/sports/field-hockey/roster/avery-ruckman/24422",
-      "class": "Redshirt Sophomore",
+      "class": "Junior",
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Collinge",
       "jersey": "12",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elena Giangaspero",
       "jersey": "13",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sydney Raguini",
       "jersey": "14",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mika Hilburger",
       "jersey": "15",
       "position": "M",
@@ -231,9 +241,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nora Massella",
       "jersey": "16",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Smit",
       "jersey": "18",
       "position": "F",
@@ -263,9 +273,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Walch",
       "jersey": "21",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emilia Goldsmith",
       "jersey": "23",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brynna Hill",
       "jersey": "27",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Sweeney",
       "jersey": "30",
       "position": "GK",
@@ -327,9 +337,9 @@
       "ncaa_id": 317
     },
     {
-      "team": "James Madison",
+      "team": "James Madison University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Popolis",
       "jersey": "32",
       "position": "GK",
@@ -339,7 +349,7 @@
       "high_school": "Ephrata",
       "previous_school": "",
       "url": "https://jmusports.com/sports/field-hockey/roster/hannah-popolis/24420",
-      "class": "Redshirt Sophomore",
+      "class": "Junior",
       "ncaa_id": 317
     }
   ]

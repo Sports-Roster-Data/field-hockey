@@ -1,5 +1,15 @@
 {
-  "team": "Harvard",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:52.169096+00:00",
+  "requested_url": "https://gocrimson.com/sports/field-hockey/roster",
+  "source_url": "https://gocrimson.com/sports/field-hockey/roster",
+  "roster_url": "https://gocrimson.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Harvard University",
   "ncaa_id": 275,
   "url": "https://gocrimson.com/sports/field-hockey",
   "status": "ok",
@@ -7,9 +17,9 @@
   "player_count": 20,
   "players": [
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sage Piekarski",
       "jersey": "0",
       "position": "F",
@@ -23,9 +33,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jenny Lee",
       "jersey": "1",
       "position": "GK",
@@ -39,9 +49,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martha le Huray",
       "jersey": "2",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Holly Hartley",
       "jersey": "4",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Barker",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Evie Smith",
       "jersey": "6",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rosa Kooijmans",
       "jersey": "7",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Elin van Sante",
       "jersey": "8",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tilly Butterworth",
       "jersey": "9",
       "position": "M",
@@ -151,25 +161,25 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josephine Carollo",
       "jersey": "10",
       "position": "M",
       "height": "",
       "major": "",
       "hometown": "St. Louis, Missouri",
-      "high_school": "Saint Joseph\u2019s Academy",
+      "high_school": "Saint Joseph’s Academy",
       "previous_school": "",
       "url": "https://gocrimson.com/sports/field-hockey/roster/josephine-carollo/33051",
       "class": "Sophomore",
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Morris",
       "jersey": "11",
       "position": "F",
@@ -183,9 +193,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Chandler",
       "jersey": "13",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Charlotte Casiraghi",
       "jersey": "15",
       "position": "D",
@@ -215,25 +225,25 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Bronckers",
       "jersey": "16",
       "position": "F",
       "height": "",
       "major": "",
       "hometown": "Blaricum, Netherlands",
-      "high_school": "Gemeentel\u00ffk Gymnasium Hilversum",
+      "high_school": "Gemeentelÿk Gymnasium Hilversum",
       "previous_school": "",
       "url": "https://gocrimson.com/sports/field-hockey/roster/emily-bronckers/33048",
       "class": "Junior",
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Oliver",
       "jersey": "17",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lara Beekhuis",
       "jersey": "18",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Paige Cornelius",
       "jersey": "19",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Smilla Klas",
       "jersey": "20",
       "position": "M",
@@ -295,9 +305,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Cara Cronin",
       "jersey": "22",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 275
     },
     {
-      "team": "Harvard",
+      "team": "Harvard University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Linde Burger",
       "jersey": "24",
       "position": "GK",

@@ -1,15 +1,25 @@
 {
-  "team": "Columbia",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:44.954215+00:00",
+  "requested_url": "https://gocolumbialions.com/sports/field-hockey/roster",
+  "source_url": "https://gocolumbialions.com/sports/field-hockey/roster",
+  "roster_url": "https://gocolumbialions.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Columbia University-Barnard College",
   "ncaa_id": 158,
-  "url": "https://gocolumbialions.com/sports/field-hockey",
+  "url": "https://www.gocolumbialions.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 27,
   "players": [
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Consoli",
       "jersey": "1",
       "position": "D",
@@ -23,9 +33,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Madison Kim",
       "jersey": "2",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Reilly",
       "jersey": "3",
       "position": "D",
@@ -55,9 +65,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Green",
       "jersey": "4",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Georgia Schmitz",
       "jersey": "5",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Agustina Solari Etcheberry",
       "jersey": "6",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lizzie Adams",
       "jersey": "7",
       "position": "D",
@@ -119,9 +129,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Jacinta Solari Etcheberry",
       "jersey": "8",
       "position": "F",
@@ -135,9 +145,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Dwyer",
       "jersey": "9",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kate Kim",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Delfina Gonzalez Lobo",
       "jersey": "11",
       "position": "D",
@@ -183,9 +193,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nadia Gross",
       "jersey": "12",
       "position": "D",
@@ -199,9 +209,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophie Lawrence",
       "jersey": "13",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Kaczor",
       "jersey": "14",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Campolattaro",
       "jersey": "15",
       "position": "F",
@@ -247,9 +257,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Brooke Liddell",
       "jersey": "16",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mckenzie Bloom",
       "jersey": "17",
       "position": "F",
@@ -279,9 +289,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kiley Liddell",
       "jersey": "19",
       "position": "D",
@@ -295,9 +305,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Kim",
       "jersey": "20",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Norah Veldhuizen",
       "jersey": "21",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maya Raphael",
       "jersey": "22",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Avery Burnett",
       "jersey": "23",
       "position": "M",
@@ -359,9 +369,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marisa Rubano",
       "jersey": "24",
       "position": "D",
@@ -375,9 +385,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Veera Chidanandan",
       "jersey": "25",
       "position": "F",
@@ -391,9 +401,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ainsley Pearce",
       "jersey": "33",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Margot Houle",
       "jersey": "73",
       "position": "GK",
@@ -423,9 +433,9 @@
       "ncaa_id": 158
     },
     {
-      "team": "Columbia",
+      "team": "Columbia University-Barnard College",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Audrey Owen-Smith",
       "jersey": "88",
       "position": "GK",

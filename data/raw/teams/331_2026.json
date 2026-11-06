@@ -1,15 +1,25 @@
 {
-  "team": "Kent St.",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:14.905270+00:00",
+  "requested_url": "https://kentstatesports.com/sports/field-hockey/roster",
+  "source_url": "https://kentstatesports.com/sports/field-hockey/roster",
+  "roster_url": "https://kentstatesports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Kent State University",
   "ncaa_id": 331,
-  "url": "https://kentstatesports.com/sports/field-hockey",
+  "url": "https://www.kentstatesports.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maddie McKenney",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ryli Zee",
       "jersey": "2",
       "position": "D",
@@ -35,13 +45,13 @@
       "high_school": "Washington Township",
       "previous_school": "",
       "url": "https://kentstatesports.com/sports/field-hockey/roster/ryli-zee/15925",
-      "class": "Sophomore",
+      "class": "Redshirt Freshman",
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ava Murphy",
       "jersey": "3",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Welsch",
       "jersey": "4",
       "position": "F",
@@ -67,13 +77,13 @@
       "high_school": "Hershey",
       "previous_school": "",
       "url": "https://kentstatesports.com/sports/field-hockey/roster/riley-welsch/15928",
-      "class": "Junior",
+      "class": "Redshirt Sophomore",
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tess Gately",
       "jersey": "5",
       "position": "F",
@@ -87,9 +97,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Maybritt Duwel",
       "jersey": "6",
       "position": "F",
@@ -103,12 +113,12 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Knott",
       "jersey": "7",
-      "position": "M",
+      "position": "D",
       "height": "",
       "major": "",
       "hometown": "Cape Town, South Africa",
@@ -119,15 +129,15 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mara Renner",
       "jersey": "8",
-      "position": "F",
+      "position": "M",
       "height": "",
       "major": "",
-      "hometown": "B\u00f6blingen, Germany",
+      "hometown": "Böblingen, Germany",
       "high_school": "",
       "previous_school": "",
       "url": "https://kentstatesports.com/sports/field-hockey/roster/mara-renner/15930",
@@ -135,9 +145,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mae Higgins",
       "jersey": "9",
       "position": "F",
@@ -151,9 +161,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tatiana De Greef",
       "jersey": "10",
       "position": "F",
@@ -167,9 +177,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Torie Del Collo",
       "jersey": "11",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashlyn Taylor",
       "jersey": "12",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Riley Redanz",
       "jersey": "14",
       "position": "F",
@@ -215,9 +225,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julianne Conroy",
       "jersey": "15",
       "position": "D",
@@ -231,12 +241,12 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mary Kate Finnan",
       "jersey": "16",
-      "position": "D",
+      "position": "M",
       "height": "",
       "major": "",
       "hometown": "Mullica Hill, N.J.",
@@ -247,9 +257,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Roos ten Pas",
       "jersey": "17",
       "position": "D",
@@ -263,12 +273,12 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Marissa Skinner",
       "jersey": "18",
-      "position": "D",
+      "position": "M",
       "height": "",
       "major": "",
       "hometown": "Dexter, Mich.",
@@ -279,9 +289,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Adelaide Gagnon",
       "jersey": "20",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Livingston",
       "jersey": "22",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emily Robertson",
       "jersey": "23",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Eva Usoz",
       "jersey": "25",
       "position": "M",
@@ -343,9 +353,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Conroy",
       "jersey": "26",
       "position": "D",
@@ -359,9 +369,9 @@
       "ncaa_id": 331
     },
     {
-      "team": "Kent St.",
+      "team": "Kent State University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Michaela Skinner",
       "jersey": "99",
       "position": "GK",

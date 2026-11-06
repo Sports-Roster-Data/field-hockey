@@ -1,15 +1,25 @@
 {
-  "team": "Cornell",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:04:45.205416+00:00",
+  "requested_url": "https://cornellbigred.com/sports/field-hockey/roster",
+  "source_url": "https://cornellbigred.com/sports/field-hockey/roster",
+  "roster_url": "https://cornellbigred.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Cornell University",
   "ncaa_id": 167,
-  "url": "https://cornellbigred.com/sports/field-hockey",
+  "url": "https://www.cornellbigred.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 26,
   "players": [
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Martha Broderick",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emma Poplyk",
       "jersey": "3",
       "position": "M",
@@ -39,9 +49,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Shea Larkee",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rease Coleman",
       "jersey": "6",
       "position": "M",
@@ -71,9 +81,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Allison Plzak",
       "jersey": "7",
       "position": "M",
@@ -87,9 +97,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Plzak",
       "jersey": "8",
       "position": "F",
@@ -103,9 +113,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Colomba Infante",
       "jersey": "9",
       "position": "M",
@@ -119,9 +129,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Polly Parsons",
       "jersey": "10",
       "position": "M",
@@ -135,9 +145,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Annabel Cheveley",
       "jersey": "12",
       "position": "M",
@@ -151,25 +161,25 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clara Rogers",
       "jersey": "13",
       "position": "M",
       "height": "5-3",
       "major": "",
       "hometown": "Austin, Texas",
-      "high_school": "St. Stephen\u2019s Episcopal School",
+      "high_school": "St. Stephen’s Episcopal School",
       "previous_school": "",
       "url": "https://cornellbigred.com/sports/field-hockey/roster/clara-rogers/84927",
       "class": "Sophomore",
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Megan Devletian",
       "jersey": "15",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Emmy Horner",
       "jersey": "16",
       "position": "M",
@@ -199,9 +209,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Rebecca Block",
       "jersey": "17",
       "position": "M",
@@ -215,9 +225,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Park",
       "jersey": "18",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Delaney Keegan",
       "jersey": "19",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Julia Ramsey",
       "jersey": "20",
       "position": "D",
@@ -263,9 +273,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Grimm",
       "jersey": "21",
       "position": "D",
@@ -279,9 +289,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gracie Buxton",
       "jersey": "22",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Blake Wilks",
       "jersey": "23",
       "position": "F",
@@ -311,9 +321,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Chloe West",
       "jersey": "24",
       "position": "D",
@@ -327,9 +337,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mallory Walker",
       "jersey": "25",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Stella Thibeault",
       "jersey": "26",
       "position": "F",
@@ -359,9 +369,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Sarah Burns",
       "jersey": "27",
       "position": "D",
@@ -375,10 +385,10 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
-      "name": "Uma K\u00e4ding",
+      "division": "D1",
+      "name": "Uma Käding",
       "jersey": "28",
       "position": "F",
       "height": "5-9",
@@ -391,9 +401,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Claire Pausz",
       "jersey": "44",
       "position": "GK",
@@ -407,9 +417,9 @@
       "ncaa_id": 167
     },
     {
-      "team": "Cornell",
+      "team": "Cornell University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tayla Williams",
       "jersey": "88",
       "position": "GK",

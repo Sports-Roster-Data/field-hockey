@@ -1,15 +1,25 @@
 {
-  "team": "Princeton",
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D1",
+  "fetched_at": "2026-11-06T01:05:44.903760+00:00",
+  "requested_url": "https://goprincetontigers.com/sports/field-hockey/roster",
+  "source_url": "https://goprincetontigers.com/sports/field-hockey/roster",
+  "roster_url": "https://goprincetontigers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Princeton University",
   "ncaa_id": 554,
-  "url": "https://goprincetontigers.com/sports/field-hockey",
+  "url": "https://www.goprincetontigers.com/sports/field-hockey",
   "status": "ok",
   "detail": "",
   "player_count": 23,
   "players": [
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Josie Bianco",
       "jersey": "1",
       "position": "GK",
@@ -23,9 +33,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Wojcik",
       "jersey": "2",
       "position": "F",
@@ -39,9 +49,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly Cimaroli",
       "jersey": "4",
       "position": "M",
@@ -55,9 +65,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lydia Bills",
       "jersey": "5",
       "position": "F",
@@ -71,9 +81,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ottilie Sykes",
       "jersey": "6",
       "position": "D",
@@ -87,9 +97,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Hope Delaney",
       "jersey": "7",
       "position": "D",
@@ -103,9 +113,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Pru Lindsey",
       "jersey": "8",
       "position": "F",
@@ -119,9 +129,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Izzy Morgan",
       "jersey": "9",
       "position": "D",
@@ -135,9 +145,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Clem Houlden",
       "jersey": "10",
       "position": "M",
@@ -151,9 +161,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Reese Milone",
       "jersey": "11",
       "position": "D",
@@ -167,9 +177,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Caitlin Thompson",
       "jersey": "12",
       "position": "M",
@@ -183,9 +193,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Saylor Milone",
       "jersey": "13",
       "position": "F",
@@ -199,9 +209,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Savannah Faulkner",
       "jersey": "14",
       "position": "D",
@@ -215,9 +225,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Mia Ramirez",
       "jersey": "15",
       "position": "F",
@@ -231,9 +241,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Ella Cashman",
       "jersey": "16",
       "position": "M",
@@ -247,9 +257,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Tabby Vaughan",
       "jersey": "18",
       "position": "M",
@@ -263,9 +273,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Anna Faulstich",
       "jersey": "19",
       "position": "M",
@@ -279,9 +289,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lizzie Trant",
       "jersey": "20",
       "position": "F",
@@ -295,9 +305,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Molly Nye",
       "jersey": "21",
       "position": "M",
@@ -311,9 +321,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Lilly McMahon",
       "jersey": "22",
       "position": "M",
@@ -327,9 +337,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Gabriella Anderson",
       "jersey": "24",
       "position": "D",
@@ -343,9 +353,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Caponiti",
       "jersey": "35",
       "position": "GK",
@@ -359,9 +369,9 @@
       "ncaa_id": 554
     },
     {
-      "team": "Princeton",
+      "team": "Princeton University",
       "season": "2026",
-      "division": "",
+      "division": "D1",
       "name": "Kylie Elefante",
       "jersey": "99",
       "position": "GK",

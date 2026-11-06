@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2026",
+  "division": "D3",
+  "fetched_at": "2026-11-06T01:15:26.995643+00:00",
+  "requested_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+  "source_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+  "roster_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
+  "fetcher": "RequestsFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Goucher College",
+  "ncaa_id": 1467,
+  "url": "https://athletics.goucher.edu/sports/fh/index",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}
