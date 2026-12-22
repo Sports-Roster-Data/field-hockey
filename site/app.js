@@ -300,10 +300,17 @@ async function team([id], params) {
   const players = rows.filter((r) => r.season === season).sort((a, b) => byText(a.jersey || "999", b.jersey || "999") || byText(a.name, b.name));
   const gaps = meta.gaps.filter((g) => g.ncaa_id === id);
   document.title = `${info.name} field hockey — Sports Roster Data`;
+  const now = info.seasons[season], state = meta.states[info.state]?.[0];
+  // A few schools leave the state off most hometowns; a share of the rest would mislead.
+  const enough = (s) => s.located >= 0.7 * s.players;
+  const share = (label, n) => h("div", {}, h("dt", {}, label), h("dd", {}, enough(now) ? pct(n, now.located) : "Not enough data"),
+    h("dd", { class: "stat-note" }, enough(now) ? `${n} of ${now.located} players whose hometown could be placed`
+      : `Only ${now.located} of ${now.players} hometowns could be placed`));
   page(
     h("div", { class: "page-head" }, h("h1", {}, info.name),
       h("p", { class: "lede" }, [DIVISION_NAMES[info.seasons[season].division], info.conference && `${info.conference} (${meta.directory_season})`, info.state && meta.states[info.state]?.[0]].filter(Boolean).join(" · "))),
     gaps.length ? h("p", { class: "notice" }, `Rosters that could not be retrieved: ${gaps.map((g) => g.season).join(", ")}.`) : null,
+    h("dl", { class: "stats stats-team" }, state && share(`From ${state}, ${season}`, now.in_state), share(`International, ${season}`, now.international)),
     h("section", { class: "card" }, h("nav", { class: "season-links", "aria-label": "Season" },
       seasons.map((s) => h("a", { href: `#/team/${id}?season=${s}`, "aria-current": s === season && "page" }, s))),
       simpleTable([["No.", (p) => p.jersey], ["Name", (p) => link(`#/player/${p.id}`, p.name)], ["Position", (p) => p.position], ["Class", (p) => p.class],
@@ -311,9 +318,9 @@ async function team([id], params) {
       h("div", { class: "card-foot" }, h("button", { class: "btn btn-sm", type: "button", onclick: () => downloadRows(rows, `field_hockey_${id}_all_seasons.csv`) }, "Download all seasons"))),
     h("section", { class: "card" }, h("h2", { class: "section-title" }, "By season"),
       simpleTable([["Season", (s) => s], ["Players", (s) => info.seasons[s].players, true],
-        ["In state", (s) => (info.state ? pct(info.seasons[s].in_state, info.seasons[s].located) : "—"), true],
-        ["International", (s) => pct(info.seasons[s].international, info.seasons[s].located), true]], seasons),
-      h("p", { class: "takeaway" }, "Percentages are of players whose hometown could be placed.")));
+        ["In state", (s) => (info.state && enough(info.seasons[s]) ? pct(info.seasons[s].in_state, info.seasons[s].located) : "—"), true],
+        ["International", (s) => (enough(info.seasons[s]) ? pct(info.seasons[s].international, info.seasons[s].located) : "—"), true]], seasons),
+      h("p", { class: "takeaway" }, "Percentages are of players whose hometown could be placed. A dash means too few could be.")));
 }
 
 async function player([id]) {

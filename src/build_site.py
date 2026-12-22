@@ -37,6 +37,8 @@ SEASON_NOTES = [
 ]
 # The NCAA directory gives these two programs a water polo league.
 NOT_FIELD_HOCKEY = re.compile("water polo", re.I)
+# States for programs that are no longer in the directory.
+FORMER_PROGRAM_STATES = {"30136": "MO"}  # Lindenwood
 
 
 def slug(name: str) -> str:
@@ -119,6 +121,8 @@ def build(root: Path = REPO_ROOT) -> dict[str, object]:
     seasons = load_seasons(root)
     names = list(seasons)
     directory_season, directory = load_directory(root)
+    for team_id, state in FORMER_PROGRAM_STATES.items():
+        directory.setdefault(team_id, {"state": state})
 
     # One display name per school; the directory's newest name wins.
     team_name: dict[str, str] = {}

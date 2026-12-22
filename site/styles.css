@@ -183,6 +183,8 @@ a.entry-card:hover { text-decoration: none; border-color: var(--accent); }
 .stats div { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 12px 18px; }
 .stats dt { color: var(--muted); font-size: 12px; }
 .stats dd { margin: 0; font-size: 22px; font-weight: 600; }
+.stats .stat-note { color: var(--muted); font-size: 12px; font-weight: 400; }
+.stats-team { grid-template-columns: repeat(2, 1fr); }
 
 /* ---------- Roster explorer / tables ---------- */
 
