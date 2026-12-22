@@ -4,6 +4,7 @@ import json
 import pytest
 
 import backfill_profile_details as backfill
+import roster_corrections
 import roster_publication as publication
 
 
@@ -400,3 +401,23 @@ def test_current_season_requires_division_but_legacy_manifest_allows_blank(tmp_p
     with pytest.raises(publication.PublicationError, match="division must"):
         runner.run(normalize_only=True)
     runner.close()
+
+
+def test_backfilled_values_are_published_for_a_corrected_player(
+        tmp_path, corrections_dir, monkeypatch):
+    config, players, manifest, cache_path = setup_season(tmp_path)
+    entry = dict.fromkeys(roster_corrections.LOG_COLUMNS, "")
+    entry.update(season="2026", ncaa_id="1", name="Missing", jersey="1",
+                 column="name", old_value="Missing", new_value="Found", action="set")
+    corrections_dir.mkdir()
+    roster_corrections.log_path("2026").write_text(roster_corrections.format_log([entry]))
+
+    runner = make_runner(monkeypatch, tmp_path, manifest, RecordingFetcher())
+    runner.run()
+    runner.close()
+
+    published = read_json(tmp_path / "json" / "rosters_fhockey_2026.json")[0]
+    assert (published["name"], published["high_school"]) == ("Found", "Penncrest")
+    assert read_json(cache_path)["players"][0]["name"] == "Missing"
+    snapshot = publication.load_snapshot(tmp_path, "2026", [config])
+    assert publication.validate_profile_report(tmp_path, snapshot, required=True) == []

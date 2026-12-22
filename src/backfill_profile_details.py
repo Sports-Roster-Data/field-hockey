@@ -273,6 +273,8 @@ class ProfileBackfiller:
                 atomic_json_dump(path, cache)
             self._write_report(baseline, caches, results)
 
+        # Corrected players are copies, so reload to publish the values just filled.
+        self._load_caches()
         publish_snapshot(
             self.raw_dir, self.snapshot, historical=self.historical,
             exceptions=coverage_exceptions, allow_partial=allow_partial,

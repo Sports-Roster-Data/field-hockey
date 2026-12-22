@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Validate per-team roster caches and publish derived season artifacts.
 
-Per-team caches are the canonical dataset. Aggregate JSON/CSV and reports are
-always derived from a complete expected-team manifest, never from a subset of
-teams selected for a particular scrape.
+Per-team caches are the canonical scraped dataset. Aggregate JSON/CSV and
+reports are always derived from a complete expected-team manifest, never from a
+subset of teams selected for a particular scrape, with the season's manual
+corrections (see ``roster_corrections``) applied on top.
 """
 
 from __future__ import annotations
@@ -17,11 +18,13 @@ import re
 import shutil
 import tempfile
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 from urllib.parse import urlsplit, urlunsplit
+
+import roster_corrections
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 VALID_DIVISIONS = {"D1", "D2", "D3"}
@@ -52,6 +55,10 @@ class Snapshot:
     players: list[dict[str, Any]]
     zero_teams: list[dict[str, Any]]
     failed_teams: list[dict[str, Any]]
+    # ``players`` has corrections applied; these are the same players as scraped.
+    scraped_players: list[dict[str, Any]] = field(default_factory=list)
+    corrections: list[dict[str, str]] = field(default_factory=list)
+    correction_report: dict[str, list[dict[str, str]]] = field(default_factory=dict)
 
 
 def utc_now() -> str:
@@ -215,9 +222,22 @@ def load_snapshot(
     season: str | int,
     teams: Sequence[dict[str, Any]],
     historical: bool = False,
+    corrections: Sequence[dict[str, str]] | None = None,
 ) -> Snapshot:
+    """Load a season's caches and apply its corrections.
+
+    ``corrections`` defaults to the season's committed log; pass a list to use
+    those entries instead.
+    """
     season = normalize_season(season)
     problems: list[str] = []
+    if corrections is None:
+        try:
+            corrections = roster_corrections.read_log(
+                roster_corrections.log_path(season), season
+            )
+        except roster_corrections.CorrectionError as error:
+            raise PublicationError([str(error)]) from error
     caches: list[dict[str, Any]] = []
     players: list[dict[str, Any]] = []
     zero_teams: list[dict[str, Any]] = []
@@ -292,7 +312,11 @@ def load_snapshot(
 
     if problems:
         raise PublicationError(problems)
-    return Snapshot(season, list(teams), caches, players, zero_teams, failed_teams)
+    corrected, _, report = roster_corrections.apply_corrections(players, corrections)
+    return Snapshot(
+        season, list(teams), caches, corrected, zero_teams, failed_teams,
+        scraped_players=players, corrections=list(corrections), correction_report=report,
+    )
 
 
 def load_exceptions(
@@ -436,6 +460,10 @@ def assess_snapshot(
         "coverage_exceptions": [exceptions[ncaa_id] for ncaa_id in sorted(exceptions)],
         "validation_problems": problems,
     }
+    if snapshot.corrections:
+        coverage["corrections"] = {
+            "changes": len(snapshot.corrections), **snapshot.correction_report,
+        }
     return coverage, problems
 
 
@@ -537,6 +565,8 @@ def validate_profile_report(
     snapshot: Snapshot,
     required: bool = False,
 ) -> list[str]:
+    # The backfiller works on the caches, so its report describes scraped players.
+    players = snapshot.scraped_players
     path = Path(raw_dir) / "reports" / f"profile_enrichment_fhockey_{snapshot.season}.json"
     if not path.exists():
         return [f"missing profile enrichment report: {path}"] if required else []
@@ -548,18 +578,18 @@ def validate_profile_report(
         return [f"unreadable profile enrichment report: {error}"]
     if str(report.get("season")) != snapshot.season:
         problems.append("profile report season does not match")
-    if report.get("player_count") != len(snapshot.players):
+    if report.get("player_count") != len(players):
         problems.append("profile report player_count does not match caches")
     if not report.get("generated_at"):
         problems.append("profile report lacks generated_at")
     results = report.get("player_results")
-    if not isinstance(results, dict) or len(results) != len(snapshot.players):
+    if not isinstance(results, dict) or len(results) != len(players):
         problems.append("profile report player_results do not cover every player")
         results = results if isinstance(results, dict) else {}
     unstable = [key for key in results if ":url:" not in key and ":digest:" not in key]
     if unstable:
         problems.append(f"profile report has {len(unstable)} legacy/unstable identity key(s)")
-    expected_keys = {player_report_key(player["ncaa_id"], player) for player in snapshot.players}
+    expected_keys = {player_report_key(player["ncaa_id"], player) for player in players}
     if set(results) != expected_keys:
         problems.append("profile report player identities do not match current caches")
     summary = report.get("summary") or {}
@@ -574,7 +604,7 @@ def validate_profile_report(
         if summary.get(state, 0) != record_states[state]:
             problems.append(f"profile summary and records disagree for {state}")
     expected_missing = {
-        field: sum(not (player.get(field) or "").strip() for player in snapshot.players)
+        field: sum(not (player.get(field) or "").strip() for player in players)
         for field in ("hometown", "high_school", "previous_school")
     }
     if report.get("after_missing") != expected_missing:

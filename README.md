@@ -332,6 +332,44 @@ profile links redirect to a player's latest season. Blank `hometown`,
 `high_school` and `previous_school` values may be filled from the same player's
 other seasons at the same school.
 
+## Correcting rosters
+
+Fix individual errors in a small browser editor, not in the season CSV or JSON:
+those files are regenerated, so changes made to them directly are lost.
+
+```bash
+uv run editor/app.py
+```
+
+Then open http://127.0.0.1:5051 and pick a season.
+
+- **Edit cells:** click a cell, change it, then use **Save edits**. All pending
+  edits are saved together as one batch.
+- **Bulk set filtered:** set one column to the same value for every player
+  matching the current filters.
+- **Delete selected:** remove rows that aren't players. The editor can't add
+  players; those have to come from a roster page.
+- **Undo:** reverse any batch from the side panel.
+
+Column filters match text; `=` finds blank cells, `!` finds filled ones, and
+`=text` matches the whole value. The arrow beside a player opens their page on
+the school's site. Corrected cells are green and unsaved ones yellow. School,
+division and NCAA ID come from the team manifests and can't be edited here.
+
+Every batch needs a note and is recorded in `corrections/corrections_<season>.csv`,
+one row per change with its old and new values. Saving also rebuilds that
+season's CSV, JSON and reports, so commit the log and the rebuilt files
+together. The caches in `data/raw/teams` stay as scraped. Scraping, backfilling,
+rebuilding, validating and promoting all apply the log, so corrections survive a
+re-scrape. A staging directory needs a `rebuild` to pick up corrections made
+since it was last published.
+
+Players are matched by their scraped NCAA ID, name and jersey. If a later scrape
+changes those, the correction is not applied and is listed under
+`corrections.unmatched` in the season's coverage report and at the top of the
+editor. If the scraped value itself has changed since the edit, the correction
+still applies but is listed under `stale` for review.
+
 ## Testing
 
 ```bash
@@ -344,7 +382,8 @@ covers each modern layout (list, card variants, `s-person-card`) and staff
 filtering; `test_prestosports.py` covers semantic PrestoSports rows;
 `test_season_url.py` covers direct URLs, academic-year labels, wrong-season
 fallbacks, and mixed divisions; `test_publication.py` covers cache/aggregate
-parity, promotion safety, and coverage exceptions; and `test_discover_teams.py`
+parity, promotion safety, and coverage exceptions; `test_editor.py` covers
+manual corrections and the editor's API; and `test_discover_teams.py`
 covers offline source snapshots and roster-link resolution. A browser test
 renders a local fixture page through Playwright (skipped automatically if
 Chromium is unavailable).

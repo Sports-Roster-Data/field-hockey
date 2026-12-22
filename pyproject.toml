@@ -16,6 +16,12 @@ dependencies = [
 dev = [
     "pytest>=7.0",
 ]
+editor = [
+    "flask>=3.0",
+]
+
+[tool.uv]
+default-groups = ["dev", "editor"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
