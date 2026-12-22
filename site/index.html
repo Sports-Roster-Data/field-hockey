@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Field Hockey Rosters — Sports Roster Data</title>
+<meta name="description" content="NCAA field hockey rosters for Divisions I, II and III since 2021. Search players, browse teams, and see where players come from.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏑</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabulator/6.3.1/css/tabulator_simple.min.css" integrity="sha384-V4N7xA98XpwXEziukVT23ibnUCmr8LbIxUQpT4PSUD3yp1TgQyMvrAAelVOuO0C0" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-row wrap">
+    <a class="brand" href="#/">
+      <span class="brand-name">College Field Hockey Rosters</span>
+      <span class="brand-sub">Sports Roster Data · University of Maryland</span>
+    </a>
+    <div class="search-box">
+      <input id="global-search" type="search" placeholder="Search players by name…" autocomplete="off"
+             role="combobox" aria-expanded="false" aria-controls="search-results"
+             aria-autocomplete="list" aria-label="Search players across all seasons">
+      <ul id="search-results" class="search-results" role="listbox" aria-label="Matching players" hidden></ul>
+    </div>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#/roster" data-nav="roster">Roster</a>
+      <a href="#/teams" data-nav="teams">Teams</a>
+      <a href="#/geography" data-nav="geography">Geography</a>
+      <a href="#/trends" data-nav="trends">Trends</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="wrap" tabindex="-1"><p class="empty-note">Loading…</p></main>
+
+<template id="about">
+  <div class="page-head"><h1>About this data</h1></div>
+  <div class="card prose">
+    <h2>What this is</h2>
+    <p>Rosters for NCAA field hockey teams in Divisions I, II and III, collected from each school's athletics
+      site. There is one row per player per season. The collection code, the data and the source of this site are in the
+      <a href="https://github.com/Sports-Roster-Data/field-hockey">Sports-Roster-Data/field-hockey</a> repository.</p>
+    <p>Please credit the Sports Roster Data project at the University of Maryland.</p>
+  </div>
+  <div class="card prose">
+    <h2>Download the data</h2>
+    <ul class="dl-list" data-fill="downloads"></ul>
+    <p class="note">The <a href="#/roster">roster explorer</a> can also download any filtered view, including the
+      state and country columns added for this site.</p>
+  </div>
+  <div class="card prose">
+    <h2>What the columns mean</h2>
+    <dl>
+      <dt>team, division, ncaa_id</dt><dd>The school, its division that season, and its NCAA ID. School names can vary between seasons; the ID doesn't.</dd>
+      <dt>name, jersey, position, class, height</dt><dd>As listed on the roster. Schools use different class labels, such as "First-Year", "Fy." or "'28".</dd>
+      <dt>hometown, high_school, previous_school, major</dt><dd>As listed, and blank when the school doesn't publish them.</dd>
+      <dt>url</dt><dd>The player's page, or the roster page, on the school's site.</dd>
+      <dt>state, country</dt><dd>Added for this site by reading the hometown. They are blank when the hometown is ambiguous.</dd>
+      <dt>inches</dt><dd>Added for this site: height in inches.</dd>
+      <dt>conference</dt><dd>Added for this site from the NCAA directory, for the <span data-fill="directory-season"></span> season only.</dd>
+    </dl>
+  </div>
+  <div class="card prose">
+    <h2>Known limitations</h2>
+    <ul>
+      <li><strong>Player pages stay within one school.</strong> Seasons are joined when the school and the name match. The data has
+        no player ID, so a transfer has a separate page at each school, and so does a player whose listed name changed.
+        Player pages point out the same name at other schools, which may or may not be the same person.</li>
+      <li data-fill="notes"></li>
+      <li><strong>Some high schools are colleges.</strong> A few rosters mix up the high school and previous school fields.</li>
+      <li><strong>Missing rosters.</strong> These could not be retrieved:<ul data-fill="gaps"></ul></li>
+    </ul>
+    <p>Found a mistake? <a href="https://github.com/Sports-Roster-Data/field-hockey/issues">Open an issue</a>.</p>
+  </div>
+</template>
+
+<footer class="site-footer"><div class="wrap">
+  <span>Data: <a href="https://github.com/Sports-Roster-Data/field-hockey">Sports Roster Data</a></span>
+  <span>· <a href="https://github.com/Sports-Roster-Data/field-hockey/blob/main/LICENSE">MIT License</a></span>
+  <span>· <a href="https://github.com/Sports-Roster-Data/field-hockey/issues">Report a problem</a></span>
+  <span id="updated"></span>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.1.0/echarts.min.js" integrity="sha384-C2iskrW/uPW46KzOjrvJIQo4YkV8lkD+QS0CrDN18IIPIpT/g2USu8bTP3nvmIAD" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tabulator/6.3.1/js/tabulator.min.js" integrity="sha384-SKSq3cuuVWdfrjtLz9wNlqE0bMc903yMS5zGnFtwvfddplgxa1hywtiLyw1CbSHO" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>

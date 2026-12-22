@@ -279,12 +279,16 @@ class FieldExtractors:
         # Clean the text
         text = text.strip()
 
+        # "ST" is a striker only on its own; elsewhere it is usually "St."
+        if text.upper() == 'ST':
+            return 'F'
+
         # Look for abbreviated position patterns
         position_match = re.search(
             r'\b(GK|G|GOALKEEPER|GOALIE|'  # Goalkeeper variations
             r'D|DEF|DEFENSE|DEFENDER|B|BACK|'  # Defense/Back variations
             r'M|MF|MID|MIDFIELDER|MIDFIELD|'  # Midfielder variations
-            r'F|FW|FOR|FORWARD|A|ATT|ATTACK|ATTACKER|O|OFFENSE)\b',
+            r'F|FW|FWD|FOR|FORWARD|STRIKER|A|ATT|ATTACK|ATTACKER|O|OFFENSE)\b',
             text,
             re.IGNORECASE
         )
@@ -302,7 +306,7 @@ class FieldExtractors:
             elif pos in ('MID', 'MF', 'MIDFIELDER', 'MIDFIELD'):
                 return 'M'
             # Forward/Attack
-            elif pos in ('FOR', 'FW', 'F', 'FORWARD', 'A', 'ATT', 'ATTACK', 'ATTACKER', 'O', 'OFFENSE'):
+            elif pos in ('FOR', 'FW', 'FWD', 'F', 'FORWARD', 'STRIKER', 'A', 'ATT', 'ATTACK', 'ATTACKER', 'O', 'OFFENSE'):
                 return 'F'
             # Return as-is if it's one of the standard forms
             return pos

@@ -29,7 +29,7 @@
       "high_school": "Clarkstown South",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/shannon-roberts/16784",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -45,7 +45,7 @@
       "high_school": "Delcastle Tech.",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/lauren-deibert/16775",
-      "class": "",
+      "class": "Junior",
       "ncaa_id": 1254
     },
     {
@@ -54,14 +54,14 @@
       "division": "D3",
       "name": "Natalia Thomas",
       "jersey": "2",
-      "position": "D",
+      "position": "D/M",
       "height": "5-4",
       "major": "",
       "hometown": "Phoenixville, Pa.",
       "high_school": "Phoenixville",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/natalia-thomas/16790",
-      "class": "",
+      "class": "Junior",
       "ncaa_id": 1254
     },
     {
@@ -70,14 +70,14 @@
       "division": "D3",
       "name": "Leany Santana",
       "jersey": "3",
-      "position": "F",
+      "position": "F/M/D",
       "height": "5-5",
       "major": "",
       "hometown": "Greenville, Del.",
       "high_school": "Delcastle Tech.",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/leany-santana/16785",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -93,7 +93,7 @@
       "high_school": "St. Georges Tech",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/natalie-hackett/16777",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -109,7 +109,7 @@
       "high_school": "Archbishop Ryan",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/mikayla-steger/16789",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -125,7 +125,7 @@
       "high_school": "Cumberland Regional",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/cadence-conti/16774",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -134,14 +134,14 @@
       "division": "D3",
       "name": "Grace Smeltzer",
       "jersey": "9",
-      "position": "D",
+      "position": "D/M",
       "height": "5-6",
       "major": "",
       "hometown": "Clayton, Del.",
       "high_school": "Smyrna",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/grace-smeltzer/16795",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -157,7 +157,7 @@
       "high_school": "Charles W. Baker",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/erin-gee/16776",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -173,7 +173,7 @@
       "high_school": "Phoenixville",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/gabriella-cappelli/16772",
-      "class": "",
+      "class": "Junior",
       "ncaa_id": 1254
     },
     {
@@ -189,7 +189,7 @@
       "high_school": "Millville",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/jade-mcdowell/16798",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -205,7 +205,7 @@
       "high_school": "Caesar Rodney",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/jamie-reed/16781",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -221,7 +221,7 @@
       "high_school": "Smyrna",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/lexi-hutchison/16796",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -237,7 +237,7 @@
       "high_school": "Washington Twp.",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/meghan-sheldrick/16786",
-      "class": "",
+      "class": "Junior",
       "ncaa_id": 1254
     },
     {
@@ -253,7 +253,7 @@
       "high_school": "John Dickinson",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/jess-silver/16787",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -269,7 +269,7 @@
       "high_school": "Camden Catholic",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/jacki-connolly/16773",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -278,14 +278,14 @@
       "division": "D3",
       "name": "Ayla Mergen",
       "jersey": "19",
-      "position": "F",
+      "position": "F/M",
       "height": "5-0",
       "major": "",
       "hometown": "Bryn Athyn, Pa.",
       "high_school": "Academy of the New Church",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/ayla-mergen/16779",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -294,14 +294,14 @@
       "division": "D3",
       "name": "Ashley Bach",
       "jersey": "20",
-      "position": "F",
+      "position": "F/M",
       "height": "5-6",
       "major": "",
       "hometown": "Haddon Heights, N.J.",
       "high_school": "Haddon Heights",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/ashley-bach/16770",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -317,7 +317,7 @@
       "high_school": "Clarkstown South",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/hope-roberts/16783",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -333,7 +333,7 @@
       "high_school": "Upper Darby",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/casey-mcgee/16778",
-      "class": "",
+      "class": "Junior",
       "ncaa_id": 1254
     },
     {
@@ -349,7 +349,7 @@
       "high_school": "Saint Joseph's Academy",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/brogan-heilig/16797",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -365,7 +365,7 @@
       "high_school": "Burlington Township",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/natalie-zoffer/16791",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -381,7 +381,7 @@
       "high_school": "Ocean City",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/taylor-vaugh/16800",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -390,14 +390,14 @@
       "division": "D3",
       "name": "Julia Cavanaugh",
       "jersey": "26",
-      "position": "D",
+      "position": "D/M",
       "height": "4-11",
       "major": "",
       "hometown": "Toms River, N.J.",
       "high_school": "Toms River South",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/julia-cavanaugh/16793",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -406,14 +406,14 @@
       "division": "D3",
       "name": "Angie Ricci",
       "jersey": "27",
-      "position": "F",
+      "position": "F/M",
       "height": "5-0",
       "major": "",
       "hometown": "Medford, N.J.",
       "high_school": "Shawnee",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/angie-ricci/16794",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -422,14 +422,14 @@
       "division": "D3",
       "name": "Gracie Mease",
       "jersey": "28",
-      "position": "F",
+      "position": "F/M",
       "height": "5-4",
       "major": "",
       "hometown": "Pennsville, N.J.",
       "high_school": "Pennsville Memorial",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/gracie-mease/16792",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     },
     {
@@ -438,14 +438,14 @@
       "division": "D3",
       "name": "Lauren Brown",
       "jersey": "29",
-      "position": "D",
+      "position": "D/M",
       "height": "5-4",
       "major": "",
       "hometown": "Cinnaminson, N.J.",
       "high_school": "Cinnaminson",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/lauren-brown/16771",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -461,7 +461,7 @@
       "high_school": "Northern Burlington",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/ariel-sprague/16788",
-      "class": "",
+      "class": "Senior",
       "ncaa_id": 1254
     },
     {
@@ -477,7 +477,7 @@
       "high_school": "The Catholic School of Baltimore",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/rachel-roane/16782",
-      "class": "",
+      "class": "Sophomore",
       "ncaa_id": 1254
     },
     {
@@ -493,7 +493,7 @@
       "high_school": "Timber Creek",
       "previous_school": "",
       "url": "https://www.neumannathletics.com/sports/field-hockey/roster/ly-airrah-sanders/16799",
-      "class": "",
+      "class": "Freshman",
       "ncaa_id": 1254
     }
   ]

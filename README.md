@@ -332,6 +332,13 @@ profile links redirect to a player's latest season. Blank `hometown`,
 `high_school` and `previous_school` values may be filled from the same player's
 other seasons at the same school.
 
+Some sites list high schools under a "previous school" heading. In the 2021-2025
+caches those values were moved to `high_school` when another season, the school's
+own wording, or a whole roster listed that way showed they were high schools.
+Colleges, clubs and names that could be either stayed in `previous_school`.
+Re-scraping a past season with `--refresh` would bring the original placement
+back, so compare before replacing those caches.
+
 ## Correcting rosters
 
 Fix individual errors in a small browser editor, not in the season CSV or JSON:
@@ -370,6 +377,41 @@ changes those, the correction is not applied and is listed under
 editor. If the scraped value itself has changed since the edit, the correction
 still applies but is listed under `stale` for review.
 
+## Public site
+
+`site/` is a GitHub Pages site for browsing the published rosters: a filterable
+roster explorer with CSV downloads, team and player pages, name search, and
+geography and trend charts. It is plain HTML, CSS and JavaScript with no build
+tools.
+
+To preview it, build the data files and serve the folder:
+
+```bash
+uv run src/build_site.py
+```
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
+
+Then open http://127.0.0.1:8000.
+
+`src/build_site.py` reads the season CSVs, so manual corrections are included.
+It writes `site/data/`, which is not committed (except the map shapes in
+`us-states.json`). The CSVs stay as published; the state and country (from
+`src/hometowns.py`), height in inches and broad class and position groups are
+worked out for the site only. States and conferences for schools come from the
+saved NCAA directory in `data/sources/`.
+
+`.github/workflows/pages.yml` rebuilds and deploys the site when the site, its
+builder or the published data changes on `main`. It needs a one-time setting in
+the repository: Settings → Pages → Source: **GitHub Actions**. New seasons
+appear without code changes.
+
+There is no player ID that follows a player between schools, so a player page
+covers one school and lists the same name elsewhere as a possible match.
+`SEASON_NOTES` in the builder holds the data caveats shown on the About page.
+
 ## Testing
 
 ```bash
@@ -383,7 +425,8 @@ filtering; `test_prestosports.py` covers semantic PrestoSports rows;
 `test_season_url.py` covers direct URLs, academic-year labels, wrong-season
 fallbacks, and mixed divisions; `test_publication.py` covers cache/aggregate
 parity, promotion safety, and coverage exceptions; `test_editor.py` covers
-manual corrections and the editor's API; and `test_discover_teams.py`
+manual corrections and the editor's API; `test_build_site.py` covers the public
+site's data; and `test_discover_teams.py`
 covers offline source snapshots and roster-link resolution. A browser test
 renders a local fixture page through Playwright (skipped automatically if
 Chromium is unavailable).

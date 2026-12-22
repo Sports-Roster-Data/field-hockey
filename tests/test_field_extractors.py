@@ -33,6 +33,10 @@ def test_extract_jersey_number(text, expected):
     ("M", "M"), ("Midfielder", "M"),
     ("F", "F"), ("Forward", "F"), ("Attack", "F"),
     ("", ""),
+    ("Fwd", "F"),
+    ("STRIKER", "F"),
+    ("ST", "F"),
+    ("St. Louis", ""),
 ])
 def test_extract_position(text, expected):
     assert FE.extract_position(text) == expected

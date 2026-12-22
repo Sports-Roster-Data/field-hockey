@@ -155,8 +155,9 @@ venv.bak/
 # Rope project settings
 .ropeproject
 
-# mkdocs documentation
-/site
+# Public site data, rebuilt by src/build_site.py on every deploy
+/site/data/*
+!/site/data/us-states.json
 
 # mypy
 .mypy_cache/
