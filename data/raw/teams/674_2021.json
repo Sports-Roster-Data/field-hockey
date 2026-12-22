@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2021",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:04:01.731591+00:00",
+  "requested_url": "https://gostanford.com/sports/field-hockey/roster/2021",
+  "source_url": "https://gostanford.com/sports/field-hockey/roster/season/2021",
+  "roster_url": "https://gostanford.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "table",
   "team": "Stanford",
   "ncaa_id": 674,
   "url": "https://gostanford.com/sports/field-hockey",
@@ -9,7 +19,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Liz Heckard",
       "jersey": "3",
       "position": "D",
@@ -25,7 +35,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Megan Frost",
       "jersey": "4",
       "position": "M",
@@ -41,7 +51,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Fenella Scutt",
       "jersey": "5",
       "position": "M",
@@ -57,7 +67,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Lynn Vanderstichele",
       "jersey": "7",
       "position": "F",
@@ -73,7 +83,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Rose Winter",
       "jersey": "8",
       "position": "D",
@@ -89,7 +99,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Isabelle Pilson",
       "jersey": "9",
       "position": "M",
@@ -105,7 +115,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Haley Mossmer",
       "jersey": "12",
       "position": "F",
@@ -121,7 +131,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Lily Croddick",
       "jersey": "14",
       "position": "F",
@@ -137,7 +147,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Molly Redgrove",
       "jersey": "16",
       "position": "D",
@@ -153,7 +163,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Juli Porto",
       "jersey": "17",
       "position": "D",
@@ -169,7 +179,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Guden",
       "jersey": "21",
       "position": "M",
@@ -185,7 +195,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Cara Sambeth",
       "jersey": "24",
       "position": "D",
@@ -201,7 +211,7 @@
     {
       "team": "Stanford",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Reinhart",
       "jersey": "25",
       "position": "F",

@@ -253,6 +253,8 @@ class FieldExtractors:
         patterns = [
             r"(\d+['\′]\s*\d+[\"\″']{1,2}(?:\s*/\s*\d+\.\d+m)?)",  # 6'2" or 6'2" / 1.88m
             r"(\d+['\′]\s*\d+[\"\″']{1,2})",  # 6'2"
+            r"\b([4-7]['\′\’]\s*\d{1,2})\b",  # 6'2 (no closing inch mark)
+            r"^\s*([4-7]['\′])\s*$",  # 5' (whole feet)
             r"\b([4-7]-\d{1,2})\b",  # 6-2 (feet 4-7, avoids matching e.g. 2024-25)
             r"(\d+\.\d+m)",  # 1.88m
             r"Height:\s*([^\,\n]+)",  # Height: label format
@@ -323,6 +325,12 @@ class FieldExtractors:
         """Normalize academic year abbreviations to full forms"""
         if not year_text:
             return ''
+        # Some templates render the label inside the value ("Cl.: Sr"), and a
+        # position can land in the class column ("Pos.: D").
+        if re.match(r'\s*pos(?:ition)?\.?\s*:', year_text, re.IGNORECASE):
+            return ''
+        year_text = re.sub(r'^\s*(?:class|cl|year|yr)\.?\s*:\s*', '', year_text,
+                           flags=re.IGNORECASE)
 
         year_map = {
             'Fr': 'Freshman', 'Fr.': 'Freshman', 'FR': 'Freshman',
@@ -334,6 +342,13 @@ class FieldExtractors:
             'R-So': 'Redshirt Sophomore', 'R-So.': 'Redshirt Sophomore',
             'R-Jr': 'Redshirt Junior', 'R-Jr.': 'Redshirt Junior',
             'R-Sr': 'Redshirt Senior', 'R-Sr.': 'Redshirt Senior',
+            'Soph': 'Sophomore', 'Grad': 'Graduate',
+            'RFr': 'Redshirt Freshman', 'RS Fr': 'Redshirt Freshman',
+            'R-Fy': 'Redshirt Freshman', 'Redshirt First-Year': 'Redshirt Freshman',
+            'RSo': 'Redshirt Sophomore', 'RS So': 'Redshirt Sophomore',
+            'RJr': 'Redshirt Junior', 'RS Jr': 'Redshirt Junior',
+            'RSr': 'Redshirt Senior', 'RS Sr': 'Redshirt Senior',
+            'Fy': 'Freshman', 'Fy.': 'Freshman', 'First-Year': 'Freshman',
             '1st': 'Freshman', 'First': 'Freshman',
             '2nd': 'Sophomore', 'Second': 'Sophomore',
             '3rd': 'Junior', 'Third': 'Junior',
@@ -393,7 +408,8 @@ class FieldExtractors:
             return ('', '')
 
         # Look for patterns like "City, State / High School"
-        match = re.match(r'([^/]+?)\s*/\s*(.+)', hometown_text)
+        # (either side may be blank, e.g. "/" when a school lists neither)
+        match = re.match(r'\s*([^/]*?)\s*/\s*(.*)', hometown_text)
         if match:
             return (match.group(1).strip(), match.group(2).strip())
 
@@ -548,6 +564,23 @@ def parse_player_profile(html, store, audit: Optional[Dict[str, Any]] = None) ->
     fields, and a conservative biography-text fallback. `store` may be a Player
     or a CSV dict row. Returns True if any field was populated.
     """
+    is_dict = isinstance(store, dict)
+    class_key = 'class' if is_dict else 'year'
+    before = (store.get(class_key) if is_dict else getattr(store, class_key, '')) or ''
+    changed = _parse_profile_fields(html, store, audit)
+
+    # Old profile links redirect to the player's latest season, so a profile's
+    # class is never evidence for a past season: keep whatever the roster said.
+    season = str((store.get('season') if is_dict else getattr(store, 'season', '')) or '')
+    if season.isdigit() and int(season) < int(DEFAULT_SEASON):
+        if is_dict:
+            store[class_key] = before
+        else:
+            setattr(store, class_key, before)
+    return changed
+
+
+def _parse_profile_fields(html, store, audit: Optional[Dict[str, Any]] = None) -> bool:
     changed = False
 
     # 1. div.sidearm-roster-player-bio with label/value spans
@@ -697,6 +730,21 @@ class URLBuilder:
             # Fallback to default
             logger.warning(f"Unknown url_format '{url_format}', using default")
             return f"{base_url}/roster/{season}"
+
+    @staticmethod
+    def past_season_urls(url: str, season: str) -> List[str]:
+        """Season-specific roster URLs for a completed season, likeliest first.
+
+        ``url`` is a team's base or current roster URL. The bare current-season
+        roster is deliberately excluded: it can never be a past season.
+        """
+        academic = f'{season}-{(int(season) + 1) % 100:02d}'
+        url = url.split('?')[0].rstrip('/')
+        if re.search(r'/20\d{2}-\d{2}(?=/|$)', url):  # PrestoSports path
+            return [re.sub(r'/20\d{2}-\d{2}(?=/|$)', f'/{academic}', url)]
+        base = re.sub(r'/roster(?:/.*)?$', '', url)
+        return [f'{base}/roster/{season}', f'{base}/roster/{academic}',
+                f'{base}/roster/season/{season}', f'{base}/roster/season/{academic}']
 
     @staticmethod
     def extract_base_url(full_url: str) -> str:
@@ -860,7 +908,8 @@ class RequestsFetcher:
 # excluded: it matches stray page tables (nav/footer) in the initial HTML and
 # would let the wait return before a Vue/JS roster mounts.
 ROSTER_WAIT_SELECTOR = (
-    'li.sidearm-roster-player, li.roster-list-item, li.player-list-item, '
+    'li.sidearm-roster-player, li.sidearm-list-card-item, '
+    'li.roster-list-item, li.player-list-item, '
     '.roster-card-item, .s-person-card, table.sidearm-table'
 )
 PROFILE_WAIT_SELECTOR = (
@@ -1139,7 +1188,9 @@ class StandardScraper:
                 or '/sports/field-hockey' in base
                 or '/sports/fhockey' in base
             )
-            if resolved_url and not sidearm:
+            if int(season) < int(DEFAULT_SEASON):
+                candidates = URLBuilder.past_season_urls(resolved_url or base, season)
+            elif resolved_url and not sidearm:
                 candidates = [resolved_url]
             else:
                 candidates = [
@@ -1181,7 +1232,12 @@ class StandardScraper:
                     team, season, team.get('division', division), status, html,
                     entry['requested_url'], final_url,
                 )
-                entry['result'] = result
+                # A trailing 404 from a synthetic URL must not hide a more
+                # informative earlier outcome, such as an unparsed real page.
+                if entry['result'] is None or not (
+                    result.status == 'http_error' and result.detail == 'HTTP 404'
+                ):
+                    entry['result'] = result
                 retryable = result.status in {
                     'empty', 'unsupported', 'season_mismatch', 'season_unverified'
                 } or (result.status == 'http_error' and result.detail == 'HTTP 404')
@@ -1227,6 +1283,7 @@ class StandardScraper:
         season_qualified = (
             path.endswith(f'/roster/{season}')
             or path.endswith(f'/roster/season/{season}')
+            or path.endswith(f'/{season}-{next_year[-2:]}')
             or f'/{season}-{next_year}/' in path
             or f'/{season}-{next_year[-2:]}/' in path
             or bool(re.search(rf'[?&](?:season|year)={season}(?:&|$)', source_url))
@@ -1311,15 +1368,25 @@ class StandardScraper:
             name_cell = row.find('th', attrs={'data-field': 'first_name: :last_name'})
             if not number_cell or not name_cell:
                 continue
-            jersey = FieldExtractors.extract_jersey_number(cell_text(number_cell))
+            jersey = re.sub(r'\s*/\s*', '/', cell_text(number_cell))
+            # Keep dual numbers ("77/12") as listed, as the other layouts do.
+            if not re.fullmatch(r'\d{1,2}/\d{1,2}', jersey):
+                jersey = FieldExtractors.extract_jersey_number(jersey)
             profile = name_cell.find('a', href=re.compile(r'/bios/'))
             if not jersey or not profile:
                 continue
             name = FieldExtractors.clean_text(profile.get_text(' ', strip=True))
             if not name:
                 continue
-            hometown_text = cell_text(row.find(attrs={'data-field': 'hometown:/:highschool'}))
-            hometown, high_school = FieldExtractors.extract_hometown_parts(hometown_text)
+            hometown_cell = row.find(attrs={'data-field': re.compile(r'^hometown\b')})
+            hometown, high_school = FieldExtractors.extract_hometown_parts(cell_text(hometown_cell))
+            previous_school = cell_text(row.find(attrs={'data-field': 'college'}))
+            # A "Hometown/Previous School" column mixes high schools and transfers'
+            # colleges. A bare "... College" is often a secondary school abroad.
+            if (not previous_school and hometown_cell is not None
+                    and 'previous' in hometown_cell.get('data-label', '').lower()
+                    and re.search(r'^University of\b|\b(?:University|Community College)$', high_school)):
+                high_school, previous_school = '', high_school
             players.append(Player(
                 team_id=team_id,
                 team=team_name,
@@ -1339,7 +1406,7 @@ class StandardScraper:
                 major=cell_text(row.find(attrs={'data-field': 'major'})),
                 hometown=hometown,
                 high_school=high_school,
-                previous_school=cell_text(row.find(attrs={'data-field': 'college'})),
+                previous_school=previous_school,
                 url=urljoin(base_url.rstrip('/') + '/', profile.get('href', '')),
             ))
         return players
@@ -1443,13 +1510,23 @@ class StandardScraper:
                     continue
                 values = dict(zip(tail_labels, tail_cells))
                 jersey_cells = [cell for label, cell in zip(labels, row.find_all(['td', 'th']))
-                                if ('no.' in label or 'jersey' in label) and cell is not name_cell
+                                if ('no.' in label or 'jersey' in label or '#' in label
+                                    or label == 'number') and cell is not name_cell
                                 and re.fullmatch(r'\d{1,2}', cell_text(cell) or '')]
-                jersey = jersey_cells[0].get_text(' ', strip=True) if jersey_cells else ''
+                jersey = cell_text(jersey_cells[0]) if jersey_cells else ''
                 hometown_text = cell_text(next(
                     (cell for label, cell in values.items()
                      if 'hometown' in label or 'high school' in label), None))
                 hometown, high_school = FieldExtractors.extract_hometown_parts(hometown_text)
+                previous_school = cell_text(next(
+                    (cell for label, cell in values.items()
+                     if 'previous' in label and 'hometown' not in label), None))
+                # A combined "Hometown/Previous School" column lists a college for transfers.
+                if (not previous_school
+                        and any('hometown' in label and 'previous' in label for label in values)
+                        and re.search(r'^(?:University of|UMass)\b|\b(?:University|College)$',
+                                      high_school)):
+                    high_school, previous_school = '', high_school
                 players.append(Player(
                     team_id=team_id,
                     team=team_name,
@@ -1464,12 +1541,12 @@ class StandardScraper:
                         cell_text(values.get(next((label for label in values if 'ht.' in label or label.startswith('ht') or 'height' in label), ''), None))
                     ),
                     year=FieldExtractors.normalize_academic_year(
-                        cell_text(values.get(next((label for label in values if 'yr' in label or label.startswith('cl') or 'class' in label), ''), None))
+                        cell_text(values.get(next((label for label in values if 'yr' in label or 'year' in label or label.startswith('cl')), ''), None))
                     ),
-                    major=cell_text(values.get(next((label for label in values if 'major' in label), ''), None)),
+                    major=cell_text(values.get(next((label for label in values if 'major' in label), ''), None)).strip(' /'),
                     hometown=hometown,
                     high_school=high_school,
-                    previous_school=cell_text(values.get(next((label for label in values if 'previous' in label), ''), None)),
+                    previous_school=previous_school,
                     url=urljoin(base_url.rstrip('/') + '/', profile.get('href', '')),
                 ))
         return players
@@ -1487,6 +1564,7 @@ class StandardScraper:
             # Try each newer layout, then fall back to a generic table.
             for extractor in (self._extract_prestosports, self._extract_prestosports_player_cards,
                               self._extract_prestosports_header_table,
+                              self._extract_list_card_items,
                               self._extract_list_items, self._extract_player_list_items,
                               self._extract_card_items, self._extract_person_cards):
                 players = extractor(html, team_id, team_name, season, division, base_url)
@@ -1560,6 +1638,7 @@ class StandardScraper:
                     high_school=high_school,
                     url=profile_url,
                 )
+                self._apply_classic_fields(player, item)
 
                 players.append(player)
 
@@ -1568,6 +1647,38 @@ class StandardScraper:
                 continue
 
         return players
+
+    # Classic Sidearm templates name each bio field in its CSS class. Values are
+    # often repeated for mobile/desktop, so only the first nonblank one is used.
+    _CLASSIC_FIELDS = (
+        ('sidearm-roster-player-academic-year', 'Class'),
+        ('sidearm-roster-player-height', 'Height'),
+        ('sidearm-roster-player-hometown', 'Hometown'),
+        ('sidearm-roster-player-highschool', 'High School'),
+        ('sidearm-roster-player-previous-school', 'Previous School'),
+        ('sidearm-roster-player-major', 'Major'),
+        ('sidearm-roster-player-player-major', 'Major'),
+    )
+
+    @classmethod
+    def _apply_classic_fields(cls, player: Player, item) -> None:
+        """Fill still-empty fields from class-named classic Sidearm elements."""
+        for css_class, label in cls._CLASSIC_FIELDS:
+            for element in item.find_all(class_=css_class):
+                value = FieldExtractors.clean_text(element.get_text())
+                if value:
+                    FieldExtractors.apply_bio_field(player, label, value)
+                    break
+        if not player.position:
+            wrapper = item.find(class_='sidearm-roster-player-position')
+            element = item.find(class_='sidearm-roster-player-position-short') or wrapper and (
+                wrapper.find(class_='sidearm-roster-player-position-long-short')
+                or wrapper.find(class_='text-bold')
+            )
+            if element:
+                parts = [FieldExtractors.extract_position(part)
+                         for part in FieldExtractors.clean_text(element.get_text()).split('/')]
+                player.position = '/'.join(dict.fromkeys(part for part in parts if part))
 
     @staticmethod
     def _absolute_url(base_url: str, href: str) -> str:
@@ -1616,6 +1727,26 @@ class StandardScraper:
                 players.append(player)
             except Exception as e:
                 logger.warning(f"Error parsing list item in {team_name}: {e}")
+        return players
+
+    def _extract_list_card_items(self, html, team_id, team_name, season, division, base_url):
+        """Extract players from Sidearm's ``li.sidearm-list-card-item`` template."""
+        players = []
+        for item in html.find_all('li', class_='sidearm-list-card-item'):
+            link = item.find('a', class_='sidearm-roster-player-name', href=True)
+            jersey_elem = item.find(class_='sidearm-roster-player-jersey')
+            jersey = FieldExtractors.extract_jersey_number(
+                FieldExtractors.clean_text(jersey_elem.get_text())) if jersey_elem else ''
+            # Coaches/staff share this markup but carry no jersey number.
+            if not link or not jersey:
+                continue
+            player = Player(
+                team_id=team_id, team=team_name, season=season, division=division,
+                name=FieldExtractors.clean_text(link.get_text(' ')), jersey=jersey,
+                url=self._absolute_url(base_url, link['href']),
+            )
+            self._apply_classic_fields(player, item)
+            players.append(player)
         return players
 
     def _extract_player_list_items(self, html, team_id, team_name, season, division, base_url):
@@ -2000,7 +2131,9 @@ class RosterManager:
 
     def load_teams(self, csv_path: str) -> List[Dict]:
         """Load and validate teams, including their per-row division."""
-        teams = load_team_manifest(csv_path, require_division=self.season >= '2026')
+        teams = load_team_manifest(
+            csv_path, require_division=self.season >= '2026', season=self.season
+        )
         logger.info(f"Loaded {len(teams)} teams")
         return teams
 
@@ -2287,7 +2420,7 @@ Examples:
         try:
             manager.publish_season(
                 all_teams,
-                exceptions=load_exceptions(args.coverage_exceptions),
+                exceptions=load_exceptions(args.coverage_exceptions, season=args.season),
                 allow_partial=args.allow_partial,
             )
         except PublicationError as error:

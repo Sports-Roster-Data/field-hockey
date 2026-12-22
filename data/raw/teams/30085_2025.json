@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2025",
+  "division": "D3",
+  "fetched_at": "2026-12-21T23:17:57.246409+00:00",
+  "requested_url": "https://lbcchargers.com/sports/field-hockey/roster/2025",
+  "source_url": "https://lbcchargers.com/sports/field-hockey/roster/blessing-bowman/2169",
+  "roster_url": "https://lbcchargers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Lancaster Bible College",
+  "ncaa_id": 30085,
+  "url": "https://www.lbcchargers.com/sports/field-hockey",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

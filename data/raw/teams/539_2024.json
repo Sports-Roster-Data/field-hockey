@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2024",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:12:12.529755+00:00",
+  "requested_url": "https://goPSUsports.com/sports/field-hockey/roster/2024",
+  "source_url": "https://gopsusports.com/sports/field-hockey/roster/season/2024",
+  "roster_url": "https://goPSUsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "unknown",
   "team": "Penn St.",
   "ncaa_id": 539,
   "url": "https://gopsusports.com/sports/field-hockey",
@@ -9,7 +19,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Natalie Freeman",
       "jersey": "1",
       "position": "M/F",
@@ -25,7 +35,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Katelyn Strawser",
       "jersey": "2",
       "position": "F",
@@ -41,7 +51,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Gladieux",
       "jersey": "3",
       "position": "F",
@@ -57,7 +67,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Madison Tambroni",
       "jersey": "4",
       "position": "M",
@@ -73,7 +83,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Riley O'Donnell",
       "jersey": "5",
       "position": "M",
@@ -89,7 +99,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Kerry O'Donnell",
       "jersey": "6",
       "position": "M",
@@ -105,7 +115,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Julia Lamb",
       "jersey": "7",
       "position": "F/M",
@@ -121,7 +131,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Morgan Snyder",
       "jersey": "8",
       "position": "D",
@@ -137,7 +147,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Morgan McMenamin",
       "jersey": "9",
       "position": "F",
@@ -153,7 +163,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Julienne van Bekkum",
       "jersey": "10",
       "position": "D",
@@ -169,7 +179,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Madison Britton",
       "jersey": "11",
       "position": "M/D",
@@ -185,7 +195,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Carly Seal",
       "jersey": "12",
       "position": "M",
@@ -201,7 +211,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Aby Deverka",
       "jersey": "13",
       "position": "GK",
@@ -217,7 +227,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Delgado",
       "jersey": "14",
       "position": "GK",
@@ -233,7 +243,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Aubrey Semler",
       "jersey": "15",
       "position": "F",
@@ -249,7 +259,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Elise DeWan",
       "jersey": "16",
       "position": "D",
@@ -265,7 +275,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Ella Jennes",
       "jersey": "17",
       "position": "F/M",
@@ -281,7 +291,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Anouk Knuvers",
       "jersey": "20",
       "position": "D",
@@ -297,7 +307,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Emmy McCulley",
       "jersey": "22",
       "position": "F/M",
@@ -313,7 +323,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Gery Schnarrs",
       "jersey": "26",
       "position": "D",
@@ -329,7 +339,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Drew Taylor",
       "jersey": "27",
       "position": "F/M",
@@ -345,7 +355,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Schreckengaust",
       "jersey": "31",
       "position": "D",
@@ -361,7 +371,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Acosta",
       "jersey": "34",
       "position": "D",
@@ -377,7 +387,7 @@
     {
       "team": "Penn St.",
       "season": "2024",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Mannino",
       "jersey": "42",
       "position": "M",

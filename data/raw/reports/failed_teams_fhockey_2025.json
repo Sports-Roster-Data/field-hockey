@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "team": "Dominican University New York",
+    "ncaa_id": 8956,
+    "division": "D2",
+    "url": "https://www.chargerathletics.com/sports/fh/index",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://www.chargerathletics.com/sports/fh/2025-26/roster",
+    "platform": ""
+  },
+  {
+    "team": "Frostburg State University",
+    "ncaa_id": 243,
+    "division": "D2",
+    "url": "https://www.frostburgsports.com/sports/field-hockey",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
+    "platform": ""
+  },
+  {
+    "team": "Keystone College",
+    "ncaa_id": 30047,
+    "division": "D3",
+    "url": "https://www.gokcgiants.com/fh?path=fhockey",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://www.gokcgiants.com/sports/field-hockey/roster",
+    "platform": ""
+  },
+  {
+    "team": "Lancaster Bible College",
+    "ncaa_id": 30085,
+    "division": "D3",
+    "url": "https://www.lbcchargers.com/sports/field-hockey",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://lbcchargers.com/sports/field-hockey/roster/blessing-bowman/2169",
+    "platform": ""
+  }
+]

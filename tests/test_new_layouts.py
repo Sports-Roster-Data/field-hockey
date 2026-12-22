@@ -381,3 +381,23 @@ def test_person_card_layout_extraction():
     assert p.previous_school == "Severna Park"
     assert p.major == "Sociology"
     assert p.url == "https://example.com/sports/field-hockey/roster/ava-drexleramey/24414"
+
+
+def test_sidearm_list_card_template():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    html = """<ul id="sidearm-f-roster" class="sidearm-list-card-template-1">
+    <li class="sidearm-list-card-item"><span class="sidearm-roster-player-jersey"><span>1</span></span>
+      <a class="sidearm-roster-player-name" href="/sports/field-hockey/roster/jo-doe/9">
+        <span>Jo</span><span>Doe</span></a>
+      <div class="sidearm-roster-player-position-short">F/M</div>
+      <span class="sidearm-roster-player-academic-year">Jr.</span>
+      <span class="sidearm-roster-player-hometown">Massapequa, N.Y.</span>
+      <span class="sidearm-roster-player-highschool">Massapequa</span></li>
+    <li class="sidearm-list-card-item">
+      <a class="sidearm-roster-player-name" href="/coach/1">Coach</a></li></ul>"""
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2023", "D1", "https://a.edu/x")
+    assert [(p.name, p.jersey, p.position, p.year, p.hometown, p.high_school) for p in players] == [
+        ("Jo Doe", "1", "F/M", "Junior", "Massapequa, N.Y.", "Massapequa")]

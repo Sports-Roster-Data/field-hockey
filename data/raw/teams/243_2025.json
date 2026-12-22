@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2025",
+  "division": "D2",
+  "fetched_at": "2026-12-21T23:17:57.159791+00:00",
+  "requested_url": "https://frostburgsports.com/sports/field-hockey/roster/2025",
+  "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
+  "roster_url": "https://frostburgsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Frostburg State University",
+  "ncaa_id": 243,
+  "url": "https://www.frostburgsports.com/sports/field-hockey",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

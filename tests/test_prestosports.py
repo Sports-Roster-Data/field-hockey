@@ -160,3 +160,100 @@ def test_prestosports_academic_year_url_is_season_qualified():
     result = scraper._parse_roster_result(team, "2026", "D2", 200, html, url, url)
     assert result.status == "ok"
     assert result.season_verification == "url_only"
+
+
+def test_header_table_reads_hash_and_year_columns():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    html = """<table><tr><th scope="col">#</th><th scope="col">Name</th><th scope="col">Year</th>
+    <th scope="col">Position</th><th scope="col">Hometown/High School</th></tr>
+    <tr><td class="number"><span class="label">#:</span> 4</td>
+    <th scope="row"><a href="/sports/fh/2021-22/bios/doe_jo_1">Jo Doe</a></th>
+    <td><span class="label">Year:</span> Fy.</td><td><span class="label">Position:</span> GK</td>
+    <td><span class="label">Hometown/High School:</span> Amherst, Mass. / Amherst Regional</td></tr></table>"""
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2021", "D3", "https://a.edu/x")
+    assert [(p.name, p.jersey, p.year, p.position, p.hometown) for p in players] == [
+        ("Jo Doe", "4", "Freshman", "GK", "Amherst, Mass.")]
+
+
+def test_header_table_reads_spelled_out_headers():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    html = """<table><tr><th scope="col">Number</th><th scope="col">Name</th><th scope="col">Class</th>
+    <th scope="col">Height</th><th scope="col">Hometown/High School</th><th scope="col">Major/Minor</th></tr>
+    <tr><td><span class="label">Number:</span> 2</td>
+    <th scope="row"><a href="/sports/fh/2026-27/bios/doe_jo_1">Jo Doe</a></th>
+    <td><span class="label">Class:</span> First Year</td><td><span class="label">Height:</span> 5'2</td>
+    <td><span class="label">Hometown/High School:</span> Agawam, Mass. / Agawam</td>
+    <td><span class="label">Major/Minor:</span> Biology / </td></tr></table>"""
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2026", "D3", "https://a.edu/x")
+    assert [(p.jersey, p.year, p.height, p.major, p.hometown) for p in players] == [
+        ("2", "Freshman", "5'2", "Biology", "Agawam, Mass.")]
+
+
+def test_header_table_splits_combined_hometown_previous_school():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    row = """<tr><td><span class="label">No.:</span> {n}</td>
+    <th scope="row"><a href="/sports/fh/2026-27/bios/p_{n}">Player {n}</a></th>
+    <td><span class="label">Yr.:</span> Jr.</td>
+    <td><span class="label">Hometown/Previous School:</span> Canton, Conn. / {school}</td></tr>"""
+    schools = ["Canton High School", "Pace University", "University of New Hampshire",
+               "UMass Amherst", "Colby-Sawyer College"]
+    html = """<table><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Yr.</th>
+    <th scope="col">Hometown/Previous School</th></tr>""" + "".join(
+        row.format(n=n, school=school) for n, school in enumerate(schools, 1)) + "</table>"
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2026", "D3", "https://a.edu/x")
+    assert {p.hometown for p in players} == {"Canton, Conn."}
+    assert [(p.high_school, p.previous_school) for p in players] == [
+        ("Canton High School", "")] + [("", school) for school in schools[1:]]
+
+
+def test_data_field_rows_read_bare_hometown_and_whole_feet():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    html = """<table><tr><td data-field="number">2</td>
+    <th data-field="first_name: :last_name"><a href="/sports/fh/2025-26/bios/doe_jo_1">Jo Doe</a></th>
+    <td data-field="height"><span class="label">Ht.:</span> 5'</td>
+    <td data-field="year">Freshman</td>
+    <td data-field="hometown"><span class="label">Hometown:</span> Nashua, N.H.</td></tr></table>"""
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2025", "D3", "https://a.edu/x")
+    assert [(p.height, p.hometown, p.high_school) for p in players] == [("5'", "Nashua, N.H.", "")]
+
+
+def test_data_field_rows_split_previous_school_and_curly_height():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    row = """<tr><td data-field="number">{n}</td>
+    <th data-field="first_name: :last_name"><a href="/sports/fh/2023-24/bios/p{n}">Player {n}</a></th>
+    <td data-field="height">5\u20193</td>
+    <td data-field="hometown:/:custom2" data-label="Hometown/Previous School">Town, PA / {school}</td></tr>"""
+    schools = ["Wingate University", "Anne Arundel Community College", "Durban Girls' College", "York HS"]
+    html = "<table>" + "".join(row.format(n=i, school=s) for i, s in enumerate(schools, 1)) + "</table>"
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2023", "D2", "https://a.edu/x")
+    assert {p.height for p in players} == {"5\u20193"}
+    assert [(p.high_school, p.previous_school) for p in players] == [
+        ("", "Wingate University"), ("", "Anne Arundel Community College"),
+        ("Durban Girls' College", ""), ("York HS", "")]
+
+
+def test_data_field_rows_keep_players_with_dual_jersey_numbers():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    html = """<table><tr><td data-field="number">77 / 12</td>
+    <th data-field="first_name: :last_name"><a href="/sports/fh/2021-22/bios/doe_jo_1">Jo Doe</a></th>
+    <td data-field="position">GK/MF</td></tr></table>"""
+    players = StandardScraper(fetcher=object(), profiles_mode="never")._extract_players(
+        BeautifulSoup(html, "html.parser"), 1, "T", "2021", "D3", "https://a.edu/x")
+    assert [(p.jersey, p.name, p.position) for p in players] == [("77/12", "Jo Doe", "GK")]

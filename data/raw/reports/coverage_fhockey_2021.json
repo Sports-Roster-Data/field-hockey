@@ -1,41 +1,61 @@
 {
   "season": "2021",
-  "generated_at": "2026-11-06T01:04:35.793280+00:00",
-  "publication_status": "incomplete",
-  "expected_teams": 82,
-  "successful_teams": 79,
-  "player_count": 1872,
+  "generated_at": "2026-12-22T16:15:01.899085+00:00",
+  "publication_status": "partial",
+  "expected_teams": 269,
+  "successful_teams": 268,
+  "player_count": 6171,
   "divisions": {
-    "unassigned": {
-      "expected": 82,
+    "D1": {
+      "expected": 79,
       "successful": 79,
-      "empty": 3,
+      "empty": 0,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 1872
+      "players": 1922
+    },
+    "D2": {
+      "expected": 33,
+      "successful": 32,
+      "empty": 0,
+      "failed": 1,
+      "unsupported": 0,
+      "waived": 1,
+      "players": 797
+    },
+    "D3": {
+      "expected": 157,
+      "successful": 157,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 3452
     }
   },
   "uncovered_teams": [
     {
-      "team": "California",
-      "ncaa_id": 107,
-      "division": "",
-      "url": "https://calbears.com/sports/field-hockey"
-    },
-    {
-      "team": "Maine",
-      "ncaa_id": 380,
-      "division": "",
-      "url": "https://goblackbears.com/sports/field-hockey"
-    },
-    {
-      "team": "UConn",
-      "ncaa_id": 164,
-      "division": "",
-      "url": "https://uconnhuskies.com/sports/field-hockey"
+      "team": "Dominican University New York",
+      "ncaa_id": 8956,
+      "division": "D2",
+      "url": "https://www.chargerathletics.com/sports/fh/index",
+      "status": "http_error",
+      "error": "HTTP 202",
+      "source_url": "https://www.chargerathletics.com/sports/fh/2021-22/roster",
+      "platform": ""
     }
   ],
-  "coverage_exceptions": [],
+  "coverage_exceptions": [
+    {
+      "season": "2021",
+      "org_id": "8956",
+      "team": "Dominican University New York",
+      "reason": "Archived roster not available: site blocks automated access and no saved page could be obtained",
+      "attempted_url": "https://www.chargerathletics.com/sports/fh/2021-22/roster",
+      "review_date": "2026-12-22",
+      "latest_error": "HTTP 202"
+    }
+  ],
   "validation_problems": []
 }

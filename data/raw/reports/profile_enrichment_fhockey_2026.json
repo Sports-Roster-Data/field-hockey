@@ -1,21 +1,21 @@
 {
   "season": "2026",
-  "generated_at": "2026-11-06T06:52:35.840819+00:00",
+  "generated_at": "2026-12-22T02:55:35.204996+00:00",
   "target_fields": [
     "hometown",
     "high_school",
     "previous_school"
   ],
-  "player_count": 6402,
+  "player_count": 6415,
   "before_missing": {
     "hometown": 4640,
     "high_school": 5741,
     "previous_school": 5387
   },
   "after_missing": {
-    "hometown": 36,
-    "high_school": 2027,
-    "previous_school": 6274
+    "hometown": 37,
+    "high_school": 1991,
+    "previous_school": 6283
   },
   "deduplicated_school_fields": 0,
   "reclassified_high_schools": 362,
@@ -24,8 +24,9 @@
     "updated": 0,
     "no_values": 6292,
     "failed": 0,
-    "not_needed": 110,
-    "pending": 0
+    "not_needed": 54,
+    "pending": 0,
+    "not_fetched": 69
   },
   "player_results": {
     "23:url:https://aueagles.com/sports/field-hockey/roster/jordan-reicher/7452": {
@@ -29214,111 +29215,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "238:digest:c9de79ddefccb61f745513f7ba439e6b135edd25ee510811b420ceab24bbb687": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Reese Neale",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:f80eef229e5f0f117d9a1814994d72acf2e1b7b3115ad2587bc9a4897240fe75": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Amanda Stackpole",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:29cc9997b780aaf768fd39c9f213ce5500cca7a67c2e21fedc7b7d1155502b11": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Chloe Moynihan",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:4297e9310e8724e7a1172f44a22311c5e6ba1c91903e8c62bb73276f46ae964d": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Marina Cadena",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:86cfc911d3df4a99de8de37e42fc573e40e220c80006c8a865b7dd3dc8ced1ac": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Hannah Poklemba",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:67283a3f6be0a022e279c77b0258eaffe06637e2785087bfbb7014ae7192bceb": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Sydney Walters",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:c8946a90481024b321e245dc9b6d01c7b28237b9be4142ac58bb5bd69a39a5b2": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Mikayla Malmquist",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:a96e0748182de5e4694a0eada13b2a2cb3d9d19bbcabc578dc4e056938b401df": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Lily Wheeler",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:b201b7dcc70a6da49735d37b892f6273c60783b29dcc2a0368bafe48b4a51cb6": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Maddie Bailey",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:4d783bdd3639d3cc6edf6d073a74ed21b6198c5318d0ca47796072ddb85b8171": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Allie Harmuth",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:a356b3748fdf37ce661cc78831b31b0ec89b92049267e2b2b747a91d16f36348": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Allie Wurms",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:a8261eaf346e414ea68ace402df1ad09035d71d02d7bceef828858c08555e4e0": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Finley Hogan",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:c125112414c8dc9e62ec39681ff994137a3a24f74309f88166f97f94995f3c7f": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Jillian Meeker",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:723f2791cd4729d2bdb6b8f1d0b3e2a97acac96cba75128ca5a8be1e78f6076d": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Ashley Malmquist",
-      "url": "",
-      "status": "not_needed"
-    },
-    "238:digest:b3e0cab44039e67ff681b481467f6c3da0c422714cf76756fc1994d048883ba9": {
-      "team": "Framingham State University",
-      "ncaa_id": 238,
-      "name": "Name: Aubrey Jenkins",
-      "url": "",
-      "status": "not_needed"
-    },
     "239:url:https://godiplomats.com/sports/field-hockey/roster/maddie-kryzak/19510": {
       "team": "Franklin & Marshall College",
       "ncaa_id": 239,
@@ -39635,104 +39531,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "621:digest:d03d1b3b284563f480f2c58f63b1e510d17aa062ac6d1524fad4a78dc9c52eb0": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 1",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:0a38278e4518d1330fa51a57976142ac2a52ddb4dc804d358cb375ae94a13ea5": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 2",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:35ff7c32a731ccc1ab289a10e94edd48cbd77088ee9a040d75095b3e843ebe6e": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 4",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:621596dc7238fb49b662f4cda09ff51f85d0b33b1f4cf7a5c432194e9063af2c": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 6",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:5027e6fbf0b1f7f2707a59ff78d89f5ae0560d9af4b0ec3d33ca64df517f071b": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 7",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:6555472e86671f499816044f6b4f39ff6ce549b33fc759c1874d027503c13516": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 8",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:2d081ab89223e94cb4e1bfb6539012982eff6b0d68f7663b8b57aac1fe6efae5": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 9",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:77efdd84608f984960287244763ec76b08db3b106f2a3ad1eb20ec880e935108": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 10",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:638a07839579fd1b3901a57ad67f479e1cac8c20052f6d7939457b1591886a8a": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 11",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:08b81f3cfd129c6c3a8e63c8674fd444bd99325a7869169d7f9df1b72ea4b5e8": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 13",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:6d7b1443ed6ef11ac03bfd0a4942ebd3369ab0b6d4d9b73a496afcd333f1fc6a": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 14",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:c84a193c8276507d067c04966aec8e3ff13bed3ff520fd608855a321c0870167": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 17",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:cf7586167879a256dfa17896f2a2152376c7b5a5c50f5383fda7e7fe1df06e97": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 18",
-      "url": "",
-      "status": "not_needed"
-    },
-    "621:digest:0b0856d0f3c779f112d1241e04f06ac5952bbf3e0adf4c8944e0d6dd8e6d958c": {
-      "team": "Salem State University",
-      "ncaa_id": 621,
-      "name": "No.: 33",
-      "url": "",
-      "status": "not_needed"
-    },
     "622:url:https://suseagulls.com/sports/field-hockey/roster/maddie-castaneda/12280": {
       "team": "Salisbury University",
       "ncaa_id": 622,
@@ -46877,195 +46675,6 @@
       "status": "no_values",
       "filled_fields": []
     },
-    "8687:digest:f1b087e6079059ac284f3ff8959b7fe444bf0b8d9af19e0fcf0fef7a7e09b8a5": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 00",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:6dd41897d28882cec71a8767558ec6128e478453d879b6d070410e7e1ce3b1f5": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 2",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:e10ceaaaae0a74ebc70c292946e4071a1f9ea52afbca1379e56170cbab45f637": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 3",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:a8d20865dfaea7772be49c2a76be767914fcd967d52ebc8f77d85f2481ab4c72": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 4",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:952b8be8117ac09dd5f4a0e7be434498986c89371459eb665f8c62de11328cdc": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 5",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:ea28ddc02f9c5d0d06264242a231de8393a6bda710700f179da9cba332a55ce2": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 6",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:c07d493a131f2754ae99ad99b816548a1e469b203269ce6fdf4c293c7135db15": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 7",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:4821b147afe24803a6c090c271096f19dc6888008b1158000a9571bb8c96b539": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 8",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:9932aa1ea5efa2b9dcb7140b17bde0bf73a4800ff02778af18b92f1dcee9fe38": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 9",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:9f86d19792e1a7f0abf5106a13e3d370ea3d2a8af2d88011d6835b4e31b9aebe": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 10",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:7692dd6d2bd78402936193072b9a08fc560221066aded7913fb4fe0a82746ea2": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 11",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:526d0b2df19956c3cf48a46785fab7e8607a43431c5e0f61b230b691dfd45e5e": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 12",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:c09b02c766fed8a618f9754a43c359ca40525561d03287fc2c972b3fa204b699": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 14",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:cfef354b9817bcfc2226a3e39808aba7e21f0c51f9766652e7cc2ef6ef0f46ce": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 15",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:b0f5970551d358b4f706b53987998d778c1c228115d408fbead82cbe565ec8fe": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 16",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:1200ca45d7ef01af37c87a371d9962ddad0064e5cf44549686bebf4929588792": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 17",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:d372a15bf11d0eaf1081fbae59599e335aa84685ad2f41db60defc4e1e0e028d": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 18",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:be0788a87b7a5138a9b72a21612b35fb00e390bdb3d8f7c299ad37670f6f41b2": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 20",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:6fd5f041924f1dfa2860b79cc2828b9ca32149edd5c2f9511ffb320ed03535e1": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 21",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:1ee81544420cdb289376ccb54675718974e14764ba1fd8869f9b4c3b0413be95": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 22",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:d7595c0039640e36bba6d4cacbcc96d800491799bfef74ee532ef6e8b5464724": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 24",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:36622a678f61d306b203ad7d1cc31cf0c473c7f592cb11f61e63d7c560c03cac": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 25",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:e014e4c777149d3b2be5890e86005ff9d08cdd00e505bfc8b7cf3c0be5e9fa22": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 26",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:4a745836355ebd9a2a1591ca1e66c3517dbe9275993fb8eeaa3d384ba5401f31": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 28",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:bc9d0044fa00738003b72009ffe847f8ad1baf286d7efd70454e7a3b950063d6": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 55",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:1f00d5cd89d0e7472c856398840d50cec743e122809e74d8dca8e127428987d4": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 91",
-      "url": "",
-      "status": "not_needed"
-    },
-    "8687:digest:24c4ca09452c301d630d033a88d632b88d5817eef95b8760e8cf017240ef980e": {
-      "team": "University of Saint Joseph (CT)",
-      "ncaa_id": 8687,
-      "name": "No.: 99",
-      "url": "",
-      "status": "not_needed"
-    },
     "633:url:https://athletics.scranton.edu/sports/field-hockey/roster/ava-matthias/8105": {
       "team": "University of Scranton",
       "ncaa_id": 633,
@@ -51600,6 +51209,558 @@
       "name": "Marissa Brege",
       "url": "https://ycpspartans.com/sports/field-hockey/roster/marissa-brege/17993",
       "status": "no_values",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/taff_mimi_1sha": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Mimi Taff",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/taff_mimi_1sha",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/karas_sienna_h6vl": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Sienna Karas",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/karas_sienna_h6vl",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/barnes_ava_pd7q": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Ava Barnes",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/barnes_ava_pd7q",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/usher_madison_sn7l": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Madison Usher",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/usher_madison_sn7l",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/holmes_angelena_xgch": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Angelena Holmes",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/holmes_angelena_xgch",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/engewald_rebekha_9pkm": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Rebekha Engewald",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/engewald_rebekha_9pkm",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/harney_wrenn_nfr0": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Wrenn Harney",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/harney_wrenn_nfr0",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/bloom_charlotte_hi5e": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Charlotte Bloom",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/bloom_charlotte_hi5e",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/onunga_vivian_weol": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Vivian Onunga",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/onunga_vivian_weol",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/klose_baylee_nlgc": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Baylee Klose",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/klose_baylee_nlgc",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/otieno_laureen_lq9a": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Laureen Otieno",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/otieno_laureen_lq9a",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/west_camden_95fi": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Camden West",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/west_camden_95fi",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "1467:url:https://athletics.goucher.edu/sports/fh/2026-27/bios/bloom_katie_j5he": {
+      "team": "Goucher College",
+      "ncaa_id": 1467,
+      "name": "Katie Bloom",
+      "url": "https://athletics.goucher.edu/sports/fh/2026-27/bios/bloom_katie_j5he",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/demers_abby_aptx": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Abby Demers",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/demers_abby_aptx",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/gionfriddo_sarah_w995": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Sarah Gionfriddo",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/gionfriddo_sarah_w995",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/kociszewski_grace_9md7": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Grace Kociszewski",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/kociszewski_grace_9md7",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/schroeder_ella_sfiz": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Ella Schroeder",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/schroeder_ella_sfiz",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/kaminski_charlotte_id3w": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Charlotte Kaminski",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/kaminski_charlotte_id3w",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/budrewicz_lana_5i3b": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Alana Budrewicz",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/budrewicz_lana_5i3b",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/illingworth_myleigh_4w1l": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Myleigh Illingworth",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/illingworth_myleigh_4w1l",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/peters_ruth_7ufi": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Ruth Peters",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/peters_ruth_7ufi",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/drouin_katrina_et1p": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Katrina Drouin",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/drouin_katrina_et1p",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/meglio_juliana_zn6y": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Juliana Meglio",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/meglio_juliana_zn6y",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/papadopulos_alexa_u1z7": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Alexa Papadopulos",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/papadopulos_alexa_u1z7",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/ross_eryn_nca0": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Eryn Ross",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/ross_eryn_nca0",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/balzano_samantha_b6ac": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Samantha Balzano",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/balzano_samantha_b6ac",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/mendoza_villa_julianna_naqe": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Julianna Mendoza Villa",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/mendoza_villa_julianna_naqe",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/milligan_alyssa_jltk": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Alyssa Milligan",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/milligan_alyssa_jltk",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/borruso_gabriella_cacg": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Gabriella Borruso",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/borruso_gabriella_cacg",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/thibodeau_jacqueline_q0eo": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Jacqueline Thibodeau",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/thibodeau_jacqueline_q0eo",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/michaud_ella_2c56": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Ella Michaud",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/michaud_ella_2c56",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/sedwick_abigail_ucoj": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Abigail Sedwick",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/sedwick_abigail_ucoj",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/trudeau_kaitlin_3lud": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Kaitlin Trudeau",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/trudeau_kaitlin_3lud",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/maser_alexa_s4bm": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Alexa Maser",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/maser_alexa_s4bm",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/curtis_emily_mddx": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Emily Curtis",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/curtis_emily_mddx",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/coviello_marisa_8g7j": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Marisa Coviello",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/coviello_marisa_8g7j",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/mcmenimen_kristen_brm3": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Kristen McMenimen",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/mcmenimen_kristen_brm3",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/felix-hull_jaci_tewj": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Jaci Felix-Hull",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/felix-hull_jaci_tewj",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/jewell_keagan_6vly": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Keagan Jewell",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/jewell_keagan_6vly",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "8687:url:https://www.usjbluejays.com/sports/fh/2026-27/bios/lightcap_ava_qxfz": {
+      "team": "University of Saint Joseph (CT)",
+      "ncaa_id": 8687,
+      "name": "Ava Lightcap",
+      "url": "https://www.usjbluejays.com/sports/fh/2026-27/bios/lightcap_ava_qxfz",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/hapenny_hailey_89np": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Hailey Hapenny",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/hapenny_hailey_89np",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/kameese_sophia_yjur": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Sophia Kameese",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/kameese_sophia_yjur",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/talbot_mikayla_nlf3": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Mikayla Talbot",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/talbot_mikayla_nlf3",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/kinsman_sarah_muvq": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Sarah Kinsman",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/kinsman_sarah_muvq",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/ford_lexi_186q": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Lexi Ford",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/ford_lexi_186q",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/thomas_allison_htz1": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Allison Thomas",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/thomas_allison_htz1",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/tammaro_lindsey_cz31": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Lindsey Tammaro",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/tammaro_lindsey_cz31",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/smith_siobhan_m6oi": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Siobhan Smith",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/smith_siobhan_m6oi",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/morey_grace_s0sh": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Grace Morey",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/morey_grace_s0sh",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/o-connor_karley_kxir": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Karley O'Connor",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/o-connor_karley_kxir",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/breault_mady_aalp": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Mady Breault",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/breault_mady_aalp",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/schneider_emily_f0pd": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Emily Schneider",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/schneider_emily_f0pd",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/henderson_bree_c0wc": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Bree Henderson",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/henderson_bree_c0wc",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "621:url:https://salemstatevikings.com/sports/fh/2026-27/bios/mosley_izzy_nav4": {
+      "team": "Salem State University",
+      "ncaa_id": 621,
+      "name": "Izzy Mosley",
+      "url": "https://salemstatevikings.com/sports/fh/2026-27/bios/mosley_izzy_nav4",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/neale_reese_o0a1": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Reese Neale",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/neale_reese_o0a1",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/stackpole_amanda_dm8j": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Amanda Stackpole",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/stackpole_amanda_dm8j",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/moynihan_chloe_tp25": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Chloe Moynihan",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/moynihan_chloe_tp25",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/cadena_marina_mu9a": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Marina Cadena",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/cadena_marina_mu9a",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/poklemba_hannah_3m81": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Hannah Poklemba",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/poklemba_hannah_3m81",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/walters_sydney_bcm6": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Sydney Walters",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/walters_sydney_bcm6",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/malmquist_mikayla_b922": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Mikayla Malmquist",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/malmquist_mikayla_b922",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/wheeler_lily_dgql": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Lily Wheeler",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/wheeler_lily_dgql",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/bailey_maddie_3el5": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Maddie Bailey",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/bailey_maddie_3el5",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/harmuth_allison_cbga": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Allie Harmuth",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/harmuth_allison_cbga",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/wurms_allison_oj20": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Allie Wurms",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/wurms_allison_oj20",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/hogan_finley_en8n": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Finley Hogan",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/hogan_finley_en8n",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/meeker_jillian_7cow": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Jillian Meeker",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/meeker_jillian_7cow",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/malmquist_ashley_a3x9": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Ashley Malmquist",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/malmquist_ashley_a3x9",
+      "status": "not_fetched",
+      "filled_fields": []
+    },
+    "238:url:https://www.fsurams.com/sports/fh/2026-27/bios/jenkins_aubrey_s0f8": {
+      "team": "Framingham State University",
+      "ncaa_id": 238,
+      "name": "Aubrey Jenkins",
+      "url": "https://www.fsurams.com/sports/fh/2026-27/bios/jenkins_aubrey_s0f8",
+      "status": "not_fetched",
       "filled_fields": []
     }
   }

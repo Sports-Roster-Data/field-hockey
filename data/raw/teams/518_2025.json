@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2025",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:12:16.676746+00:00",
+  "requested_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/2025",
+  "source_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/2025",
+  "roster_url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
   "team": "Ohio St.",
   "ncaa_id": 518,
   "url": "https://ohiostatebuckeyes.com/sports/field-hockey",
@@ -9,7 +19,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Maddie Stevens",
       "jersey": "00",
       "position": "GK",
@@ -17,7 +27,7 @@
       "major": "",
       "hometown": "Morgantown, Pa.",
       "high_school": "Twin Valley HS",
-      "previous_school": "Liberty",
+      "previous_school": "Twin Valley HS / Liberty",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/maddie-stevens/13280",
       "class": "Sophomore",
       "ncaa_id": 518
@@ -25,7 +35,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Autum Kernechel",
       "jersey": "2",
       "position": "M",
@@ -41,7 +51,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Mary Davis",
       "jersey": "3",
       "position": "M",
@@ -49,7 +59,7 @@
       "major": "",
       "hometown": "Midlothian, Va.",
       "high_school": "Powhatan HS",
-      "previous_school": "Liberty",
+      "previous_school": "Powhatan HS / Liberty",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/mary-davis/13269",
       "class": "Sophomore",
       "ncaa_id": 518
@@ -57,7 +67,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Zella Bailey",
       "jersey": "4",
       "position": "M",
@@ -73,7 +83,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Emily Barker",
       "jersey": "5",
       "position": "F",
@@ -89,7 +99,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Raleigh Kerst",
       "jersey": "6",
       "position": "F",
@@ -105,7 +115,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Loryn Jordon",
       "jersey": "7",
       "position": "F",
@@ -121,7 +131,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Makenna Webster",
       "jersey": "8",
       "position": "F",
@@ -129,7 +139,7 @@
       "major": "Communications",
       "hometown": "St. Louis, Mo.",
       "high_school": "",
-      "previous_school": "Shattuck St. Mary\u2019s/Wisconsin",
+      "previous_school": "Shattuck St. Mary’s/Wisconsin",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/makenna-webster/12244",
       "class": "Graduate",
       "ncaa_id": 518
@@ -137,7 +147,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Carmela Maro",
       "jersey": "9",
       "position": "F",
@@ -153,7 +163,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Olivia Wallace",
       "jersey": "10",
       "position": "F",
@@ -169,15 +179,15 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Lindsey Roberts",
       "jersey": "11",
       "position": "F",
       "height": "",
       "major": "Communication",
       "hometown": "Dowingtown, Pa.",
-      "high_school": "Villa Maria Academy",
-      "previous_school": "",
+      "high_school": "",
+      "previous_school": "Villa Maria Academy",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/lindsey-roberts/12190",
       "class": "Senior",
       "ncaa_id": 518
@@ -185,7 +195,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "MaKayla Carahaly",
       "jersey": "14",
       "position": "F",
@@ -201,7 +211,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Riley Hudson",
       "jersey": "15",
       "position": "M",
@@ -217,7 +227,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Cece Tomaszewski",
       "jersey": "16",
       "position": "D",
@@ -233,15 +243,15 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Philippa Schipper",
       "jersey": "17",
       "position": "D",
       "height": "",
       "major": "TBD",
       "hometown": "Rotterdam, Netherlands",
-      "high_school": "Montessori Lyceum Rotterdam",
-      "previous_school": "",
+      "high_school": "",
+      "previous_school": "Montessori Lyceum Rotterdam",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/philippa-schipper/13278",
       "class": "Sophomore",
       "ncaa_id": 518
@@ -249,7 +259,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Victoria Kutz",
       "jersey": "19",
       "position": "D",
@@ -265,7 +275,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Katie Crump",
       "jersey": "20",
       "position": "M",
@@ -281,7 +291,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Reagan Eickhoff",
       "jersey": "21",
       "position": "F",
@@ -297,7 +307,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Grace Dixon",
       "jersey": "22",
       "position": "D",
@@ -313,7 +323,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Lucy Curtis",
       "jersey": "23",
       "position": "GK",
@@ -329,7 +339,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Cam Standish",
       "jersey": "24",
       "position": "M",
@@ -345,15 +355,15 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Anne Marie Krebs",
       "jersey": "25",
       "position": "M",
       "height": "",
       "major": "Biology",
       "hometown": "Louisville, Ky.",
-      "high_school": "Christian Academy of Louisville",
-      "previous_school": "",
+      "high_school": "",
+      "previous_school": "Christian Academy of Louisville",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/anne-marie-krebs/13275",
       "class": "Junior",
       "ncaa_id": 518
@@ -361,7 +371,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Sienna Golden",
       "jersey": "28",
       "position": "F",
@@ -377,7 +387,7 @@
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Katie Fichtner",
       "jersey": "32",
       "position": "D",
@@ -386,22 +396,22 @@
       "hometown": "Harwood, Md.",
       "high_school": "",
       "previous_school": "Archbishop Spalding",
-      "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/katie-fichtner/12184",
+      "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/katie-fichtner/13637",
       "class": "Senior",
       "ncaa_id": 518
     },
     {
       "team": "Ohio St.",
       "season": "2025",
-      "division": "",
+      "division": "D1",
       "name": "Madeline Bogle",
       "jersey": "33",
       "position": "D",
       "height": "",
       "major": "TBD",
       "hometown": "Lansdale, Pa.",
-      "high_school": "Gwynedd Mercy Academy",
-      "previous_school": "",
+      "high_school": "",
+      "previous_school": "Gwynedd Mercy Academy",
       "url": "https://ohiostatebuckeyes.com/sports/field-hockey/roster/madeline-bogle/13266",
       "class": "Sophomore",
       "ncaa_id": 518

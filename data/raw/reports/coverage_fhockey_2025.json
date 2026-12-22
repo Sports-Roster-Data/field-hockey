@@ -1,29 +1,118 @@
 {
   "season": "2025",
-  "generated_at": "2026-11-06T01:04:36.640044+00:00",
-  "publication_status": "incomplete",
-  "expected_teams": 82,
-  "successful_teams": 81,
-  "player_count": 1906,
+  "generated_at": "2026-12-22T16:15:01.899351+00:00",
+  "publication_status": "partial",
+  "expected_teams": 279,
+  "successful_teams": 275,
+  "player_count": 6202,
   "divisions": {
-    "unassigned": {
-      "expected": 82,
-      "successful": 81,
-      "empty": 1,
+    "D1": {
+      "expected": 83,
+      "successful": 83,
+      "empty": 0,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 1906
+      "players": 1971
+    },
+    "D2": {
+      "expected": 34,
+      "successful": 32,
+      "empty": 0,
+      "failed": 2,
+      "unsupported": 0,
+      "waived": 2,
+      "players": 748
+    },
+    "D3": {
+      "expected": 162,
+      "successful": 160,
+      "empty": 0,
+      "failed": 2,
+      "unsupported": 0,
+      "waived": 2,
+      "players": 3483
     }
   },
   "uncovered_teams": [
     {
-      "team": "Maine",
-      "ncaa_id": 380,
-      "division": "",
-      "url": "https://goblackbears.com/sports/field-hockey"
+      "team": "Dominican University New York",
+      "ncaa_id": 8956,
+      "division": "D2",
+      "url": "https://www.chargerathletics.com/sports/fh/index",
+      "status": "http_error",
+      "error": "HTTP 202",
+      "source_url": "https://www.chargerathletics.com/sports/fh/2025-26/roster",
+      "platform": ""
+    },
+    {
+      "team": "Frostburg State University",
+      "ncaa_id": 243,
+      "division": "D2",
+      "url": "https://www.frostburgsports.com/sports/field-hockey",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2025 season",
+      "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
+      "platform": ""
+    },
+    {
+      "team": "Keystone College",
+      "ncaa_id": 30047,
+      "division": "D3",
+      "url": "https://www.gokcgiants.com/fh?path=fhockey",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2025 season",
+      "source_url": "https://www.gokcgiants.com/sports/field-hockey/roster",
+      "platform": ""
+    },
+    {
+      "team": "Lancaster Bible College",
+      "ncaa_id": 30085,
+      "division": "D3",
+      "url": "https://www.lbcchargers.com/sports/field-hockey",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2025 season",
+      "source_url": "https://lbcchargers.com/sports/field-hockey/roster/blessing-bowman/2169",
+      "platform": ""
     }
   ],
-  "coverage_exceptions": [],
+  "coverage_exceptions": [
+    {
+      "season": "2025",
+      "org_id": "243",
+      "team": "Frostburg State University",
+      "reason": "Season roster page redirects to the current roster; season not retrievable",
+      "attempted_url": "https://frostburgsports.com/sports/field-hockey/roster/2025",
+      "review_date": "2026-12-22",
+      "latest_error": "page does not identify the 2025 season"
+    },
+    {
+      "season": "2025",
+      "org_id": "8956",
+      "team": "Dominican University New York",
+      "reason": "Archived roster not available: site blocks automated access and no saved page could be obtained",
+      "attempted_url": "https://www.chargerathletics.com/sports/fh/2025-26/roster",
+      "review_date": "2026-12-22",
+      "latest_error": "HTTP 202"
+    },
+    {
+      "season": "2025",
+      "org_id": "30047",
+      "team": "Keystone College",
+      "reason": "Season roster page redirects to the current roster; season not retrievable",
+      "attempted_url": "https://www.gokcgiants.com/sports/field-hockey/roster/2025",
+      "review_date": "2026-12-22",
+      "latest_error": "page does not identify the 2025 season"
+    },
+    {
+      "season": "2025",
+      "org_id": "30085",
+      "team": "Lancaster Bible College",
+      "reason": "Season roster page redirects to the current roster; season not retrievable",
+      "attempted_url": "https://lbcchargers.com/sports/field-hockey/roster/2025",
+      "review_date": "2026-12-22",
+      "latest_error": "page does not identify the 2025 season"
+    }
+  ],
   "validation_problems": []
 }

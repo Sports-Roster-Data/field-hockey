@@ -53,7 +53,7 @@ def complete_player():
 
 
 def sparse_player():
-    return Player(team_id=1, team="X", season="2025", name="Sparse",
+    return Player(team_id=1, team="X", season="2026", name="Sparse",
                   url="https://example.com/sports/field-hockey/roster/sparse")
 
 

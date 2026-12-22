@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "team": "Dominican University New York",
+    "ncaa_id": 8956,
+    "division": "D2",
+    "url": "https://www.chargerathletics.com/sports/fh/index",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://www.chargerathletics.com/sports/fh/2023-24/roster",
+    "platform": ""
+  },
+  {
+    "team": "William Paterson University of New Jersey",
+    "ncaa_id": 787,
+    "division": "D3",
+    "url": "https://www.wpupioneers.com/sports/fhockey",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2023 season",
+    "source_url": "https://www.wpupioneers.com/sports/football/roster/dennis-goodman/2977",
+    "platform": ""
+  }
+]

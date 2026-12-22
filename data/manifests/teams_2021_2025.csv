@@ -1,83 +1,283 @@
-school,org_id,url,playerstatsurl,matchstatsurl
-American,23,https://aueagles.com/sports/field-hockey,https://stats.ncaa.org/team/23/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=23&game_sport_year_ctl_id=16461&stats_player_seq=-100
-App State,27,https://appstatesports.com/sports/field-hockey,https://stats.ncaa.org/team/27/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=27&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Ball St.,47,https://ballstatesports.com/sports/field-hockey,https://stats.ncaa.org/team/47/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=47&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Bellarmine,52,https://athletics.bellarmine.edu/sports/field-hockey,https://stats.ncaa.org/team/52/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=52&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Boston College,67,https://bceagles.com/sports/field-hockey,https://stats.ncaa.org/team/67/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=67&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Boston U.,68,https://goterriers.com/sports/field-hockey,https://stats.ncaa.org/team/68/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=68&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Brown,80,https://brownbears.com/sports/field-hockey,https://stats.ncaa.org/team/80/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=80&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Bryant,81,https://bryantbulldogs.com/sports/field-hockey,https://stats.ncaa.org/team/81/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=81&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Bucknell,83,https://bucknellbison.com/sports/field-hockey,https://stats.ncaa.org/team/83/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=83&game_sport_year_ctl_id=16461&stats_player_seq=-100
-California,107,https://calbears.com/sports/field-hockey,https://stats.ncaa.org/team/107/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=107&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Central Mich.,129,https://cmuchippewas.com/sports/field-hockey,https://stats.ncaa.org/team/129/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=129&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Colgate,153,https://colgateathletics.com/sports/field-hockey,https://stats.ncaa.org/team/153/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=153&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Columbia,158,https://gocolumbialions.com/sports/field-hockey,https://stats.ncaa.org/team/158/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=158&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Cornell,167,https://cornellbigred.com/sports/field-hockey,https://stats.ncaa.org/team/167/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=167&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Dartmouth,172,https://dartmouthsports.com/sports/field-hockey,https://stats.ncaa.org/team/172/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=172&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Davidson,173,https://davidsonwildcats.com/sports/field-hockey,https://stats.ncaa.org/team/173/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=173&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Delaware,180,https://bluehens.com/sports/field-hockey,https://stats.ncaa.org/team/180/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=180&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Drexel,191,https://drexeldragons.com/sports/field-hockey,https://stats.ncaa.org/team/191/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=191&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Duke,193,https://goduke.com/sports/field-hockey,https://stats.ncaa.org/team/193/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=193&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Fairfield,220,https://fairfieldstags.com/sports/field-hockey,https://stats.ncaa.org/team/220/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=220&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Georgetown,251,https://guhoyas.com/sports/field-hockey,https://stats.ncaa.org/team/251/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=251&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Harvard,275,https://gocrimson.com/sports/field-hockey,https://stats.ncaa.org/team/275/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=275&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Hofstra,283,https://gohofstra.com/sports/field-hockey,https://stats.ncaa.org/team/283/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=283&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Holy Cross,285,https://goholycross.com/sports/field-hockey,https://stats.ncaa.org/team/285/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=285&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Indiana,306,https://iuhoosiers.com/sports/field-hockey,https://stats.ncaa.org/team/306/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=306&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Iowa,312,https://hawkeyesports.com/sports/fhockey,https://stats.ncaa.org/team/312/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=312&game_sport_year_ctl_id=16461&stats_player_seq=-100
-James Madison,317,https://jmusports.com/sports/field-hockey,https://stats.ncaa.org/team/317/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=317&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Kent St.,331,https://kentstatesports.com/sports/field-hockey,https://stats.ncaa.org/team/331/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=331&game_sport_year_ctl_id=16461&stats_player_seq=-100
-La Salle,361,https://goexplorers.com/sports/field-hockey,https://stats.ncaa.org/team/361/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=361&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Lafayette,340,https://goleopards.com/sports/field-hockey,https://stats.ncaa.org/team/340/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=340&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Lehigh,342,https://lehighsports.com/sports/field-hockey,https://stats.ncaa.org/team/342/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=342&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Liberty,352,https://libertyflames.com/sports/field-hockey,https://stats.ncaa.org/team/352/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=352&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Lindenwood,355,https://lindenwoodlions.com/sports/field-hockey,https://stats.ncaa.org/team/355/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=355&game_sport_year_ctl_id=16461&stats_player_seq=-100
-LIU,30136,https://www.liuathletics.com/sports/field-hockey,https://stats.ncaa.org/team/30136/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=30136&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Lock Haven,360,https://www.lockhavenathletics.com/sports/field-hockey,https://stats.ncaa.org/team/360/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=360&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Longwood,363,https://longwoodlancers.com/sports/field-hockey,https://stats.ncaa.org/team/363/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=363&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Louisville,367,https://gocards.com/sports/field-hockey,https://stats.ncaa.org/team/367/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=367&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Maine,380,https://goblackbears.com/sports/field-hockey,https://stats.ncaa.org/team/380/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=380&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Maryland,392,https://umterps.com/sports/field-hockey,https://stats.ncaa.org/team/392/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=392&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Massachusetts,400,https://umassathletics.com/sports/field-hockey,https://stats.ncaa.org/team/400/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=400&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Merrimack,410,https://merrimackathletics.com/sports/field-hockey,https://stats.ncaa.org/team/410/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=410&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Miami (OH),414,https://miamiredhawks.com/sports/field-hockey,https://stats.ncaa.org/team/414/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=414&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Michigan,418,https://mgoblue.com/sports/field-hockey,https://stats.ncaa.org/team/418/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=418&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Michigan St.,416,https://msuspartans.com/sports/field-hockey,https://stats.ncaa.org/team/416/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=416&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Monmouth,439,https://monmouthhawks.com/sports/field-hockey,https://stats.ncaa.org/team/439/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=439&game_sport_year_ctl_id=16461&stats_player_seq=-100
-New Hampshire,469,https://unhwildcats.com/sports/field-hockey,https://stats.ncaa.org/team/469/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=469&game_sport_year_ctl_id=16461&stats_player_seq=-100
-North Carolina,457,https://goheels.com/sports/field-hockey,https://stats.ncaa.org/team/457/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=457&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Northeastern,500,https://nuhuskies.com/sports/field-hockey,https://stats.ncaa.org/team/500/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=500&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Northwestern,509,https://nusports.com/sports/field-hockey,https://stats.ncaa.org/team/509/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=509&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Ohio,519,https://ohiobobcats.com/sports/fhockey,https://stats.ncaa.org/team/519/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=519&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Ohio St.,518,https://ohiostatebuckeyes.com/sports/field-hockey,https://stats.ncaa.org/team/518/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=518&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Old Dominion,523,https://odusports.com/sports/field-hockey,https://stats.ncaa.org/team/523/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=523&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Penn,540,https://pennathletics.com/sports/field-hockey,https://stats.ncaa.org/team/540/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=540&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Penn St.,539,https://gopsusports.com/sports/field-hockey,https://stats.ncaa.org/team/539/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=539&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Princeton,554,https://goprincetontigers.com/sports/field-hockey,https://stats.ncaa.org/team/554/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=554&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Providence,556,https://friars.com/sports/field-hockey,https://stats.ncaa.org/team/556/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=556&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Queens (NC),11504,https://queensathletics.com/sports/field-hockey,https://stats.ncaa.org/team/11504/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=11504&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Quinnipiac,562,https://gobobcats.com/sports/field-hockey,https://stats.ncaa.org/team/562/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=562&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Richmond,575,https://richmondspiders.com/sports/field-hockey,https://stats.ncaa.org/team/575/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=575&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Rider,576,https://gobroncs.com/sports/field-hockey,https://stats.ncaa.org/team/576/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=576&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Rutgers,587,https://scarletknights.com/sports/field-hockey,https://stats.ncaa.org/team/587/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=587&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Sacred Heart,590,https://sacredheartpioneers.com/sports/field-hockey,https://stats.ncaa.org/team/590/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=590&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Saint Francis (PA),600,https://sfuathletics.com/sports/field-hockey,https://stats.ncaa.org/team/600/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=600&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Saint Joseph's,606,https://sjuhawks.com/sports/field-hockey,https://stats.ncaa.org/team/606/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=606&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Saint Louis,609,https://slubillikens.com/sports/field-hockey,https://stats.ncaa.org/team/609/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=609&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Stanford,674,https://gostanford.com/sports/field-hockey,https://stats.ncaa.org/team/674/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=674&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Stonehill,682,https://stonehillskyhawks.com/sports/field-hockey,https://stats.ncaa.org/team/682/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=682&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Syracuse,688,https://cuse.com/sports/field-hockey,https://stats.ncaa.org/team/688/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=688&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Temple,690,https://owlsports.com/sports/field-hockey,https://stats.ncaa.org/team/690/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=690&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Towson,711,https://towsontigers.com/sports/field-hockey,https://stats.ncaa.org/team/711/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=711&game_sport_year_ctl_id=16461&stats_player_seq=-100
-UAlbany,14,https://ualbanysports.com/sports/field-hockey,https://stats.ncaa.org/team/14/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=14&game_sport_year_ctl_id=16461&stats_player_seq=-100
-UC Davis,108,https://ucdavisaggies.com/sports/field-hockey,https://stats.ncaa.org/team/108/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=108&game_sport_year_ctl_id=16461&stats_player_seq=-100
-UConn,164,https://uconnhuskies.com/sports/field-hockey,https://stats.ncaa.org/team/164/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=164&game_sport_year_ctl_id=16461&stats_player_seq=-100
-UMass Lowell,368,https://goriverhawks.com/sports/field-hockey,https://stats.ncaa.org/team/368/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=368&game_sport_year_ctl_id=16461&stats_player_seq=-100
-VCU,740,https://vcuathletics.com/sports/field-hockey,https://stats.ncaa.org/team/740/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=740&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Vermont,738,https://uvmathletics.com/sports/field-hockey,https://stats.ncaa.org/team/738/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=738&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Villanova,739,https://villanova.com/sports/field-hockey,https://stats.ncaa.org/team/739/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=739&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Virginia,746,https://virginiasports.com/sports/fhockey/,https://stats.ncaa.org/team/746/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=746&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Wagner,748,https://wagnerathletics.com/sports/field-hockey,https://stats.ncaa.org/team/748/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=748&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Wake Forest,749,https://godeacs.com/sports/field-hockey/,https://stats.ncaa.org/team/749/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=749&game_sport_year_ctl_id=16461&stats_player_seq=-100
-William & Mary,786,https://tribeathletics.com/sports/field-hockey,https://stats.ncaa.org/team/786/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=786&game_sport_year_ctl_id=16461&stats_player_seq=-100
-Yale,813,https://yalebulldogs.com/sports/field-hockey,https://stats.ncaa.org/team/813/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=813&game_sport_year_ctl_id=16461&stats_player_seq=-100
+school,org_id,url,division,division_2021,division_2022,division_2023,division_2024,first_season,last_season,roster_url,platform,playerstatsurl,matchstatsurl
+American,23,https://aueagles.com/sports/field-hockey,D1,,,,,,,https://aueagles.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/23/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=23&game_sport_year_ctl_id=16461&stats_player_seq=-100
+App State,27,https://appstatesports.com/sports/field-hockey,D1,,,,,,,https://appstatesports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/27/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=27&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Ball St.,47,https://ballstatesports.com/sports/field-hockey,D1,,,,,,,https://ballstatesports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/47/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=47&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Bellarmine,52,https://athletics.bellarmine.edu/sports/field-hockey,D1,,,,,,,https://athletics.bellarmine.edu/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/52/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=52&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Boston College,67,https://bceagles.com/sports/field-hockey,D1,,,,,,,https://bceagles.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/67/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=67&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Boston U.,68,https://goterriers.com/sports/field-hockey,D1,,,,,,,https://goterriers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/68/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=68&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Brown,80,https://brownbears.com/sports/field-hockey,D1,,,,,,,https://brownbears.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/80/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=80&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Bryant,81,https://bryantbulldogs.com/sports/field-hockey,D1,,,,,,,https://bryantbulldogs.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/81/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=81&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Bucknell,83,https://bucknellbison.com/sports/field-hockey,D1,,,,,,,https://bucknellbison.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/83/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=83&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Central Mich.,129,https://cmuchippewas.com/sports/field-hockey,D1,,,,,,,https://cmuchippewas.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/129/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=129&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Colgate,153,https://colgateathletics.com/sports/field-hockey,D1,,,,,,,https://colgateathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/153/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=153&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Holy Cross,285,https://goholycross.com/sports/field-hockey,D1,,,,,,,https://goholycross.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/285/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=285&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Columbia,158,https://gocolumbialions.com/sports/field-hockey,D1,,,,,,,https://gocolumbialions.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/158/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=158&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Cornell,167,https://cornellbigred.com/sports/field-hockey,D1,,,,,,,https://cornellbigred.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/167/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=167&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Dartmouth,172,https://dartmouthsports.com/sports/field-hockey,D1,,,,,,,https://dartmouthsports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/172/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=172&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Davidson,173,https://davidsonwildcats.com/sports/field-hockey,D1,,,,,,,https://davidsonwildcats.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/173/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=173&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Drexel,191,https://drexeldragons.com/sports/field-hockey,D1,,,,,,,https://drexeldragons.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/191/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=191&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Duke,193,https://goduke.com/sports/field-hockey,D1,,,,,,,https://goduke.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/193/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=193&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Fairfield,220,https://fairfieldstags.com/sports/field-hockey,D1,,,,,,,https://fairfieldstags.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/220/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=220&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Georgetown,251,https://guhoyas.com/sports/field-hockey,D1,,,,,,,https://guhoyas.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/251/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=251&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Harvard,275,https://gocrimson.com/sports/field-hockey,D1,,,,,,,https://gocrimson.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/275/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=275&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Hofstra,283,https://gohofstra.com/sports/field-hockey,D1,,,,,,,https://gohofstra.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/283/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=283&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Indiana,306,https://iuhoosiers.com/sports/field-hockey,D1,,,,,,,https://iuhoosiers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/306/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=306&game_sport_year_ctl_id=16461&stats_player_seq=-100
+James Madison,317,https://jmusports.com/sports/field-hockey,D1,,,,,,,https://jmusports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/317/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=317&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Kent St.,331,https://kentstatesports.com/sports/field-hockey,D1,,,,,,,https://kentstatesports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/331/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=331&game_sport_year_ctl_id=16461&stats_player_seq=-100
+La Salle,340,https://goexplorers.com/sports/field-hockey,D1,,,,,,,https://goexplorers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/340/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=340&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Lafayette,342,https://goleopards.com/sports/field-hockey,D1,,,,,,,https://goleopards.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/342/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=342&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Lehigh,352,https://lehighsports.com/sports/field-hockey,D1,,,,,,,https://lehighsports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/352/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=352&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Liberty,355,https://libertyflames.com/sports/field-hockey,D1,,,,,,,https://libertyflames.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/355/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=355&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Lock Haven,360,https://www.lockhavenathletics.com/sports/field-hockey,D1,,,,,,,https://www.lockhavenathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/360/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=360&game_sport_year_ctl_id=16461&stats_player_seq=-100
+LIU,361,https://www.liuathletics.com/sports/field-hockey,D1,,,,,,,https://www.liuathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/361/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=361&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Longwood,363,https://longwoodlancers.com/sports/field-hockey,D1,,,,,,,https://longwoodlancers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/363/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=363&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Mercyhurst University,408,https://www.hurstathletics.com/sports/field-hockey,D1,D2,D2,D2,,,,https://hurstathletics.com/sports/field-hockey/roster,sidearm,,
+Merrimack,410,https://merrimackathletics.com/sports/field-hockey,D1,,,,,,,https://merrimackathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/410/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=410&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Miami (OH),414,https://miamiredhawks.com/sports/field-hockey,D1,,,,,,,https://miamiredhawks.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/414/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=414&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Michigan St.,416,https://msuspartans.com/sports/field-hockey,D1,,,,,,,https://msuspartans.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/416/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=416&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Monmouth,439,https://monmouthhawks.com/sports/field-hockey,D1,,,,,,,https://monmouthhawks.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/439/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=439&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Northeastern,500,https://nuhuskies.com/sports/field-hockey,D1,,,,,,,https://nuhuskies.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/500/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=500&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Northwestern,509,https://nusports.com/sports/field-hockey,D1,,,,,,,https://www.nusports.com/sports/field-hockey/roster,unknown,https://stats.ncaa.org/team/509/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=509&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Ohio,519,https://ohiobobcats.com/sports/fhockey,D1,,,,,,,https://ohiobobcats.com/sports/fhockey/roster,sidearm,https://stats.ncaa.org/team/519/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=519&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Old Dominion,523,https://odusports.com/sports/field-hockey,D1,,,,,,,https://www.odusports.com/sports/field-hockey/roster,unknown,https://stats.ncaa.org/team/523/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=523&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Penn St.,539,https://gopsusports.com/sports/field-hockey,D1,,,,,,,https://goPSUsports.com/sports/field-hockey/roster,unknown,https://stats.ncaa.org/team/539/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=539&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Princeton,554,https://goprincetontigers.com/sports/field-hockey,D1,,,,,,,https://goprincetontigers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/554/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=554&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Providence,556,https://friars.com/sports/field-hockey,D1,,,,,,,https://friars.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/556/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=556&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Queens (NC),11504,https://queensathletics.com/sports/field-hockey,D1,D2,,,,,,https://queensathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/11504/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=11504&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Quinnipiac,562,https://gobobcats.com/sports/field-hockey,D1,,,,,,,https://gobobcats.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/562/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=562&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Rider,576,https://gobroncs.com/sports/field-hockey,D1,,,,,,,https://gobroncs.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/576/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=576&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Rutgers,587,https://scarletknights.com/sports/field-hockey,D1,,,,,,,https://scarletknights.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/587/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=587&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Sacred Heart,590,https://sacredheartpioneers.com/sports/field-hockey,D1,,,,,,,https://sacredheartpioneers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/590/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=590&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Saint Joseph's,606,https://sjuhawks.com/sports/field-hockey,D1,,,,,,,https://sjuhawks.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/606/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=606&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Saint Louis,609,https://slubillikens.com/sports/field-hockey,D1,,,,,,,https://slubillikens.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/609/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=609&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Stanford,674,https://gostanford.com/sports/field-hockey,D1,,,,,,,https://gostanford.com/sports/field-hockey/roster,unknown,https://stats.ncaa.org/team/674/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=674&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Stonehill,682,https://stonehillskyhawks.com/sports/field-hockey,D1,D2,,,,,,https://stonehillskyhawks.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/682/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=682&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Syracuse,688,https://cuse.com/sports/field-hockey,D1,,,,,,,https://cuse.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/688/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=688&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Temple,690,https://owlsports.com/sports/field-hockey,D1,,,,,,,https://owlsports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/690/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=690&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Ohio St.,518,https://ohiostatebuckeyes.com/sports/field-hockey,D1,,,,,,,https://ohiostatebuckeyes.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/518/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=518&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Towson,711,https://towsontigers.com/sports/field-hockey,D1,,,,,,,https://towsontigers.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/711/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=711&game_sport_year_ctl_id=16461&stats_player_seq=-100
+UAlbany,14,https://ualbanysports.com/sports/field-hockey,D1,,,,,,,https://ualbanysports.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/14/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=14&game_sport_year_ctl_id=16461&stats_player_seq=-100
+California,107,https://calbears.com/sports/field-hockey,D1,,,,,,,https://calbears.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/107/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=107&game_sport_year_ctl_id=16461&stats_player_seq=-100
+UC Davis,108,https://ucdavisaggies.com/sports/field-hockey,D1,,,,,,,https://ucdavisaggies.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/108/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=108&game_sport_year_ctl_id=16461&stats_player_seq=-100
+UConn,164,https://uconnhuskies.com/sports/field-hockey,D1,,,,,,,https://uconnhuskies.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/164/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=164&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Delaware,180,https://bluehens.com/sports/field-hockey,D1,,,,,,,https://bluehens.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/180/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=180&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Iowa,312,https://hawkeyesports.com/sports/fhockey,D1,,,,,,,https://www.hawkeyesports.com/sports/fhockey/roster,table,https://stats.ncaa.org/team/312/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=312&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Louisville,367,https://gocards.com/sports/field-hockey,D1,,,,,,,https://gocards.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/367/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=367&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Maine,380,https://goblackbears.com/sports/field-hockey,D1,,,,,,,https://goblackbears.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/380/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=380&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Maryland,392,https://umterps.com/sports/field-hockey,D1,,,,,,,https://umterps.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/392/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=392&game_sport_year_ctl_id=16461&stats_player_seq=-100
+UMass Lowell,368,https://goriverhawks.com/sports/field-hockey,D1,,,,,,,https://goriverhawks.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/368/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=368&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Massachusetts,400,https://umassathletics.com/sports/field-hockey,D1,,,,,,,https://umassathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/400/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=400&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Michigan,418,https://mgoblue.com/sports/field-hockey,D1,,,,,,,https://mgoblue.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/418/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=418&game_sport_year_ctl_id=16461&stats_player_seq=-100
+New Hampshire,469,https://unhwildcats.com/sports/field-hockey,D1,,,,,,,https://unhwildcats.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/469/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=469&game_sport_year_ctl_id=16461&stats_player_seq=-100
+University of New Haven,470,https://www.newhavenchargers.com/sports/field-hockey,D1,D2,D2,D2,D2,,,https://newhavenchargers.com/sports/field-hockey/roster,sidearm,,
+North Carolina,457,https://goheels.com/sports/field-hockey,D1,,,,,,,https://goheels.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/457/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=457&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Penn,540,https://pennathletics.com/sports/field-hockey,D1,,,,,,,https://pennathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/540/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=540&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Richmond,575,https://richmondspiders.com/sports/field-hockey,D1,,,,,,,https://richmondspiders.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/575/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=575&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Vermont,738,https://uvmathletics.com/sports/field-hockey,D1,,,,,,,https://uvmathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/738/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=738&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Virginia,746,https://virginiasports.com/sports/fhockey/,D1,,,,,,,https://www.virginiasports.com/sports/fhockey/roster,sidearm,https://stats.ncaa.org/team/746/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=746&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Villanova,739,https://villanova.com/sports/field-hockey,D1,,,,,,,https://villanova.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/739/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=739&game_sport_year_ctl_id=16461&stats_player_seq=-100
+VCU,740,https://vcuathletics.com/sports/field-hockey,D1,,,,,,,https://vcuathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/740/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=740&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Wagner,748,https://wagnerathletics.com/sports/field-hockey,D1,,,,,,,https://wagnerathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/748/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=748&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Wake Forest,749,https://godeacs.com/sports/field-hockey/,D1,,,,,,,https://godeacs.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/749/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=749&game_sport_year_ctl_id=16461&stats_player_seq=-100
+William & Mary,786,https://tribeathletics.com/sports/field-hockey,D1,,,,,,,https://tribeathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/786/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=786&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Yale,813,https://yalebulldogs.com/sports/field-hockey,D1,,,,,,,https://yalebulldogs.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/813/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=813&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Adelphi University,3,https://www.aupanthers.com/sports/field-hockey,D2,,,,,,,https://aupanthers.com/sports/field-hockey/roster,sidearm,,
+American International College,22,https://aicyellowjackets.com/sports/field-hockey,D2,,,,,,,https://aicyellowjackets.com/sports/field-hockey/roster,sidearm,,
+Assumption University,36,https://www.assumptiongreyhounds.com/sports/fhockey,D2,,,,,,,https://assumptiongreyhounds.com/sports/field-hockey/roster,sidearm,,
+Barton College,15646,https://www.bartonbulldogs.com/sports/field-hockey,D2,,,,,2025,,https://bartonbulldogs.com/sports/field-hockey/roster,sidearm,,
+Belmont Abbey College,2683,https://www.abbeyathletics.com/sports/fhockey,D2,,,,,,,https://abbeyathletics.com/sports/field-hockey/roster,sidearm,,
+Bentley University,56,https://bentleyfalcons.com/sports/field-hockey,D2,,,,,,,https://bentleyfalcons.com/sports/field-hockey/roster,sidearm,,
+Bloomsburg University of Pennsylvania,65,https://www.bloomsburgathletics.com/sports/field-hockey,D2,,,,,,,https://bloomsburgathletics.com/sports/field-hockey/roster,sidearm,,
+Coker University,1023,https://www.cokercobras.com/sports/fh/index,D2,,,,,,,https://www.cokercobras.com/sports/fh/2026-27/roster,prestosports,,
+Converse University,8935,https://govalkyries.com/sports/fhockey,D2,,,,,,,https://govalkyries.com/sports/field-hockey/roster,sidearm,,
+D'Youville University,1059,https://athletics.dyc.edu/sports/field-hockey,D2,,,,,2024,,https://dyusaints.com/sports/field-hockey/roster,sidearm,,
+Dominican University New York,8956,https://www.chargerathletics.com/sports/fh/index,D2,,,,,,,https://www.chargerathletics.com/sports/fh/2026-27/roster,prestosports,,
+East Stroudsburg University of Pennsylvania,197,https://esuwarriors.com/sports/field-hockey,D2,,,,,,,https://esuwarriors.com/sports/field-hockey/roster,sidearm,,
+Franklin Pierce University,241,https://www.fpuravens.com/sports/field-hockey,D2,,,,,,,https://fpuravens.com/sports/field-hockey/roster,sidearm,,
+Frostburg State University,243,https://www.frostburgsports.com/sports/field-hockey,D2,,,,,,,https://frostburgsports.com/sports/field-hockey/roster,sidearm,,
+Indiana University of Pennsylvania,307,https://iupathletics.com/sports/field-hockey,D2,,,,,,,https://iupathletics.com/sports/field-hockey/roster,sidearm,,
+Kutztown University of Pennsylvania,339,https://www.kubears.com/sports/field-hockey,D2,,,,,,,https://kubears.com/sports/field-hockey/roster,sidearm,,
+Lander University,1167,https://www.landerbearcats.com/sports/fhockey,D2,,,,,2022,,https://landerbearcats.com/sports/field-hockey/roster,sidearm,,
+Mansfield University of Pennsylvania,384,https://www.gomounties.com/sports/field-hockey,D2,,,,,,,https://gomounties.com/sports/field-hockey/roster,sidearm,,
+Maryville University of Saint Louis,395,https://www.maryvillesaints.com/sports/wfh,D2,,,,,2022,,https://maryvillesaints.com/sports/field-hockey/roster,sidearm,,
+Mercy University,407,https://mercyathletics.com/sports/field-hockey,D2,,,,,,,https://mercyathletics.com/sports/field-hockey/roster,sidearm,,
+Millersville University of Pennsylvania,423,https://www.millersvilleathletics.com/sports/field-hockey,D2,,,,,,,https://millersvilleathletics.com/sports/field-hockey/roster,sidearm,,
+Molloy University,437,https://www.molloylions.com/sports/field-hockey,D2,,,,,,,https://molloylions.com/sports/field-hockey/roster,sidearm,,
+Newberry College,1257,https://www.newberrywolves.com/sports/field-hockey,D2,,,,,,,https://newberrywolves.com/sports/field-hockey/roster,sidearm,,
+Pace University,533,https://www.paceuathletics.com/sports/field-hockey,D2,,,,,,,https://paceuathletics.com/sports/field-hockey/roster,sidearm,,
+Roberts Wesleyan University,30150,https://www.robertsredhawks.com/sports/fhockey,D2,,,,,2023,,https://robertsredhawks.com/sports/field-hockey/roster,sidearm,,
+Saint Anselm College,593,https://www.saintanselmhawks.com/sports/fhockey,D2,,,,,,,https://saintanselmhawks.com/sports/field-hockey/roster,sidearm,,
+Saint Michael's College,613,https://smcathletics.com/sports/field-hockey,D2,,,,,,,https://smcathletics.com/sports/field-hockey/roster,sidearm,,
+Shippensburg University of Pennsylvania,638,https://www.shipraiders.com/sports/field-hockey,D2,,,,,,,https://shipraiders.com/sports/field-hockey/roster,sidearm,,
+Slippery Rock University of Pennsylvania,643,https://www.rockathletics.com/sports/field-hockey,D2,,,,,,,https://rockathletics.com/sports/field-hockey/roster,sidearm,,
+Southern Connecticut State University,658,https://scsuowls.com/sports/field-hockey,D2,,,,,,,https://scsuowls.com/sports/field-hockey/roster,sidearm,,
+Southern New Hampshire University,468,https://www.snhupenmen.com/sports/fhockey,D2,,,,,,,https://snhupenmen.com/sports/field-hockey/roster,sidearm,,
+St. Thomas Aquinas College,1348,https://www.stacathletics.com/sports/fh/index,D2,,,,,,,https://www.stacathletics.com/sports/fh/2026-27/roster,prestosports,,
+West Chester University of Pennsylvania,765,https://www.wcupagoldenrams.com/sports/field-hockey,D2,,,,,,,https://wcupagoldenrams.com/sports/field-hockey/roster,sidearm,,
+Wingate University,1462,https://wingatebulldogs.com/sports/field-hockey,D2,,,,,2022,,https://wingatebulldogs.com/sports/field-hockey/roster/2026,sidearm,,
+Albright College,16,https://www.albrightathletics.com/sports/field-hockey,D3,,,,,,,https://albrightathletics.com/sports/field-hockey/roster,sidearm,,
+Alfred University,18,https://gosaxons.com/sports/2025/7/16/field-hockey-recruitment-form.aspx?path=fhockey,D3,,,,,2025,,https://gosaxons.com/sports/field-hockey/roster,sidearm,,
+Allegheny College,19,https://www.alleghenygators.com/sports/field-hockey,D3,,,,,,,https://alleghenygators.com/sports/field-hockey/roster,sidearm,,
+Alvernia University,938,https://athletics.alvernia.edu/sports/field-hockey,D3,,,,,,,https://auwolves.com/sports/field-hockey/roster,sidearm,,
+Amherst College,24,https://athletics.amherst.edu/sports/field-hockey,D3,,,,,,,https://athletics.amherst.edu/sports/field-hockey/roster,sidearm,,
+Arcadia University,966,https://www.arcadiaknights.com/sports/field-hockey,D3,,,,,,,https://arcadiaknights.com/sports/field-hockey/roster,sidearm,,
+Babson College,45,https://www.babsonathletics.com/sports/field-hockey,D3,,,,,,,https://babsonathletics.com/sports/field-hockey/roster,sidearm,,
+Bates College,50,https://www.gobatesbobcats.com/sports/fhockey,D3,,,,,,,https://gobatesbobcats.com/sports/field-hockey/roster,sidearm,,
+Batten University,745,https://vwuathletics.com/sports/fhockey,D3,,,,,,,https://battenathletics.com/sports/field-hockey/roster,sidearm,,
+Bowdoin College,69,https://athletics.bowdoin.edu/sports/field-hockey,D3,,,,,,,https://athletics.bowdoin.edu/sports/field-hockey/roster,sidearm,,
+Bridgewater College (Virginia),75,https://www.bridgewatereagles.com/sports/field-hockey,D3,,,,,,,https://bridgewatereagles.com/sports/field-hockey/roster,sidearm,,
+Bridgewater State University,76,https://www.bsubears.com/sports/fh/index,D3,,,,,,,https://www.bsubears.com/sports/fh/2026-27/roster,prestosports,,
+Bryn Mawr College,82,https://gobrynmawr.com/sports/field-hockey,D3,,,,,,,https://gobrynmawr.com/sports/field-hockey/roster/2026,sidearm,,
+Catholic University,124,https://www.catholicathletics.com/sports/field-hockey,D3,,,,,,,https://catholicathletics.com/sports/field-hockey/roster,sidearm,,
+Cedar Crest College,14795,https://www.cedarcrestathletics.com/sports/field-hockey,D3,,,,,,,https://cedarcrestathletics.com/sports/field-hockey/roster,sidearm,,
+Centre College,132,https://www.centrecolonels.com/sports/field-hockey,D3,,,,,,,https://centrecolonels.com/sports/field-hockey/roster,sidearm,,
+Christopher Newport University,139,https://CNUsports.com/sports/field-hockey,D3,,,,,,,https://www.cnusports.com/sports/field-hockey/roster,sidearm,,
+Clark University (Massachusetts),145,https://clarkathletics.com/sports/field-hockey,D3,,,,,,,https://clarkathletics.com/sports/field-hockey/roster,sidearm,,
+Colby College,151,https://colbyathletics.com/sports/field-hockey,D3,,,,,,,https://colbyathletics.com/sports/field-hockey/roster,sidearm,,
+Colby-Sawyer College,152,https://www.colby-sawyerathletics.com/sports/field-hockey,D3,,,,,,,https://www.colby-sawyerathletics.com/sports/field-hockey/roster,sidearm,,
+Concordia University Wisconsin,1036,https://www.cuwfalcons.com/sports/field-hockey,D3,,,,,,,https://cuwfalcons.com/sports/field-hockey/roster,sidearm,,
+Connecticut College,163,https://camelathletics.com/sports/field-hockey,D3,,,,,,,https://camelathletics.com/sports/field-hockey/roster,sidearm,,
+Dean College,30219,https://www.deanbulldogs.com/sports/field-hockey,D3,,,,,,,https://deanbulldogs.com/sports/field-hockey/roster,sidearm,,
+Delaware Valley University,179,https://athletics.delval.edu/sports/field-hockey,D3,,,,,,,https://athletics.delval.edu/sports/field-hockey/roster,sidearm,,
+Denison University,182,https://www.denisonbigred.com/sports/field-hockey,D3,,,,,,,https://bigred.denison.edu/sports/field-hockey/roster,sidearm,,
+DePauw University,177,https://depauwtigers.com/sports/field-hockey,D3,,,,,,,https://depauwtigers.com/sports/field-hockey/roster,sidearm,,
+DeSales University,20,https://athletics.desales.edu/sports/field-hockey,D3,,,,,,,https://athletics.desales.edu/sports/field-hockey/roster,sidearm,,
+Dickinson College,185,https://www.dickinsonathletics.com/sports/field-hockey,D3,,,,,,,https://dickinsonathletics.com/sports/field-hockey/roster,sidearm,,
+Drew University,190,https://www.drewrangers.com/sports/field-hockey,D3,,,,,,,https://drewrangers.com/sports/field-hockey/roster,sidearm,,
+Eastern Connecticut State University,200,https://gowarriorathletics.com/sports/field-hockey,D3,,,,,,,https://gowarriorathletics.com/sports/field-hockey/roster,sidearm,,
+Eastern Mennonite University,203,https://www.emuroyals.com/sports/field-hockey,D3,,,,,,,https://emuroyals.com/sports/field-hockey/roster,sidearm,,
+Eastern University,8968,https://www.goeasterneagles.com/sports/field-hockey,D3,,,,,,,https://goeasterneagles.com/sports/field-hockey/roster,sidearm,,
+Elizabethtown College,211,https://etownbluejays.com/sports/field-hockey,D3,,,,,,,https://etownbluejays.com/sports/field-hockey/roster,sidearm,,
+Elmira College,213,https://athletics.elmira.edu/sports/field-hockey,D3,,,,,,,https://athletics.elmira.edu/sports/field-hockey/roster,sidearm,,
+Elms College,532,https://ecblazers.com/sports/fh/index,D3,,,,,,,https://www.ecblazers.com/sports/fh/2026-27/roster,prestosports,,
+Endicott College,8981,https://www.ecgulls.com/sports/fh/index,D3,,,,,,,https://www.ecgulls.com/sports/fh/2026-27/roster,prestosports,,
+"Fairleigh Dickinson University, Florham",221,https://www.fdudevils.com/sports/field-hockey,D3,,,,,,,https://fdudevils.com/sports/field-hockey/roster,sidearm,,
+Fitchburg State University,227,https://www.fitchburgfalcons.com/sports/fh/index,D3,,,,,,,https://www.fitchburgfalcons.com/sports/fh/2026-27/roster,prestosports,,
+Framingham State University,238,https://www.fsurams.com/sports/fh/index,D3,,,,,,,https://www.fsurams.com/sports/fh/2026-27/roster,prestosports,,
+Franklin & Marshall College,239,https://www.godiplomats.com/sports/field-hockey,D3,,,,,,,https://godiplomats.com/sports/field-hockey/roster,sidearm,,
+Gettysburg College,258,https://www.gettysburgsports.com/sports/field-hockey,D3,,,,,,,https://gettysburgsports.com/sports/field-hockey/roster,sidearm,,
+Gordon College,1099,https://athletics.gordon.edu/sports/fhockey,D3,,,,,,,https://athletics.gordon.edu/sports/field-hockey/roster,sidearm,,
+Goucher College,1467,https://athletics.goucher.edu/sports/fh/index,D3,,,,,,,https://athletics.goucher.edu/sports/fh/2026-27/roster,prestosports,,
+Gwynedd Mercy University,12399,https://gwyneddathletics.com/sports/field-hockey,D3,,,,,,,https://gwyneddathletics.com/sports/field-hockey/roster,sidearm,,
+Hamilton College,267,https://athletics.hamilton.edu/sports/field-hockey,D3,,,,,,,https://athletics.hamilton.edu/sports/field-hockey/roster,sidearm,,
+Hartwick College,273,https://www.hartwickhawks.com/sports/field-hockey,D3,,,,,,,https://www.hartwickhawks.com/sports/field-hockey/roster,sidearm,,
+Haverford College,276,https://www.haverfordathletics.com/sports/field-hockey,D3,,,,,,,https://haverfordathletics.com/sports/field-hockey/roster,sidearm,,
+Hobart and William Smith Colleges,282,https://www.hwsathletics.com/sports/field-hockey,D3,,,,,,,https://hwsathletics.com/sports/field-hockey/roster,sidearm,,
+Hood College,8404,https://www.hoodathletics.com/sports/field-hockey,D3,,,,,,,https://hoodathletics.com/sports/field-hockey/roster,sidearm,,
+Houghton University,30160,https://athletics.houghton.edu/sports/field-hockey,D3,,,,,,,https://athletics.houghton.edu/sports/field-hockey/roster,sidearm,,
+Husson University,1133,https://www.hussoneagles.com/sports/field-hockey,D3,,,,,,,https://hussoneagles.com/sports/field-hockey/roster,sidearm,,
+Immaculata University,303,https://www.gomightymacs.com/sports/field-hockey,D3,,,,,,,https://gomightymacs.com/sports/field-hockey/roster,sidearm,,
+Ithaca College,313,https://athletics.ithaca.edu/sports/field-hockey,D3,,,,,,,https://athletics.ithaca.edu/sports/field-hockey/roster,sidearm,,
+John Carroll University,320,https://jcusports.com/sports/field-hockey?path=fh,D3,,,,,2026,,https://jcusports.com/sports/field-hockey/roster,sidearm,,
+Johns Hopkins University,322,https://www.hopkinssports.com/sports/field-hockey,D3,,,,,,,https://hopkinssports.com/sports/field-hockey/roster,sidearm,,
+Johnson & Wales University (Providence),22626,https://providence.jwuathletics.com/sports/field-hockey,D3,,,,,,,https://providence.jwuathletics.com/sports/field-hockey/roster,sidearm,,
+Juniata College,325,https://www.juniatasports.net/sports/fh/index,D3,,,,,,,https://www.juniatasports.net/sports/fh/2026-27/roster,prestosports,,
+Kean University,329,https://www.keanathletics.com/sports/field-hockey,D3,,,,,,,https://keanathletics.com/sports/field-hockey/roster,sidearm,,
+Keene State College,330,https://www.keeneowls.com/sports/fhockey,D3,,,,,,,https://keeneowls.com/sports/field-hockey/roster,sidearm,,
+Kenyon College,335,https://athletics.kenyon.edu/sports/field-hockey,D3,,,,,,,https://athletics.kenyon.edu/sports/field-hockey/roster,sidearm,,
+Keuka College,1159,https://keukaathletics.com/sports/field-hockey,D3,,,,,,,https://keukaathletics.com/sports/field-hockey/roster,sidearm,,
+Keystone College,30047,https://www.gokcgiants.com/fh?path=fhockey,D3,,,,,,,https://www.gokcgiants.com/sports/field-hockey/roster,sidearm,,
+King's College (Pennsylvania),336,https://kingscollegeathletics.com/sports/field-hockey,D3,,,,,,,https://kingscollegeathletics.com/sports/field-hockey/roster,sidearm,,
+Lancaster Bible College,30085,https://www.lbcchargers.com/sports/field-hockey,D3,,,,,,,https://lbcchargers.com/sports/field-hockey/roster,sidearm,,
+Lasell University,8486,https://laserpride.lasell.edu/sports/fh/index,D3,,,,,,,https://laserpride.lasell.edu/sports/fh/2026-27/roster,prestosports,,
+Lebanon Valley College,351,https://www.godutchmen.com/sports/field-hockey,D3,,,,,,,https://godutchmen.com/sports/field-hockey/roster,sidearm,,
+Lycoming College,373,https://lycomingathletics.com/sports/field-hockey,D3,,,,,2022,,https://lycomingathletics.com/sports/field-hockey/roster,sidearm,,
+Manhattanville University,382,https://www.govaliants.com/sports/field-hockey,D3,,,,,,,https://govaliants.com/sports/field-hockey/roster,sidearm,,
+Marian University (Wisconsin),1196,https://www.sabreathletics.com/sports/field-hockey,D3,,,,,2022,,https://sabreathletics.com/sports/field-hockey/roster,sidearm,,
+Marywood University,397,https://www.marywoodpacers.com/sports/field-hockey,D3,,,,,,,https://marywoodpacers.com/sports/field-hockey/roster,sidearm,,
+Massachusetts Institute of Technology,398,https://www.mitathletics.com/sports/fhockey,D3,,,,,,,https://mitathletics.com/sports/field-hockey/roster,sidearm,,
+McDaniel College,773,https://mcdanielathletics.com/sports/field-hockey,D3,,,,,,,https://mcdanielathletics.com/sports/field-hockey/roster,sidearm,,
+Meredith College,409,https://www.goavengingangels.com/sports/field-hockey,D3,,,,,,,https://goavengingangels.com/sports/field-hockey/roster,sidearm,,
+Messiah University,411,https://www.gomessiah.com/sports/field-hockey,D3,,,,,,,https://gomessiah.com/sports/field-hockey/roster,sidearm,,
+Middlebury College,420,https://athletics.middlebury.edu/sports/field-hockey,D3,,,,,,,https://athletics.middlebury.edu/sports/field-hockey/roster/2026,sidearm,,
+Misericordia University,16142,https://athletics.misericordia.edu/sports/field-hockey,D3,,,,,,,https://athletics.misericordia.edu/sports/field-hockey/roster,sidearm,,
+Montclair State University,442,https://www.montclairathletics.com/sports/field-hockey,D3,,,,,,,https://montclairathletics.com/sports/field-hockey/roster,sidearm,,
+Moravian University,443,https://moraviansports.com/sports/fh/index,D3,,,,,,,https://www.moraviansports.com/sports/fh/2026-27/roster,prestosports,,
+Mount Holyoke College,449,https://athletics.mtholyoke.edu/sports/fh/2026-27,D3,,,,,,,https://athletics.mtholyoke.edu/sports/fh/2026-27/roster,prestosports,,
+Muhlenberg College,453,https://www.muhlenbergsports.com/sports/field-hockey,D3,,,,,,,https://muhlenbergsports.com/sports/field-hockey/roster,sidearm,,
+Nazareth University,461,https://www.nazathletics.com/sports/field-hockey,D3,,,,,,,https://nazathletics.com/sports/field-hockey/roster,sidearm,,
+Neumann University,1254,https://www.neumannathletics.com/sports/field-hockey,D3,,,,,,,https://www.neumannathletics.com/sports/field-hockey/roster,sidearm,,
+New England College,467,https://athletics.nec.edu/sports/field-hockey,D3,,,,,,,https://athletics.nec.edu/sports/field-hockey/roster,sidearm,,
+Nichols College,484,https://www.nicholsathletics.com/sports/field-hockey,D3,,,,,,,https://nicholsathletics.com/sports/field-hockey/roster,sidearm,,
+Oberlin College,515,https://www.goyeo.com/sports/field-hockey,D3,,,,,,,https://goyeo.com/sports/field-hockey/roster,sidearm,,
+Ohio Wesleyan University,520,https://battlingbishops.com/sports/field-hockey,D3,,,,,,,https://battlingbishops.com/sports/field-hockey/roster,sidearm,,
+Penn State Harrisburg,30081,https://psuharrisburgsports.com/sports/field-hockey,D3,,,,,2024,,https://psuharrisburgsports.com/sports/field-hockey/roster,sidearm,,
+Plymouth State University,548,https://athletics.plymouth.edu/sports/field-hockey,D3,,,,,,,https://athletics.plymouth.edu/sports/field-hockey/roster,sidearm,,
+Ramapo College,564,https://www.ramapoathletics.com/sports/field-hockey,D3,,,,,,,https://ramapoathletics.com/sports/field-hockey/roster,sidearm,,
+Randolph-Macon College,565,https://www.rmcathletics.com/sports/field-hockey,D3,,,,,,,https://rmcathletics.com/sports/field-hockey/roster,sidearm,,
+Regis College (Massachusetts),569,https://www.goregispride.com/sports/fh/index,D3,,,,,,,https://www.goregispride.com/sports/fh/2026-27/roster,prestosports,,
+Rensselaer Polytechnic Institute,570,https://rpiathletics.com/sports/field-hockey,D3,,,,,,,https://rpiathletics.com/sports/field-hockey/roster,sidearm,,
+Rhodes College,573,https://www.rhodeslynx.com/sports/field-hockey,D3,,,,,,,https://rhodeslynx.com/sports/field-hockey/roster,sidearm,,
+Rivier University,18422,https://www.rivierathletics.com/sports/field-hockey,D3,,,,,,,https://rivierathletics.com/sports/field-hockey/roster,sidearm,,
+Roanoke College,578,https://maroons.roanoke.edu/sports/field-hockey,D3,,,,,,,https://roanokemaroons.com/sports/field-hockey/roster,sidearm,,
+Roger Williams University,583,https://www.rwuhawks.com/sports/field-hockey,D3,,,,,,,https://rwuhawks.com/sports/field-hockey/roster,sidearm,,
+Rowan University,259,https://www.rowanathletics.com/sports/field-hockey,D3,,,,,,,https://www.rowanathletics.com/sports/field-hockey/roster,sidearm,,
+Russell Sage College,11036,https://www.sagegators.com/sports/fh/index,D3,,,,,,,https://www.sagegators.com/sports/fh/2026-27/roster,prestosports,,
+Saint Francis (PA),600,https://sfuathletics.com/sports/field-hockey,D1,,,,,,,https://sfuathletics.com/sports/field-hockey/roster,sidearm,https://stats.ncaa.org/team/600/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=600&game_sport_year_ctl_id=16461&stats_player_seq=-100
+Saint Joseph's College (Maine),605,https://www.gomonks.com/sports/field-hockey,D3,,,,,,,https://gomonks.com/sports/field-hockey/roster,sidearm,,
+Salem State University,621,https://www.salemstatevikings.com/sports/fh/index,D3,,,,,,,https://salemstatevikings.com/sports/fh/2026-27/roster,prestosports,,
+Salisbury University,622,https://www.suseagulls.com/sports/field-hockey,D3,,,,,,,https://suseagulls.com/sports/field-hockey/roster,sidearm,,
+Salve Regina University,623,https://www.salveathletics.com/sports/field-hockey,D3,,,,,,,https://salveathletics.com/sports/field-hockey/roster,sidearm,,
+Shenandoah University,637,https://www.suhornets.com/sports/field-hockey,D3,,,,,,,https://suhornets.com/sports/field-hockey/roster,sidearm,,
+Simmons University,640,https://athletics.simmons.edu/sports/field-hockey,D3,,,,,,,https://athletics.simmons.edu/sports/field-hockey/roster,sidearm,,
+Skidmore College,642,https://skidmoreathletics.com/sports/field-hockey,D3,,,,,,,https://skidmoreathletics.com/sports/field-hockey/roster,sidearm,,
+Smith College,644,https://www.gosmithbears.com/sports/fhockey,D3,,,,,,,https://gosmithbears.com/sports/field-hockey/roster,sidearm,,
+Springfield College,673,https://springfieldcollegepride.com/sports/field-hockey,D3,,,,,,,https://springfieldcollegepride.com/sports/field-hockey/roster,sidearm,,
+St. John Fisher University,601,https://www.sjfathletics.com/sports/field-hockey,D3,,,,,,,https://sjfathletics.com/sports/field-hockey/roster,sidearm,,
+St. Lawrence University,607,https://www.saintsathletics.com/sports/field-hockey,D3,,,,,,,https://saintsathletics.com/sports/field-hockey/roster,sidearm,,
+St. Mary's College of Maryland,611,https://www.smcmathletics.com/sports/field-hockey,D3,,,,,,,https://smcmathletics.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Brockport,78,https://gobrockport.com/sports/field-hockey,D3,,,,,,,https://gobrockport.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Cortland,168,https://www.cortlandreddragons.com/sports/field-hockey,D3,,,,,,,https://www.cortlandreddragons.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Geneseo,247,https://www.geneseoknights.com/sports/field-hockey,D3,,,,,,,https://geneseoknights.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Morrisville,30067,https://morrisvillemustangs.com/sports/field-hockey,D3,,,,,,,https://morrisvillemustangs.com/sports/field-hockey/roster,sidearm,,
+State University of New York at New Paltz,475,https://www.nphawks.com/sports/field-hockey,D3,,,,,,,https://nphawks.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Oneonta,526,https://www.oneontaathletics.com/sports/field-hockey,D3,,,,,,,https://oneontaathletics.com/sports/field-hockey/roster,sidearm,,
+State University of New York at Oswego,530,https://oswegolakers.com/sports/field-hockey,D3,,,,,,,https://oswegolakers.com/sports/field-hockey/roster,sidearm,,
+Stevens Institute of Technology,679,https://www.stevensducks.com/sports/field-hockey,D3,,,,,,,https://stevensducks.com/sports/field-hockey/roster,sidearm,,
+Stevenson University,21852,https://www.gomustangsports.com/sports/field-hockey,D3,,,,,,,https://gomustangsports.com/sports/field-hockey/roster,sidearm,,
+Stockton University,681,https://www.stocktonathletics.com/sports/field-hockey,D3,,,,,,,https://stocktonathletics.com/sports/field-hockey/roster,sidearm,,
+Susquehanna University,685,https://suriverhawks.com/sports/field-hockey,D3,,,,,,,https://suriverhawks.com/sports/field-hockey/roster,sidearm,,
+Swarthmore College,686,https://swarthmoreathletics.com/sports/field-hockey,D3,,,,,,,https://swarthmoreathletics.com/sports/field-hockey/roster,sidearm,,
+Sweet Briar College,687,https://www.vixenathletics.com/sports/field-hockey,D3,,,,,,,https://vixenathletics.com/sports/field-hockey/roster,sidearm,,
+The College of New Jersey,712,https://www.tcnjathletics.com/sports/field-hockey,D3,,,,,,,https://tcnjathletics.com/sports/field-hockey/roster,sidearm,,
+The College of Wooster,807,https://www.woosterathletics.com/sports/field-hockey,D3,,,,,,,https://woosterathletics.com/sports/field-hockey/roster,sidearm,,
+Thomas College,2758,https://www.thomasathletics.com/sports/fhockey,D3,,,,,,,https://athletics.thomas.edu/sports/field-hockey/roster,sidearm,,
+Transylvania University,28749,https://www.transysports.com/sports/fhockey,D3,,,,,,,https://www.transysports.com/sports/field-hockey/roster,sidearm,,
+Trinity College (Connecticut),713,https://www.bantamsports.com/sports/fhockey,D3,,,,,,,https://bantamsports.com/sports/field-hockey/roster,sidearm,,
+Tufts University,717,https://www.gotuftsjumbos.com/sports/field-hockey,D3,,,,,,,https://gotuftsjumbos.com/sports/field-hockey/roster,sidearm,,
+Union College (New York),727,https://www.unionathletics.com/sports/field-hockey,D3,,,,,,,https://unionathletics.com/sports/field-hockey/roster,sidearm,,
+University of Hartford,272,https://hartfordhawks.com/sports/field-hockey,D3,,,,,2025,,https://hartfordhawks.com/sports/field-hockey/roster,sidearm,,
+University of Lynchburg,374,https://www.lynchburgsports.com/sports/field-hockey,D3,,,,,,,https://lynchburgsports.com/sports/field-hockey/roster,sidearm,,
+"University of Maine, Farmington",379,https://www.goUMFbeavers.com/sports/field-hockey,D3,,,,,,,https://goumfbeavers.com/sports/field-hockey/roster,sidearm,,
+University of Mary Washington,390,https://www.umweagles.com/sports/field-hockey,D3,,,,,,,https://umweagles.com/sports/field-hockey/roster,sidearm,,
+University of Massachusetts Boston,401,https://www.beaconsathletics.com/sports/fhock,D3,,,,,2026,,https://beaconsathletics.com/sports/field-hockey/roster,sidearm,,
+"University of Massachusetts, Dartmouth",656,https://www.corsairathletics.com/sports/field-hockey,D3,,,,,,,https://corsairathletics.com/sports/fhockey/roster,sidearm,,
+University of New England,1255,https://athletics.une.edu/sports/field-hockey,D3,,,,,,,https://athletics.une.edu/sports/field-hockey/roster,sidearm,,
+University of Rochester,581,https://uofrathletics.com/sports/field-hockey,D3,,,,,,,https://uofrathletics.com/sports/field-hockey/roster,sidearm,,
+University of Saint Joseph (CT),8687,https://www.usjbluejays.com/sports/fh/2026-27,D3,,,,,,,https://www.usjbluejays.com/sports/fh/2026-27/roster,prestosports,,
+University of Scranton,633,https://athletics.scranton.edu/sports/field-hockey?path=fhockey,D3,,,,,,,https://athletics.scranton.edu/sports/field-hockey/roster,sidearm,,
+University of Southern Maine,662,https://southernmainehuskies.com/sports/field-hockey,D3,,,,,,,https://southernmainehuskies.com/sports/field-hockey/roster,sidearm,,
+University of the South,652,https://sewaneetigers.com/sports/fhockey,D3,,,,,,,https://sewaneetigers.com/sports/field-hockey/roster,sidearm,,
+Ursinus College,730,https://www.ursinusathletics.com/sports/field-hockey,D3,,,,,,,https://ursinusathletics.com/sports/field-hockey/roster,sidearm,,
+Utica University,733,https://www.uticapioneers.com/sports/field-hockey,D3,,,,,,,https://uticapioneers.com/sports/field-hockey/roster,sidearm,,
+Vassar College,737,https://www.vassarathletics.com/sports/field-hockey,D3,,,,,,,https://www.vassarathletics.com/sports/field-hockey/roster,sidearm,,
+Vermont State University Castleton,123,https://www.castletonsports.com/sports/fhockey,D3,,,,,,,https://castletonsports.com/sports/field-hockey/roster,sidearm,,
+Washington and Jefferson College,751,https://www.gopresidents.com/sports/field-hockey,D3,,,,,,,https://gopresidents.com/sports/field-hockey/roster,sidearm,,
+Washington and Lee University,752,https://generalssports.com/sports/field-hockey,D3,,,,,,,https://generalssports.com/sports/field-hockey/roster,sidearm,,
+Washington College (Maryland),753,https://www.WashingtonCollegeSports.com/index.aspx?path=fhockey,D3,,,,,,,https://washcollsports.com/sports/field-hockey/roster,sidearm,,
+Wellesley College,760,https://www.wellesleyblue.com/sports/field-hockey,D3,,,,,,,https://wellesleyblue.com/sports/field-hockey/roster,sidearm,,
+Wesleyan University (CT),764,https://athletics.wesleyan.edu/sports/field-hockey,D3,,,,,,,https://athletics.wesleyan.edu/sports/field-hockey/roster,sidearm,,
+Western Connecticut State University,770,https://www.westconnathletics.com/sports/fhockey,D3,,,,,,,https://westconnathletics.com/sports/field-hockey/roster,sidearm,,
+Western New England University,775,https://www.wnegoldenbears.com/sports/field-hockey,D3,,,,,,,https://wnegoldenbears.com/sports/field-hockey/roster,sidearm,,
+Westfield State University,777,https://westfieldstateowls.com/sports/fh/2026-27,D3,,,,,,,https://westfieldstateowls.com/sports/fh/2026-27/roster,prestosports,,
+Wheaton College (Massachusetts),779,https://wheatoncollegelyons.com/sports/field-hockey,D3,,,,,,,https://wheatoncollegelyons.com/sports/field-hockey/roster,sidearm,,
+Widener University,783,https://www.widenerpride.com/sports/field-hockey,D3,,,,,,,https://widenerpride.com/sports/field-hockey/roster,sidearm,,
+Wilkes University,784,https://www.gowilkesu.com/sports/field-hockey,D3,,,,,,,https://gowilkesu.com/sports/field-hockey/roster,sidearm,,
+William Paterson University of New Jersey,787,https://www.wpupioneers.com/sports/fhockey,D3,,,,,,,https://www.wpupioneers.com/sports/field-hockey/roster,sidearm,,
+Williams College,789,https://ephsports.williams.edu/sports/fhockey,D3,,,,,,,https://ephsports.williams.edu/sports/field-hockey/roster,sidearm,,
+Wilson College,12973,https://www.wilsonphoenix.com/sports/field-hockey,D3,,,,,,,https://wilsonphoenix.com/sports/field-hockey/roster,sidearm,,
+Wittenberg University,806,https://wittenbergtigers.com/sports/fh/2026-27,D3,,,,,,,https://wittenbergtigers.com/sports/fh/2026-27/roster,prestosports,,
+Worcester Polytechnic Institute,808,https://athletics.wpi.edu/sports/field-hockey,D3,,,,,,,https://athletics.wpi.edu/sports/field-hockey/roster,sidearm,,
+Worcester State University,809,https://www.wsulancers.com/sports/fh/2026-27,D3,,,,,,,https://www.wsulancers.com/sports/fh/2026-27/roster,prestosports,,
+York College (Pennsylvania),815,https://www.ycpspartans.com/sports/field-hockey,D3,,,,,,,https://ycpspartans.com/sports/field-hockey/roster,sidearm,,
+Lindenwood,30136,https://lindenwoodlions.com/sports/field-hockey,D1,D2,,,,,2023,,sidearm,https://stats.ncaa.org/team/30136/stats/16461,https://stats.ncaa.org/player/game_by_game?org_id=30136&game_sport_year_ctl_id=16461&stats_player_seq=-100

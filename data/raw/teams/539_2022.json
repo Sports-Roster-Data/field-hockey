@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2022",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:03:49.860506+00:00",
+  "requested_url": "https://goPSUsports.com/sports/field-hockey/roster/2022",
+  "source_url": "https://gopsusports.com/sports/field-hockey/roster/season/2022",
+  "roster_url": "https://goPSUsports.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "table",
   "team": "Penn St.",
   "ncaa_id": 539,
   "url": "https://gopsusports.com/sports/field-hockey",
@@ -9,7 +19,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Mackenzie Allessie",
       "jersey": "2",
       "position": "M",
@@ -25,7 +35,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Gladieux",
       "jersey": "3",
       "position": "F",
@@ -41,7 +51,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Madison Tambroni",
       "jersey": "4",
       "position": "M",
@@ -57,7 +67,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Carly Gannon",
       "jersey": "5",
       "position": "F",
@@ -73,7 +83,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Riley Taylor",
       "jersey": "6",
       "position": "F",
@@ -89,7 +99,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Julia Lamb",
       "jersey": "7",
       "position": "F",
@@ -105,7 +115,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Elena Vos",
       "jersey": "8",
       "position": "M",
@@ -121,7 +131,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Morgan McMenamin",
       "jersey": "9",
       "position": "F",
@@ -137,7 +147,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Madison Reese",
       "jersey": "10",
       "position": "D",
@@ -153,7 +163,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Meghan Reese",
       "jersey": "11",
       "position": "M",
@@ -169,7 +179,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Brie Barraco",
       "jersey": "12",
       "position": "GK",
@@ -185,7 +195,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Ella Jennes",
       "jersey": "13",
       "position": "F",
@@ -201,7 +211,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Lauren Delgado",
       "jersey": "14",
       "position": "GK",
@@ -217,7 +227,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Aubrey Semler",
       "jersey": "15",
       "position": "F",
@@ -233,7 +243,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Anna Simon",
       "jersey": "17",
       "position": "M",
@@ -249,7 +259,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Emily Farrell",
       "jersey": "18",
       "position": "D",
@@ -265,7 +275,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Grace Wallis",
       "jersey": "19",
       "position": "F",
@@ -281,7 +291,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Anouk Knuvers",
       "jersey": "20",
       "position": "D",
@@ -297,7 +307,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Caroline Myers",
       "jersey": "21",
       "position": "F",
@@ -313,7 +323,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Jemma Punch",
       "jersey": "23",
       "position": "F",
@@ -329,7 +339,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Gery Schnarrs",
       "jersey": "26",
       "position": "D",
@@ -345,7 +355,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Drew Taylor",
       "jersey": "27",
       "position": "F",
@@ -361,7 +371,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Emily Bullard",
       "jersey": "30",
       "position": "GK",
@@ -377,7 +387,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Kelsey Love",
       "jersey": "33",
       "position": "D",
@@ -393,7 +403,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Sofia Acosta",
       "jersey": "34",
       "position": "D",
@@ -409,7 +419,7 @@
     {
       "team": "Penn St.",
       "season": "2022",
-      "division": "",
+      "division": "D1",
       "name": "Sophia Mannino",
       "jersey": "42",
       "position": "M",

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2023",
+  "division": "D3",
+  "fetched_at": "2026-12-21T23:17:35.486229+00:00",
+  "requested_url": "https://www.wpupioneers.com/sports/field-hockey/roster/2023",
+  "source_url": "https://www.wpupioneers.com/sports/football/roster/dennis-goodman/2977",
+  "roster_url": "https://www.wpupioneers.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "William Paterson University of New Jersey",
+  "ncaa_id": 787,
+  "url": "https://www.wpupioneers.com/sports/fhockey",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2023 season",
+  "player_count": 0,
+  "players": []
+}

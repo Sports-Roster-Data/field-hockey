@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2021",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:05:03.518903+00:00",
+  "requested_url": "https://yalebulldogs.com/sports/field-hockey/roster/2021",
+  "source_url": "https://yalebulldogs.com/sports/field-hockey/roster/2021",
+  "roster_url": "https://yalebulldogs.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
   "team": "Yale",
   "ncaa_id": 813,
   "url": "https://yalebulldogs.com/sports/field-hockey",
@@ -9,7 +19,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Luanna Summer",
       "jersey": "",
       "position": "GK",
@@ -25,7 +35,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Iliana Cabral",
       "jersey": "",
       "position": "M",
@@ -41,7 +51,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Katie Pieterse",
       "jersey": "",
       "position": "D",
@@ -57,7 +67,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "April Kim",
       "jersey": "",
       "position": "M",
@@ -73,7 +83,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Anissa Abboud",
       "jersey": "",
       "position": "F",
@@ -89,7 +99,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Laine Garber",
       "jersey": "",
       "position": "D",
@@ -105,7 +115,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Katie So",
       "jersey": "",
       "position": "F",
@@ -121,14 +131,14 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Imogen Davies",
       "jersey": "",
       "position": "M",
       "height": "5-8",
       "major": "",
       "hometown": "Kilmacolm, Scotland",
-      "high_school": "St. Columba\u2019s School",
+      "high_school": "St. Columba’s School",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/imogen-davies/16287",
       "class": "Senior",
@@ -137,7 +147,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Ashley Kim",
       "jersey": "",
       "position": "F",
@@ -153,8 +163,8 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
-      "name": "Th\u00e9odora Dillman",
+      "division": "D1",
+      "name": "Théodora Dillman",
       "jersey": "",
       "position": "M",
       "height": "5-8",
@@ -169,7 +179,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Nicole Gotthardt",
       "jersey": "",
       "position": "F",
@@ -179,13 +189,13 @@
       "high_school": "Chaminade College Preparatory",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/nicole-gotthardt/16292",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Lena Ansari",
       "jersey": "",
       "position": "F",
@@ -201,7 +211,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Julia Fortier",
       "jersey": "",
       "position": "M",
@@ -211,13 +221,13 @@
       "high_school": "North Shore Country Day School",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/julia-fortier/16290",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Maddy Wong",
       "jersey": "",
       "position": "M",
@@ -233,7 +243,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Alissa Wong",
       "jersey": "",
       "position": "M",
@@ -249,7 +259,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Sarah King",
       "jersey": "",
       "position": "M",
@@ -265,7 +275,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Colette Staadecker",
       "jersey": "",
       "position": "D",
@@ -275,13 +285,13 @@
       "high_school": "Wellington College",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/colette-staadecker/16323",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Ellie Barlow",
       "jersey": "",
       "position": "F",
@@ -291,13 +301,13 @@
       "high_school": "Repton",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/ellie-barlow/16318",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Kelly Dolan",
       "jersey": "",
       "position": "F",
@@ -313,7 +323,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Julia Freedman",
       "jersey": "",
       "position": "F",
@@ -323,13 +333,13 @@
       "high_school": "Greenwich Academy",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/julia-freedman/16321",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Rachel Brown",
       "jersey": "",
       "position": "M",
@@ -345,7 +355,7 @@
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Lily Ramsey",
       "jersey": "",
       "position": "F",
@@ -355,13 +365,13 @@
       "high_school": "Oak Knoll",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/lily-ramsey/16322",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Keely Comizio",
       "jersey": "",
       "position": "D",
@@ -371,13 +381,13 @@
       "high_school": "Oak Knoll",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/keely-comizio/16320",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     },
     {
       "team": "Yale",
       "season": "2021",
-      "division": "",
+      "division": "D1",
       "name": "Alexa Pitts",
       "jersey": "",
       "position": "GK",
@@ -387,7 +397,7 @@
       "high_school": "Hempfield",
       "previous_school": "",
       "url": "https://yalebulldogs.com/sports/field-hockey/roster/alexa-pitts/16319",
-      "class": "Fy.",
+      "class": "Freshman",
       "ncaa_id": 813
     }
   ]

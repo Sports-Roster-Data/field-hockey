@@ -326,3 +326,72 @@ def test_successful_promotion_changes_only_target_season(tmp_path, monkeypatch):
     promoted = json.loads((destination / "json/rosters_fhockey_2026.json").read_text())
     assert [p["name"] for p in promoted] == ["Jane Doe"]
     assert (destination / "reports/profile_enrichment_fhockey_2026.json").exists()
+
+
+def test_manifest_resolves_division_and_membership_by_season(tmp_path):
+    path = tmp_path / "teams.csv"
+    path.write_text(
+        "school,org_id,url,division,division_2021,last_season\n"
+        "Always,1,https://a.example.edu,D1,,\n"
+        "Moved,2,https://b.example.edu,D1,D2,2023\n",
+        encoding="utf-8",
+    )
+
+    def divisions(season):
+        teams = publication.load_team_manifest(path, require_division=True, season=season)
+        return {t["team"]: t["division"] for t in teams}
+
+    assert divisions("2021") == {"Always": "D1", "Moved": "D2"}
+    assert divisions("2023") == {"Always": "D1", "Moved": "D1"}
+    assert divisions("2024") == {"Always": "D1"}
+
+
+def test_manifest_omits_programs_before_their_first_season(tmp_path):
+    path = tmp_path / "teams.csv"
+    header = "school,org_id,url,division,first_season,last_season\n"
+    path.write_text(
+        header
+        + "Always,1,https://a.example.edu,D1,,\n"
+        + "New,2,https://b.example.edu,D3,2023,\n"
+        + "Brief,3,https://c.example.edu,D2,2022,2023\n",
+        encoding="utf-8",
+    )
+
+    def names(season):
+        return [t["team"] for t in publication.load_team_manifest(path, season=season)]
+
+    assert names("2021") == ["Always"]
+    assert names("2022") == ["Always", "Brief"]
+    assert names("2023") == ["Always", "New", "Brief"]
+    assert names("2024") == ["Always", "New"]
+    assert names(None) == ["Always", "New", "Brief"]
+
+    path.write_text(header + "Bad,1,https://a.example.edu,D1,23,\n", encoding="utf-8")
+    with pytest.raises(publication.PublicationError, match="first_season must be"):
+        publication.load_team_manifest(path, season="2023")
+
+
+def test_exceptions_with_a_season_column_apply_only_to_that_season(tmp_path):
+    path = tmp_path / "exceptions.csv"
+    path.write_text(
+        "season,org_id,reason,review_date\n"
+        "2021,1,blocked,2026-12-22\n"
+        "2022,1,blocked,2026-12-22\n"
+        "2022,2,redirect,2026-12-22\n",
+        encoding="utf-8",
+    )
+    assert set(publication.load_exceptions(path, season="2021")) == {1}
+    assert set(publication.load_exceptions(path, season="2022")) == {1, 2}
+    assert publication.load_exceptions(path, season="2023") == {}
+    with pytest.raises(publication.PublicationError, match="season is required"):
+        publication.load_exceptions(path)
+
+
+def test_historical_snapshot_checks_division_when_manifest_has_one(tmp_path):
+    config = team(1)
+    legacy_player = player(config)
+    legacy_player["division"] = ""
+    write_cache(tmp_path, config, cache(config, [legacy_player]))
+
+    with pytest.raises(publication.PublicationError, match="wrong division"):
+        publication.load_snapshot(tmp_path, "2026", [config], historical=True)

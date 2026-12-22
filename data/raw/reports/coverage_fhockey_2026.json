@@ -1,10 +1,10 @@
 {
   "season": "2026",
-  "generated_at": "2026-11-06T06:52:45.736448+00:00",
+  "generated_at": "2026-12-22T02:55:35.435974+00:00",
   "publication_status": "partial",
   "expected_teams": 281,
-  "successful_teams": 279,
-  "player_count": 6402,
+  "successful_teams": 280,
+  "player_count": 6415,
   "divisions": {
     "D1": {
       "expected": 82,
@@ -26,25 +26,15 @@
     },
     "D3": {
       "expected": 165,
-      "successful": 163,
+      "successful": 164,
       "empty": 0,
-      "failed": 2,
+      "failed": 1,
       "unsupported": 0,
-      "waived": 2,
-      "players": 3619
+      "waived": 1,
+      "players": 3632
     }
   },
   "uncovered_teams": [
-    {
-      "team": "Goucher College",
-      "ncaa_id": 1467,
-      "division": "D3",
-      "url": "https://athletics.goucher.edu/sports/fh/index",
-      "status": "http_error",
-      "error": "HTTP 202",
-      "source_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
-      "platform": ""
-    },
     {
       "team": "Keystone College",
       "ncaa_id": 30047,
@@ -57,14 +47,6 @@
     }
   ],
   "coverage_exceptions": [
-    {
-      "org_id": "1467",
-      "team": "Goucher College",
-      "reason": "Official PrestoSports roster page does not expose parseable player rows as of 2026-11-05",
-      "attempted_url": "https://athletics.goucher.edu/sports/fh/2026-27/roster",
-      "review_date": "2026-11-05",
-      "latest_error": "no supported roster markup found for prestosports"
-    },
     {
       "org_id": "30047",
       "team": "Keystone College",

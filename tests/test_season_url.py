@@ -181,3 +181,14 @@ def test_mixed_division_batch_preserves_each_team_division():
     ]
     results = scraper.scrape_rosters(teams, "2026")
     assert [result.players[0].division for result in results] == ["D1", "D3"]
+
+
+def test_past_season_urls_are_season_specific():
+    from fhockey_roster_scraper import URLBuilder
+
+    assert URLBuilder.past_season_urls("https://a.edu/sports/fh/2026-27/roster", "2021") == [
+        "https://a.edu/sports/fh/2021-22/roster"]
+    urls = URLBuilder.past_season_urls("https://b.edu/sports/field-hockey/roster", "2021")
+    base = "https://b.edu/sports/field-hockey/roster"
+    assert urls == [f"{base}/2021", f"{base}/2021-22",
+                    f"{base}/season/2021", f"{base}/season/2021-22"]

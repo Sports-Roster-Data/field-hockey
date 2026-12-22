@@ -70,8 +70,44 @@ year.
 The build writes `teams.csv` and `data/manifests/team_directory_2026.json` with
 source provenance and per-division counts. Conflicting school names/URLs,
 unresolved NCAA IDs, and unofficial roster URLs stop the build rather than
-being silently guessed. The original 82-team Division I input is preserved as
-`data/manifests/teams_2021_2025.csv` for historical aggregate rebuilds.
+being silently guessed. The team list for earlier seasons is
+`data/manifests/teams_2021_2025.csv`.
+
+### Comparing seasons
+
+All seasons cover Divisions I, II and III. Ten rosters are known to be missing,
+each listed with its reason in `data/manifests/coverage_exceptions_2021_2025.csv`
+or `coverage_exceptions_2026.csv`:
+
+| School | Division | Missing | Reason |
+|---|---|---|---|
+| Dominican (NY) | D2 | 2021-2025 | Site blocks automated access; no saved pages available |
+| William Paterson | D3 | 2023 | Season page redirects to the current roster |
+| Frostburg State | D2 | 2025 | Season page redirects to the current roster |
+| Lancaster Bible | D3 | 2025 | Season page redirects to the current roster |
+| Keystone | D3 | 2025, 2026 | 2025 redirects to the current roster; 2026 page has no players |
+
+Other PrestoSports schools that block automated access were imported from roster
+pages saved by hand in a browser. The 2021-2025 list is the 2026 sponsor list
+plus Lindenwood, so other programs dropped before 2026 are absent.
+
+Thirteen programs began during this period and are not expected before the
+`first_season` in the historical manifest: Lander, Lycoming, Marian (WI),
+Maryville (MO) and Wingate (2022); Roberts Wesleyan (2023); D'Youville and Penn
+State Harrisburg (2024); Alfred, Barton and Hartford (2025); John Carroll and
+UMass Boston (2026). Penn State Harrisburg's 2023 club season is excluded.
+
+Division is recorded per season. In the historical manifest a `division_YYYY`
+column overrides `division` for that year (Lindenwood, Queens and Stonehill were
+D2 in 2021; Mercyhurst through 2023; New Haven through 2024). `first_season`
+marks programs that started after 2021, and `last_season`
+marks discontinued programs (Lindenwood, after 2023). Saint Francis (PA) is D1
+through 2025 and D3 in 2026. Any other D2/D3 reclassification is not tracked and
+shows the 2026 division.
+
+`ncaa_id` identifies the same school in every season. Versions of the historical
+data before December 2026 had shifted IDs for La Salle, Lafayette, Lehigh,
+Liberty, Lindenwood and LIU.
 
 ## Fetching strategy
 
@@ -267,7 +303,9 @@ URL, review date, and latest error. Then add `--allow-partial
 --coverage-exceptions data/manifests/coverage_exceptions_2026.csv` to the
 scraper, backfiller, validation, and promotion commands. This produces
 `publication_status: "partial"` and lists every uncovered team in the coverage
-report; exceptions are never silent.
+report; exceptions are never silent. The 2021-2025 exceptions share one file,
+`data/manifests/coverage_exceptions_2021_2025.csv`, whose `season` column says
+which season each row applies to.
 
 Rebuild derived outputs without fetching:
 
@@ -276,19 +314,23 @@ uv run src/roster_publication.py rebuild --season 2026 --teams-csv teams.csv \
   --raw-dir data/raw
 ```
 
-Rebuild the historical Division I aggregates from their existing caches without
+Rebuild the 2021-2025 aggregates from their existing caches without
 rewriting any historical roster cache:
 
 ```bash
 for YEAR in 2021 2022 2023 2024 2025; do
   uv run src/roster_publication.py rebuild-historical --season "$YEAR" \
-    --teams-csv data/manifests/teams_2021_2025.csv --raw-dir data/raw
+    --teams-csv data/manifests/teams_2021_2025.csv --raw-dir data/raw \
+    --coverage-exceptions data/manifests/coverage_exceptions_2021_2025.csv \
+    --allow-partial
 done
 ```
 
-Historical caches are not normalized or re-scraped by this command. Their known
-blank names and duplicate rows remain as legacy data-quality warnings; the
-rebuild restores complete aggregates without silently changing those rosters.
+Past seasons are scraped from season-specific URLs only, never the current
+roster page. Player profiles are not used for `class` in past seasons: old
+profile links redirect to a player's latest season. Blank `hometown`,
+`high_school` and `previous_school` values may be filled from the same player's
+other seasons at the same school.
 
 ## Testing
 

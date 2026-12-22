@@ -76,7 +76,9 @@ class ProfileBackfiller:
         self.fetcher.close()
 
     def _load_caches(self) -> List[Tuple[Path, Dict[str, Any]]]:
-        teams = load_team_manifest(self.teams_csv, require_division=not self.historical)
+        teams = load_team_manifest(
+            self.teams_csv, require_division=not self.historical, season=self.season
+        )
         self.snapshot = load_snapshot(
             self.raw_dir, self.season, teams, historical=self.historical
         )
@@ -318,7 +320,7 @@ def main() -> None:
         report = backfiller.run(
             args.batch_size, args.retry_all, args.max_profiles, args.retry_no_values,
             args.retry_field, args.normalize_only,
-            coverage_exceptions=load_exceptions(args.coverage_exceptions),
+            coverage_exceptions=load_exceptions(args.coverage_exceptions, season=args.season),
             allow_partial=args.allow_partial,
         )
     finally:

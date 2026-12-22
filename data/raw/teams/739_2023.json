@@ -1,4 +1,14 @@
 {
+  "schema_version": 2,
+  "season": "2023",
+  "division": "D1",
+  "fetched_at": "2026-12-21T23:04:42.423728+00:00",
+  "requested_url": "https://villanova.com/sports/field-hockey/roster/2023",
+  "source_url": "https://villanova.com/sports/field-hockey/roster/2023",
+  "roster_url": "https://villanova.com/sports/field-hockey/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
   "team": "Villanova",
   "ncaa_id": 739,
   "url": "https://villanova.com/sports/field-hockey",
@@ -9,11 +19,11 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Shannon Drakeley",
       "jersey": "1",
       "position": "D",
-      "height": "5-3",
+      "height": "",
       "major": "",
       "hometown": "West Chester, Pa.",
       "high_school": "Bayard Rustin",
@@ -25,7 +35,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Jane Bresnahan",
       "jersey": "3",
       "position": "M",
@@ -41,7 +51,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Emma Schwarz",
       "jersey": "4",
       "position": "M",
@@ -57,7 +67,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Mia Albano",
       "jersey": "5",
       "position": "F",
@@ -73,7 +83,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Evelyn O'Neill",
       "jersey": "6",
       "position": "M",
@@ -89,7 +99,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Maeve Boston",
       "jersey": "7",
       "position": "M",
@@ -105,7 +115,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Addie Froehlich",
       "jersey": "8",
       "position": "D",
@@ -121,7 +131,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Anne Drabbe",
       "jersey": "10",
       "position": "M",
@@ -137,7 +147,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Meghan Mitchell",
       "jersey": "11",
       "position": "F",
@@ -153,7 +163,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Mia Coval",
       "jersey": "12",
       "position": "M",
@@ -169,11 +179,11 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Sabine de Ruijter",
       "jersey": "14",
       "position": "D",
-      "height": "5-7",
+      "height": "",
       "major": "",
       "hometown": "Huizen, Netherlands",
       "high_school": "Goois Lyceum",
@@ -185,7 +195,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Emma Leppert",
       "jersey": "15",
       "position": "GK",
@@ -201,7 +211,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Anna Shirley",
       "jersey": "16",
       "position": "M",
@@ -217,7 +227,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Amanda Middleman",
       "jersey": "17",
       "position": "F",
@@ -233,7 +243,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Eva Van Der Goes",
       "jersey": "19",
       "position": "M",
@@ -249,7 +259,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Eileen Mazzaro",
       "jersey": "20",
       "position": "F",
@@ -265,7 +275,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Kate Soldan",
       "jersey": "21",
       "position": "D",
@@ -281,7 +291,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Gemma Lysaght",
       "jersey": "22",
       "position": "D",
@@ -297,7 +307,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Barrett Trigg",
       "jersey": "23",
       "position": "F",
@@ -313,7 +323,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Cate Voegele",
       "jersey": "24",
       "position": "D",
@@ -329,7 +339,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Raina Smolij",
       "jersey": "25",
       "position": "M",
@@ -345,7 +355,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Colleen Finnan",
       "jersey": "32",
       "position": "F",
@@ -361,11 +371,11 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Hannah Barsky",
       "jersey": "33",
       "position": "D",
-      "height": "5-6",
+      "height": "",
       "major": "",
       "hometown": "Washington Crossing, Pa.",
       "high_school": "Council Rock North",
@@ -377,7 +387,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Maddi Sears",
       "jersey": "35",
       "position": "GK",
@@ -393,7 +403,7 @@
     {
       "team": "Villanova",
       "season": "2023",
-      "division": "",
+      "division": "D1",
       "name": "Carey Werley",
       "jersey": "44",
       "position": "D",

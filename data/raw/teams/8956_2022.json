@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "season": "2022",
+  "division": "D2",
+  "fetched_at": "2026-12-21T23:16:45.116351+00:00",
+  "requested_url": "https://www.chargerathletics.com/sports/fh/2022-23/roster",
+  "source_url": "https://www.chargerathletics.com/sports/fh/2022-23/roster",
+  "roster_url": "https://www.chargerathletics.com/sports/fh/2026-27/roster",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Dominican University New York",
+  "ncaa_id": 8956,
+  "url": "https://www.chargerathletics.com/sports/fh/index",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}

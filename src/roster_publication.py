@@ -13,6 +13,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 import shutil
 import tempfile
 from collections import Counter
@@ -125,8 +126,19 @@ def atomic_csv_dump(path: Path, players: Sequence[dict[str, Any]]) -> None:
             os.unlink(temporary)
 
 
-def load_team_manifest(csv_path: str | Path, require_division: bool = False) -> list[dict[str, Any]]:
+def load_team_manifest(
+    csv_path: str | Path,
+    require_division: bool = False,
+    season: str | int | None = None,
+) -> list[dict[str, Any]]:
+    """Load the expected teams, resolved for ``season`` when one is given.
+
+    Multi-season manifests may carry a ``division_YYYY`` column, which overrides
+    ``division`` for that season, plus ``first_season`` and ``last_season``. A
+    program is not expected before the first or after the last.
+    """
     path = Path(csv_path)
+    season = normalize_season(season) if season is not None else None
     teams: list[dict[str, Any]] = []
     problems: list[str] = []
     seen_ids: set[int] = set()
@@ -134,7 +146,21 @@ def load_team_manifest(csv_path: str | Path, require_division: bool = False) -> 
         for line, row in enumerate(csv.DictReader(handle), start=2):
             school = (row.get("school") or "").strip()
             url = (row.get("url") or "").strip().rstrip("/")
-            division = (row.get("division") or "").strip().upper()
+            first_season = (row.get("first_season") or "").strip()
+            last_season = (row.get("last_season") or "").strip()
+            bounds_valid = True
+            for label, value in (("first_season", first_season), ("last_season", last_season)):
+                if value and not re.fullmatch(r"\d{4}", value):
+                    problems.append(f"{path}:{line}: {label} must be a four-digit year")
+                    bounds_valid = False
+            if season and bounds_valid and (
+                (first_season and season < first_season)
+                or (last_season and season > last_season)
+            ):
+                continue
+            division = (
+                (row.get(f"division_{season}") if season else None) or row.get("division") or ""
+            ).strip().upper()
             roster_url = (row.get("roster_url") or "").strip()
             platform = (row.get("platform") or "").strip().lower()
             try:
@@ -228,15 +254,19 @@ def load_snapshot(
                 problems.append(f"{path}: unsupported or missing cache schema_version")
             if str(cache.get("season")) != season:
                 problems.append(f"{path}: cache season is missing or incorrect")
-            if cache.get("division") != team.get("division", ""):
-                problems.append(f"{path}: division does not match manifest")
+        if (not historical or team.get("division")) and (
+            cache.get("division") != team.get("division", "")
+        ):
+            problems.append(f"{path}: division does not match manifest")
 
         for index, player in enumerate(cache_players):
             if player.get("ncaa_id") != team["ncaa_id"]:
                 problems.append(f"{path}: player {index} has wrong NCAA ID")
             if str(player.get("season")) != season:
                 problems.append(f"{path}: player {index} has wrong season")
-            if not historical and player.get("division") != team.get("division", ""):
+            if (not historical or team.get("division")) and (
+                player.get("division") != team.get("division", "")
+            ):
                 problems.append(f"{path}: player {index} has wrong division")
 
         caches.append(cache)
@@ -265,12 +295,28 @@ def load_snapshot(
     return Snapshot(season, list(teams), caches, players, zero_teams, failed_teams)
 
 
-def load_exceptions(path: str | Path | None) -> dict[int, dict[str, str]]:
+def load_exceptions(
+    path: str | Path | None, season: str | int | None = None
+) -> dict[int, dict[str, str]]:
+    """Load reviewed coverage exceptions, keyed by NCAA ID.
+
+    A file covering several seasons has a ``season`` column; only the rows for
+    ``season`` are returned.
+    """
+    season = normalize_season(season) if season is not None else None
     if not path:
         return {}
     exceptions: dict[int, dict[str, str]] = {}
     with open(path, newline="", encoding="utf-8-sig") as handle:
         for line, row in enumerate(csv.DictReader(handle), start=2):
+            if "season" in row:
+                row_season = (row["season"] or "").strip()
+                if not re.fullmatch(r"\d{4}", row_season):
+                    raise PublicationError([f"{path}:{line}: season must be a four-digit year"])
+                if season is None:
+                    raise PublicationError([f"{path}: a season is required to read this file"])
+                if row_season != season:
+                    continue
             try:
                 ncaa_id = int(row.get("org_id") or "")
             except ValueError as error:
@@ -616,7 +662,9 @@ def _add_common(parser: argparse.ArgumentParser, raw_default: bool = True) -> No
 
 
 def _load(args: argparse.Namespace, historical: bool = False) -> Snapshot:
-    teams = load_team_manifest(args.teams_csv, require_division=not historical)
+    teams = load_team_manifest(
+        args.teams_csv, require_division=not historical, season=args.season
+    )
     raw_dir = args.raw_dir if hasattr(args, "raw_dir") else args.source
     return load_snapshot(raw_dir, args.season, teams, historical=historical)
 
@@ -640,7 +688,7 @@ def main() -> None:
     args = parser.parse_args()
     historical = args.command == "rebuild-historical" or getattr(args, "historical", False)
     snapshot = _load(args, historical=historical)
-    exceptions = load_exceptions(args.coverage_exceptions)
+    exceptions = load_exceptions(args.coverage_exceptions, season=args.season)
     raw_dir = Path(args.raw_dir if hasattr(args, "raw_dir") else args.source)
 
     if args.command in {"rebuild", "rebuild-historical"}:

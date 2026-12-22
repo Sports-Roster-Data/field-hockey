@@ -1,29 +1,80 @@
 {
   "season": "2023",
-  "generated_at": "2026-11-06T01:04:36.160560+00:00",
-  "publication_status": "incomplete",
-  "expected_teams": 82,
-  "successful_teams": 81,
-  "player_count": 1938,
+  "generated_at": "2026-12-22T16:15:01.900196+00:00",
+  "publication_status": "partial",
+  "expected_teams": 275,
+  "successful_teams": 273,
+  "player_count": 6206,
   "divisions": {
-    "unassigned": {
+    "D1": {
       "expected": 82,
-      "successful": 81,
-      "empty": 1,
+      "successful": 82,
+      "empty": 0,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 1938
+      "players": 1985
+    },
+    "D2": {
+      "expected": 34,
+      "successful": 33,
+      "empty": 0,
+      "failed": 1,
+      "unsupported": 0,
+      "waived": 1,
+      "players": 792
+    },
+    "D3": {
+      "expected": 159,
+      "successful": 158,
+      "empty": 0,
+      "failed": 1,
+      "unsupported": 0,
+      "waived": 1,
+      "players": 3429
     }
   },
   "uncovered_teams": [
     {
-      "team": "Old Dominion",
-      "ncaa_id": 523,
-      "division": "",
-      "url": "https://odusports.com/sports/field-hockey"
+      "team": "Dominican University New York",
+      "ncaa_id": 8956,
+      "division": "D2",
+      "url": "https://www.chargerathletics.com/sports/fh/index",
+      "status": "http_error",
+      "error": "HTTP 202",
+      "source_url": "https://www.chargerathletics.com/sports/fh/2023-24/roster",
+      "platform": ""
+    },
+    {
+      "team": "William Paterson University of New Jersey",
+      "ncaa_id": 787,
+      "division": "D3",
+      "url": "https://www.wpupioneers.com/sports/fhockey",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2023 season",
+      "source_url": "https://www.wpupioneers.com/sports/football/roster/dennis-goodman/2977",
+      "platform": ""
     }
   ],
-  "coverage_exceptions": [],
+  "coverage_exceptions": [
+    {
+      "season": "2023",
+      "org_id": "787",
+      "team": "William Paterson University of New Jersey",
+      "reason": "Season roster page redirects to the current roster; season not retrievable",
+      "attempted_url": "https://www.wpupioneers.com/sports/field-hockey/roster/2023",
+      "review_date": "2026-12-22",
+      "latest_error": "page does not identify the 2023 season"
+    },
+    {
+      "season": "2023",
+      "org_id": "8956",
+      "team": "Dominican University New York",
+      "reason": "Archived roster not available: site blocks automated access and no saved page could be obtained",
+      "attempted_url": "https://www.chargerathletics.com/sports/fh/2023-24/roster",
+      "review_date": "2026-12-22",
+      "latest_error": "HTTP 202"
+    }
+  ],
   "validation_problems": []
 }

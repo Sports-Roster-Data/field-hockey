@@ -1,22 +1,61 @@
 {
   "season": "2024",
-  "generated_at": "2026-11-06T01:04:36.320277+00:00",
-  "publication_status": "complete",
-  "expected_teams": 82,
-  "successful_teams": 82,
-  "player_count": 2001,
+  "generated_at": "2026-12-22T16:15:01.915573+00:00",
+  "publication_status": "partial",
+  "expected_teams": 276,
+  "successful_teams": 275,
+  "player_count": 6383,
   "divisions": {
-    "unassigned": {
+    "D1": {
       "expected": 82,
       "successful": 82,
       "empty": 0,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 2001
+      "players": 2012
+    },
+    "D2": {
+      "expected": 34,
+      "successful": 33,
+      "empty": 0,
+      "failed": 1,
+      "unsupported": 0,
+      "waived": 1,
+      "players": 779
+    },
+    "D3": {
+      "expected": 160,
+      "successful": 160,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 3592
     }
   },
-  "uncovered_teams": [],
-  "coverage_exceptions": [],
+  "uncovered_teams": [
+    {
+      "team": "Dominican University New York",
+      "ncaa_id": 8956,
+      "division": "D2",
+      "url": "https://www.chargerathletics.com/sports/fh/index",
+      "status": "http_error",
+      "error": "HTTP 202",
+      "source_url": "https://www.chargerathletics.com/sports/fh/2024-25/roster",
+      "platform": ""
+    }
+  ],
+  "coverage_exceptions": [
+    {
+      "season": "2024",
+      "org_id": "8956",
+      "team": "Dominican University New York",
+      "reason": "Archived roster not available: site blocks automated access and no saved page could be obtained",
+      "attempted_url": "https://www.chargerathletics.com/sports/fh/2024-25/roster",
+      "review_date": "2026-12-22",
+      "latest_error": "HTTP 202"
+    }
+  ],
   "validation_problems": []
 }

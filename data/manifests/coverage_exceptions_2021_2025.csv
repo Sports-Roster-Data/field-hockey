@@ -1,0 +1,10 @@
+season,org_id,team,reason,attempted_url,review_date,latest_error
+2021,8956,Dominican University New York,Archived roster not available: site blocks automated access and no saved page could be obtained,https://www.chargerathletics.com/sports/fh/2021-22/roster,2026-12-22,HTTP 202
+2022,8956,Dominican University New York,Archived roster not available: site blocks automated access and no saved page could be obtained,https://www.chargerathletics.com/sports/fh/2022-23/roster,2026-12-22,HTTP 404
+2023,8956,Dominican University New York,Archived roster not available: site blocks automated access and no saved page could be obtained,https://www.chargerathletics.com/sports/fh/2023-24/roster,2026-12-22,HTTP 202
+2023,787,William Paterson University of New Jersey,Season roster page redirects to the current roster; season not retrievable,https://www.wpupioneers.com/sports/field-hockey/roster/2023,2026-12-22,page does not identify the 2023 season
+2024,8956,Dominican University New York,Archived roster not available: site blocks automated access and no saved page could be obtained,https://www.chargerathletics.com/sports/fh/2024-25/roster,2026-12-22,HTTP 202
+2025,8956,Dominican University New York,Archived roster not available: site blocks automated access and no saved page could be obtained,https://www.chargerathletics.com/sports/fh/2025-26/roster,2026-12-22,HTTP 202
+2025,243,Frostburg State University,Season roster page redirects to the current roster; season not retrievable,https://frostburgsports.com/sports/field-hockey/roster/2025,2026-12-22,page does not identify the 2025 season
+2025,30047,Keystone College,Season roster page redirects to the current roster; season not retrievable,https://www.gokcgiants.com/sports/field-hockey/roster/2025,2026-12-22,page does not identify the 2025 season
+2025,30085,Lancaster Bible College,Season roster page redirects to the current roster; season not retrievable,https://lbcchargers.com/sports/field-hockey/roster/2025,2026-12-22,page does not identify the 2025 season

@@ -185,3 +185,60 @@ def test_profile_biography_does_not_override_structured_high_school():
     assert parse_player_profile(html, p, audit=audit) is True
     assert p.high_school == "Official Academy"
     assert "low_confidence_fields" not in audit
+
+
+CLASSIC_CLASS_NAMED_HTML = """
+<ul><li class="sidearm-roster-player">
+  <div class="sidearm-roster-player-position"><span class="text-bold">
+    <span class="sidearm-roster-player-position-long-short">Midfield/Defense</span></span>
+    <span class="sidearm-roster-player-height">5-3</span></div>
+  <h3><a href="/sports/field-hockey/roster/jane-doe/1">Jane Doe</a></h3>
+  <span class="sidearm-roster-player-academic-year">So.</span>
+  <span class="sidearm-roster-player-academic-year">Sophomore</span>
+  <span class="sidearm-roster-player-hometown">York, Pa.</span>
+  <span class="sidearm-roster-player-highschool">York Suburban</span>
+</li></ul>
+"""
+
+
+def test_classic_layout_reads_class_named_fields():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import StandardScraper
+
+    scraper = StandardScraper(fetcher=object(), profiles_mode="never")
+    player = scraper._extract_players(
+        BeautifulSoup(CLASSIC_CLASS_NAMED_HTML, "html.parser"),
+        1, "Test", "2021", "D1", "https://example.edu/sports/field-hockey/roster/2021",
+    )[0]
+    assert (player.year, player.position, player.height) == ("Sophomore", "M/D", "5-3")
+    assert (player.hometown, player.high_school) == ("York, Pa.", "York Suburban")
+
+
+def test_profile_class_is_ignored_for_past_seasons():
+    from bs4 import BeautifulSoup
+    from fhockey_roster_scraper import DEFAULT_SEASON, parse_player_profile
+
+    html = "<dl><dt>Class</dt><dd>Senior</dd><dt>Hometown</dt><dd>York, Pa.</dd></dl>"
+    past = {"season": "2021", "class": "", "hometown": ""}
+    current = {"season": DEFAULT_SEASON, "class": "", "hometown": ""}
+    for row in (past, current):
+        parse_player_profile(BeautifulSoup(html, "html.parser"), row)
+    assert (past["class"], past["hometown"]) == ("", "York, Pa.")
+    assert current["class"] == "Senior"
+
+
+def test_class_value_strips_embedded_labels():
+    from fhockey_roster_scraper import FieldExtractors
+
+    normalize = FieldExtractors.normalize_academic_year
+    assert [normalize(v) for v in (
+        "Cl.: Sr", "Year: Fy.", "Class: Junior", "Pos.: D", "Soph.", "RS So.", "RSr.")] == [
+        "Senior", "Freshman", "Junior", "", "Sophomore", "Redshirt Sophomore", "Redshirt Senior"]
+
+
+def test_hometown_with_blank_side_leaves_no_slash():
+    from fhockey_roster_scraper import FieldExtractors
+
+    split = FieldExtractors.extract_hometown_parts
+    assert [split(v) for v in ("/", "Allentown, Pa/", "/ Bishop Fenwick", "York, Pa. / Suburban")] == [
+        ("", ""), ("Allentown, Pa", ""), ("", "Bishop Fenwick"), ("York, Pa.", "Suburban")]

@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "team": "Dominican University New York",
+    "ncaa_id": 8956,
+    "division": "D2",
+    "url": "https://www.chargerathletics.com/sports/fh/index",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://www.chargerathletics.com/sports/fh/2021-22/roster",
+    "platform": ""
+  }
+]
